@@ -1,0 +1,66 @@
+{
+  "ticker": "CLF",
+  "section": {
+    "business_in_one_line": "Cleveland-Cliffs is a vertically integrated North American steel producer, from iron ore mining to finished steel, focused on sheet products for the automotive industry, with about 25,000 employees in the U.S. and Canada.",
+    "key_credit_risks": [
+      {
+        "point": "The company carries $6.9 billion of senior notes and $452 million drawn on its ABL Facility, against $57 million of cash at year-end 2025.",
+        "why_it_matters_to_lenders": "Debt service takes cash from operations before capex and debt reduction, and the company says it could face liquidity problems and going-concern doubt if it cannot service the debt.",
+        "quote": "As of December 31, 2025, we had $6.9 billion aggregate principal amount of senior notes and $452 million aggregate borrowings under our ABL Facility outstanding",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Steel pricing depends on U.S. and Canadian import tariffs, which are policy decisions that can change. Domestic HRC averaged $851 per net ton in 2025 against $772 in 2024, and the company attributes the rise mainly to tariffs.",
+        "why_it_matters_to_lenders": "If the tariffs are weakened or removed, steel prices and the cash flow that services the debt would likely fall.",
+        "quote": "imports of foreign steel would likely increase and steel prices in the U.S. and Canada would likely fall, which could materially adversely affect our consolidated revenues, financial results and cash flows.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Direct automotive sales were 30% of 2025 revenue (32% in 2024), and the company says customer concentration in one industry raises its risk.",
+        "why_it_matters_to_lenders": "A downturn in North American vehicle production, or distress at a major automaker, could cut sales and receivable collections at the same time.",
+        "quote": "The concentration of customers in a specific industry, such as the automotive industry, may increase our risk because of the likelihood that circumstances may affect multiple customers at the same time.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "New EPA emission rules for taconite, integrated iron and steel, and coke have compliance obligations starting in 2027. The rules are under reconsideration and litigation, and the company has not quantified the cost.",
+        "why_it_matters_to_lenders": "If the rules stand as written, the added capital and operating costs could reduce cash available for debt repayment.",
+        "quote": "However, if the EPA or the courts uphold any of the rules in their current form, the impacts on us could be material.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company has a continuing exposure from the November 2024 Stelco Acquisition, including servicing the additional debt incurred and managing liabilities assumed. It also plans asset sales and a possible POSCO transaction to reduce debt.",
+        "why_it_matters_to_lenders": "Planned debt reduction depends on transactions that may not close or may not raise enough to meet debt service.",
+        "quote": "We may be unable to consummate any proposed strategic partnership transactions or asset divestitures, and any proceeds may not be adequate to meet any debt service obligations then due.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "ABL availability was $3.2 billion at year-end 2025 on $4.75 billion of commitments. Cash was only $57 million, so day-to-day liquidity depends on this facility.",
+        "why_it_matters_to_lenders": "Availability is limited by the borrowing base and outstanding letters of credit, so it can shrink if collateral values or working capital fall.",
+        "quote": "As of December 31, 2025, the aggregate borrowing availability under our ABL Facility was $3.2 billion based on amounts currently drawn, outstanding letters of credit obligations and our borrowing base.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Management says the nearest senior note maturities are in 2029. This is management's own description, and the extracts do not include the maturity schedule or covenant terms.",
+        "why_it_matters_to_lenders": "There is no near-term refinancing wall on the senior notes, but the ABL and the notes are all exposed to steel-cycle and credit-market conditions.",
+        "quote": "We also maintain a long maturity runway with our outstanding debt, with our nearest senior note maturities coming in 2029",
+        "source": "risk factors"
+      },
+      {
+        "point": "Regulators may require additional financial assurances (such as surety bonds or letters of credit) as a condition of permits, and these could reduce ABL borrowing capacity.",
+        "why_it_matters_to_lenders": "Environmental and permit obligations could use up ABL capacity, which is the company's main liquidity source.",
+        "quote": "Such conditions could include requirements for additional financial assurances that we may not be able to provide on commercially reasonable terms or at all, which could reduce available borrowing capacity under our ABL Facility.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What is the timeline and expected net proceeds for the non-core asset sales and the possible POSCO transaction, and how much of the $452 million drawn on the ABL and the $6.9 billion of senior notes would they repay?",
+      "How would free cash flow and ABL availability change if the 50% Section 232 tariffs were reduced and HRC returned to its 2024 average of $772 per net ton, taking into account the expired slab contract and the six idled or closed operations?",
+      "What is the estimated cost of complying with the 2027 EPA emission rules, the selenium water treatment systems and any new financial assurance requirements, and how much of the ABL borrowing capacity could these use?"
+    ]
+  },
+  "input_tokens": 28620,
+  "output_tokens": 3355,
+  "cost_usd": 0.09079
+}

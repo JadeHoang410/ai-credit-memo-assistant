@@ -54,7 +54,8 @@ TOOL = {"name": "record_memo_section", "description": "Record the risk and liqui
 
 def norm(s):
     s = s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"').replace("—", "-").replace("–", "-")
-    return re.sub(r"[^a-z0-9%$.,'\"-]+", " ", s.lower()).strip()
+    s = re.sub(r"[^a-z0-9%$.,'\"-]+", " ", s.lower())
+    return re.sub(r" ([.,%])", r"\1", s).strip()  # HTML extraction leaves stray spaces before punctuation
 
 
 def quote_found(quote, text_norm):
@@ -155,7 +156,7 @@ def write_markdown(ticker, rec):
             checks.append(ok)
             out += [f"{i}. **{p['point']}** {p['why_it_matters_to_lenders']}",
                     f"   > \"{p['quote']}\" ({p['source']}) {'✓ quote found in 10-K' if ok else '⚠ QUOTE NOT FOUND: analyst to check'}", ""]
-        return out or ["None found in the extract.", ""]
+        return out if items else out + ["Nothing found in the 10-K extract: analyst to check the debt note.", ""]
     L += points("3. Key credit risks", s["key_credit_risks"])
     L += points("4. Liquidity and refinancing", s["liquidity_and_refinancing"])
     L += ["## 5. Questions for management", ""] + [f"- {q}" for q in s["questions_for_management"]]

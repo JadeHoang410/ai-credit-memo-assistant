@@ -1,0 +1,54 @@
+{
+  "ticker": "WYNN",
+  "section": {
+    "business_in_one_line": "Wynn Resorts designs, develops and operates integrated resorts: two in Macau (through its approximately 72% ownership of Wynn Macau, Limited), Wynn Las Vegas and Encore, and Encore Boston Harbor, plus a 40% equity interest in Wynn Al Marjan Island (UAE), which is under construction and expected to open in 2027.",
+    "key_credit_risks": [
+      {
+        "point": "Wynn Macau SA's Macau operations depend on a single gaming concession that expires on December 31, 2032 and can be rescinded by the Macau government, which would remove the Macau casino assets.",
+        "why_it_matters_to_lenders": "Loss of the concession would end the Macau gaming cash flows and the assets behind them, with no compensation to the company.",
+        "quote": "Wynn Macau SA will be required to transfer to the Macau government, free from any encumbrance or lien and without compensation, all of its casinos, gaming assets and equipment and ownership rights to its casino areas in Macau.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Political, economic or regulatory change in Macau or China could lead to exchange controls or other restrictions that limit the company's ability to move funds out of Macau.",
+        "why_it_matters_to_lenders": "Cash generated in Macau may not be available to service debt held outside Macau if repatriation is restricted.",
+        "quote": "increasing the risk of imposition of taxes and exchange controls or other governmental restrictions, laws or regulations that might impede our Macau Operations or our ability to repatriate funds.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Development projects, including Wynn Al Marjan Island, may cost more than estimated, and the company states that contingencies may not cover overruns.",
+        "why_it_matters_to_lenders": "Overruns could require additional funding or leave projects unfinished, and the company itself links this to its ability to pay debt.",
+        "quote": "Failure to complete our projects may negatively affect our financial condition, our results of operations and our ability to pay our debt.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Wynn Las Vegas, LLC's Nevada gaming licenses and registrations can be limited, suspended or revoked by the Nevada Gaming Commission, and Clark County has similar powers over its licenses.",
+        "why_it_matters_to_lenders": "The Las Vegas Operations are a core U.S. earnings source, and a license action would reduce cash available for debt service.",
+        "quote": "The limitation, conditioning or suspension of any of our gaming licenses and the appointment of a supervisor could, and the revocation of any gaming license would, have a significant negative effect on our Las Vegas Operations.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company handles large amounts of cash and receives regulatory inquiries on anti-money laundering compliance in the U.S. and Macau, and says it has faced investigations and proceedings in the past.",
+        "why_it_matters_to_lenders": "A violation could bring fines, sanctions or licensing consequences that reduce earnings and could affect the gaming approvals the business depends on.",
+        "quote": "From time to time, the Company receives governmental and regulatory inquiries about compliance with such laws and regulations.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The company's debt instruments and other material agreements require minimum insurance levels, and a failure to meet them could be an event of default.",
+        "why_it_matters_to_lenders": "This is a default trigger unrelated to payment performance, so an insurance lapse could give lenders rights even while debt is being serviced. The extract does not give debt maturities, facility sizes or financial covenants.",
+        "quote": "Failure to satisfy these requirements could result in an event of default under these debt instruments or material agreements, which would negatively affect our business and financial condition.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the debt maturities, committed facilities and financial covenants at the Wynn Resorts, Wynn Las Vegas, Wynn MA and WML levels, and how much of the cash on hand is held in Macau and available to repay debt outside Macau?",
+      "What funding commitments, guarantees or other credit support does Wynn Resorts have for Wynn Al Marjan Island, and what are the remaining capital needs and contingency amounts for it and for the next phase at Wynn Palace?",
+      "What are the current status and scope of the government and regulatory anti-money laundering inquiries mentioned in the filing, and what is the status of the Macau annual investment-plan approvals and any audits under the Gaming Concession Contract?"
+    ]
+  },
+  "input_tokens": 27515,
+  "output_tokens": 3105,
+  "cost_usd": 0.08608
+}

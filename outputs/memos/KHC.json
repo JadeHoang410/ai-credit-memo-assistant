@@ -1,0 +1,47 @@
+{
+  "ticker": "KHC",
+  "section": {
+    "business_in_one_line": "The Kraft Heinz Company is a packaged food and beverage maker with about $25 billion of 2025 net sales. Its brands include Heinz, Kraft, Oscar Mayer and Philadelphia, and it sells through four operating segments in North America, developed markets and emerging markets.",
+    "key_credit_risks": [
+      {
+        "point": "Kraft Heinz has limited ability to raise prices to offset cost inflation, which squeezes margins and the cash flow available for debt service.",
+        "why_it_matters_to_lenders": "If cost increases cannot be passed through, profit and cash flow fall, and with them the capacity to service debt.",
+        "quote": "These pressures have restricted, and may in the future continue to restrict, our ability to increase prices and maintain those price increases in response to commodity and other cost increases, including those related to inflationary pressures.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Walmart alone is about 21% of net sales, and the five largest North America customers are about 46% of that segment's sales.",
+        "why_it_matters_to_lenders": "Losing Walmart or accepting worse terms from it would cut a large share of revenue and cash flow.",
+        "quote": "Our largest customer, Walmart Inc., represented approximately 21% of our net sales in 2025, 2024, and 2023.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Commodity and packaging costs are only partly hedged, and 2025 saw higher supply chain inflation that was partly tariff-driven.",
+        "why_it_matters_to_lenders": "Unhedged input cost spikes can reduce operating cash flow, particularly when pricing power is limited.",
+        "quote": "However, we do not fully hedge against changes in commodity prices, and our hedging strategies may not protect us from increases in specific raw material costs.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Private label competition and shifting consumer preferences could reduce volumes and push the product mix toward lower-margin items.",
+        "why_it_matters_to_lenders": "Volume and margin erosion in core brands would weaken the earnings that support debt repayment.",
+        "quote": "If consumers prefer private label products, then we could lose market share or sales volume, or our product mix could shift to lower margin offerings.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The planned split into two public companies is paused, which leaves the future capital structure and credit profile of the borrower uncertain.",
+        "why_it_matters_to_lenders": "Whether the separation resumes affects which entity is the obligor, how debt would be allocated, and the credit ratings.",
+        "quote": "On February 11, 2026, we announced that the Kraft Heinz Board of Directors (the \u201cBoard\u201d) has decided to pause work related to the Separation.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "Please give the debt maturity schedule, the available committed credit facilities and the financial covenants with current headroom. The liquidity extract we received had only the table of contents and no Item 7 or Note 17 text.",
+      "If work on the Separation resumes, how would existing debt be allocated between the two companies, and what happens to the existing debt instruments and credit facilities if it does not?",
+      "How much of the 2025 inflation, including tariffs, was recovered through pricing, and how much volume was lost where price increases were taken, particularly with Walmart and in private-label-exposed categories?"
+    ]
+  },
+  "input_tokens": 27823,
+  "output_tokens": 2161,
+  "cost_usd": 0.077256
+}

@@ -1,0 +1,66 @@
+{
+  "ticker": "OI",
+  "section": {
+    "business_in_one_line": "O-I Glass makes glass containers, mainly for beer, spirits, wine, food and soft drinks, at 64 plants in 18 countries, with two segments (Americas and Europe).",
+    "key_credit_risks": [
+      {
+        "point": "Total debt is about $5.0 billion, unchanged from a year earlier, so a large share of operating cash flow goes to debt service.",
+        "why_it_matters_to_lenders": "Debt service competes with capex, working capital and restructuring spend, so weaker cash flow would leave less room to repay lenders.",
+        "quote": "As of both December 31, 2025 and December 31, 2024, the Company had approximately $5.0 billion of total debt outstanding.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The Fit to Win cost programme is the main plan to lift margins and runs at least through 2026. It has already caused significant cash costs, and the company warns savings may fall short.",
+        "why_it_matters_to_lenders": "If savings fall short while severance and exit costs continue, cash available for debt repayment will be lower than planned.",
+        "quote": "If the Company fails to complete any of these initiatives or activities, or if the results of these initiatives and activities do not lead to the expected cost savings, the Company\u2019s financial results could be negatively impacted.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Customer destocking and soft consumption, especially in wine, spirits and beer, have cut shipments since 2023.",
+        "why_it_matters_to_lenders": "Lower volumes reduce absorption of fixed costs in an asset-heavy business and weaken the cash flow that services the debt.",
+        "quote": "since 2023, the Company has experienced elevated inventory destocking across the value chain, especially related to wine, spirits and beer customers, and soft consumer consumption activity, which negatively impacted the Company\u2019s glass container shipments.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Energy is 10% to 20% of manufacturing costs, and European plants rely on natural gas bought under contracts of one to three years.",
+        "why_it_matters_to_lenders": "A gas price spike when European contracts reset could cut margins if the company cannot pass the cost on to customers.",
+        "quote": "Depending on the location and mix of energy sources, energy accounts for 10% to 20% of total manufacturing costs.",
+        "source": "risk factors"
+      },
+      {
+        "point": "About 73% of net sales come from outside the U.S., so cash generated abroad may be subject to currency and transfer restrictions.",
+        "why_it_matters_to_lenders": "If foreign subsidiaries cannot convert or remit cash, less of it may be available to service dollar-denominated debt.",
+        "quote": "imposition of limitations on conversions of foreign currencies into dollars or remittance of dividends and other payments by foreign subsidiaries",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "About 30% of total debt carries variable interest rates, so higher short-term rates would raise interest cost.",
+        "why_it_matters_to_lenders": "Higher interest expense on roughly $1.5 billion of floating debt (30% of about $5.0 billion) would reduce cash available for repayment.",
+        "quote": "At December 31, 2025, the Company\u2019s debt that is subject to variable interest rates represented approximately 30% of total debt.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company says it may need to refinance some debt before maturity. The extract gives no maturity schedule.",
+        "why_it_matters_to_lenders": "If refinancing is not available on reasonable terms, the company may have to cut capex, sell assets or restructure debt, which affects repayment capacity and collateral.",
+        "quote": "The Company may need to refinance all or a portion of its indebtedness on or before maturity.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The secured credit agreement and indentures contain covenants, and a default could accelerate debt across several instruments through cross-default and cross-acceleration terms. The extract does not give covenant levels or headroom.",
+        "why_it_matters_to_lenders": "A single covenant breach could make all debt due at once and cut off access to the revolver.",
+        "quote": "A default under the secured credit agreement, indentures or agreements governing other indebtedness could also lead to an acceleration of debt under other debt instruments that contain cross-acceleration or cross-default provisions.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the debt maturities for 2026 to 2028, how much is undrawn and available on the secured credit agreement, and how much headroom is there under each financial covenant?",
+      "How much of the Fit to Win savings have been realised so far, how much more is targeted, and what cash costs for severance and closures are expected in 2026 and 2027?",
+      "What volume recovery is assumed in the current plan given the destocking in wine, spirits and beer, and how much free cash flow after capex, restructuring, pension contributions and interest does that produce for debt reduction?"
+    ]
+  },
+  "input_tokens": 27183,
+  "output_tokens": 3077,
+  "cost_usd": 0.085136
+}

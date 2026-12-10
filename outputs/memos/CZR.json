@@ -1,0 +1,60 @@
+{
+  "ticker": "CZR",
+  "section": {
+    "business_in_one_line": "Caesars Entertainment owns, leases or manages 52 casino and hospitality properties in 18 US states and runs online sports betting and iGaming (Caesars Digital) in North America, with 2025 net revenues of $11,486 million.",
+    "key_credit_risks": [
+      {
+        "point": "A significant part of cash flow goes to debt service and lease payments, which limits what is left to reinvest in properties and defend market share.",
+        "why_it_matters_to_lenders": "Fixed claims on cash flow from debt and leases reduce the cushion for repayment if earnings fall.",
+        "quote": "Because a significant portion of our cash flow is required to pay obligations under our outstanding indebtedness and our lease obligations, there can be no assurance that we will have sufficient funds to undertake, or that we will be able to obtain sufficient financing to fund, such expenditures.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Net interest expense of $2,304 million in 2025 was about 64% of Adjusted EBITDA of $3,624 million, and the company reported a net loss of $437 million (2024: net loss of $211 million) with Adjusted EBITDA margin falling from 33.3% to 31.6%.",
+        "why_it_matters_to_lenders": "Interest takes a large share of operating earnings, so a modest EBITDA decline would quickly reduce debt service coverage.",
+        "quote": "Interest expense, net decreased for the year ended December 31, 2025, as compared to the same prior year period, primarily due to a reduction in outstanding debt",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Las Vegas, the largest segment by Adjusted EBITDA ($1,728 million of $3,624 million), saw revenue fall 5.3% and Adjusted EBITDA fall 9.4% in 2025 on lower visitation.",
+        "why_it_matters_to_lenders": "The segment that contributes the most earnings is shrinking, which weakens the main source of debt service capacity.",
+        "quote": "Our Las Vegas segment\u2019s net revenues, net income, Adjusted EBITDA and Adjusted EBITDA margin decreased for the year ended December 31, 2025, compared to the same prior year period, primarily due to declines in city-wide visitation trends resulting in lower gaming and non-gaming revenues.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Regional properties recorded $182 million of impairment charges in 2025 because of local competition, and Regional Adjusted EBITDA margin fell from 32.7% to 31.1% on higher labor and customer reinvestment costs.",
+        "why_it_matters_to_lenders": "Impairments show lower expected cash flows at some properties, and the margin decline shows that competitive pressure is already reducing earnings.",
+        "quote": "Impairment charges for the year ended December 31, 2025 were recorded within our Regional segment as a result of a decrease in projected future cash flows at certain properties primarily due to localized competition.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "New competition from prediction markets, which are regulated by the CFTC and offer sports event contracts, adds to existing online and tribal gaming competition, and the company says the effect on its results is uncertain.",
+        "why_it_matters_to_lenders": "Competition in digital, the segment driving revenue growth (Adjusted EBITDA $236 million), could slow the earnings growth that offsets declines in Las Vegas and Regional.",
+        "quote": "Additionally, we face new competition from sports event trading as derivative products in prediction markets regulated by the Commodity Futures Trading Commission.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "Since the first quarter of 2024 the company has moved its debt mix from fixed-rate to variable-rate debt, so interest cost now follows benchmark rates.",
+        "why_it_matters_to_lenders": "Falling rates cut cash interest in 2025, but a rise in rates would raise interest costs on a debt load that already absorbs a large share of EBITDA.",
+        "quote": "our strategic shift in our debt mix from higher fixed rate debt to variable rate debt during the first quarter of 2024",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The VICI leases carry annual rent escalators tied to CPI, and 24 of the company's casinos are leased, so lease costs rise with inflation regardless of operating results.",
+        "why_it_matters_to_lenders": "Rent obligations are fixed and rising, and they rank ahead of debt service in practice because losing a lease means losing the property.",
+        "quote": "our leases with VICI are impacted by inflation as they are subject to annual escalators based on the Consumer Price Index",
+        "source": "risk factors"
+      }
+    ],
+    "questions_for_management": [
+      "The extracts give no debt maturity schedule, credit facility terms, covenant levels or available liquidity. What are the maturities over the next 24 months, what headroom exists under each financial covenant, and how much revolver capacity is undrawn?",
+      "What is the share of debt that is variable-rate, what hedges are in place, and how much would a 100 basis point rate increase add to annual cash interest?",
+      "What is the 2026 outlook for Las Vegas visitation and Regional margins, and what would total rent and cash interest coverage be if Adjusted EBITDA fell by another 5% to 10%?"
+    ]
+  },
+  "input_tokens": 29190,
+  "output_tokens": 3472,
+  "cost_usd": 0.0931
+}

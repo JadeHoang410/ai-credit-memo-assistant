@@ -7,7 +7,8 @@ Banks are spending on AI but few see the value. McKinsey's [CEO guide to closing
 - **Every number the AI reported was printed in the filing.** That is 1,370 numbers from 45 companies' 10-Ks, with none invented.
 - **Small model first, larger model only when a check fails:** 98.7% of numbers correct on 15 new companies, the same as Sonnet alone, for **35% less** AI cost.
 - **After an analyst checks the flagged values, no wrong numbers reach the memo.** That means checking about 0.4 values per memo.
-- **The AI is the cheap part.** AI usage costs about $230 a year for 2,000 memos. The business case turns on analyst hours saved: break-even needs an 18% time saving, and the base case releases 3.9 analysts' time with an 11.5-month payback.
+- **320 of 321 quotes in 45 memo drafts match the 10-K word for word.** The other one had a single word moved, and the quote check flagged it automatically.
+- **The AI is the cheap part.** AI usage costs about 10 cents a memo, or $200 a year for 2,000 memos. The business case turns on analyst hours saved: break-even needs an 18% time saving, and the base case releases 4 analysts' time with an 11-month payback.
 
 ![Model routing](outputs/model_routing.png)
 
@@ -69,7 +70,26 @@ Larger models more often leave these blank, which is the correct answer under th
 
 ### Memo drafts
 
-*To be added: quotes verified against the 10-K, memo cost, sample memos in [`outputs/memos/`](outputs/memos/).*
+Sonnet 5.5 drafted the risk section of 45 memos, at 8.4 cents each. Every memo has the same six parts:
+1. the 11 numbers, each with its source line and check result;
+2. ratios calculated in code;
+3. rule-based flags;
+4. 3 to 5 credit risks, each with a quote from the 10-K;
+5. liquidity and refinancing points, and 3 questions for management;
+6. a sign-off box for the analyst's rating and recommendation.
+
+**Example:** [Whirlpool](outputs/memos/WHR.md). Net debt is 4.2x EBITDA (flagged). The top risk the AI found: Lowe's is 15% of sales and 44% of receivables, quoted from the filing.
+
+| Check | Result |
+|---|---|
+| Quotes found word for word in the 10-K | **320 of 321** |
+| Quote not found | 1 (Dollar Tree: one word moved, "delays, in opening" against "delays in, opening"), flagged for the analyst |
+| Memos with a value for the analyst to check | 14 of 45 (one value each) |
+| Memos flagged above 4x net debt / EBITDA | 9 |
+| Memos flagged for negative shareholders' equity | 8 (includes profitable companies such as Hilton and Marriott, where years of buybacks rather than losses explain it: the analyst's call) |
+| Memos where EBITDA could not be calculated | 10: D&A is split across lines and the AI is not allowed to add them. A production version would let code add the two cited lines |
+
+Quotes are checked; the questions for management are not, because they are questions, not claims.
 
 ## Business case
 
@@ -80,12 +100,12 @@ Measured inputs (AI cost per memo, values and quotes to check) come from this pr
 | Memos a year | 1,000 | 2,000 | 4,000 |
 | Analyst hours per memo | 5 | 10 | 20 |
 | Share of analyst time saved | 20% | 35% | 50% |
-| **Analysts' time released (FTE)** | 0.5 | **3.9** | 22.6 |
-| **Net benefit a year** | -$0.16m | **$0.31m** | $3.5m |
-| **3-year value after build cost** | -$0.92m | **$0.64m** | $10.2m |
+| **Analysts' time released (FTE)** | 0.6 | **4.0** | 22.8 |
+| **Net benefit a year** | -$0.15m | **$0.32m** | $3.5m |
+| **3-year value after build cost** | -$0.91m | **$0.67m** | $10.3m |
 
 - **Break-even:** 18% of analyst time saved, with other assumptions at base.
-- **AI usage is not the cost that matters.** At 10x the measured cost per memo, the 3-year value changes by $6k.
+- **AI usage is not the cost that matters.** At 10x the measured cost per memo, the 3-year value changes by $5.5k.
 
 ![Sensitivity](outputs/business_case/sensitivity.png)
 
@@ -100,7 +120,7 @@ echo "ANTHROPIC_API_KEY=your-key" > .env                 # never committed (.git
 ./run_all.sh
 ```
 
-Total API cost to reproduce: about $6, mostly the Opus comparison. Without Opus it is under $2.
+Total API cost to reproduce: about $9.40 ($5.55 for the three-model extraction test, $3.80 for 45 memo drafts). Without the Opus comparison, about $5.
 
 ## Limits
 

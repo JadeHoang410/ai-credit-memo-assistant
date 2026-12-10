@@ -1,0 +1,60 @@
+{
+  "ticker": "CPB",
+  "section": {
+    "business_in_one_line": "The Campbell's Company makes and sells branded soups, simple meals, beverages and snacks, mainly in the U.S. and Canada, through two segments: Meals & Beverages and Snacks.",
+    "key_credit_risks": [
+      {
+        "point": "Indebtedness was about $7.137 billion at August 2, 2026, and the company says this could raise the chance of a ratings downgrade and reduce its flexibility.",
+        "why_it_matters_to_lenders": "A high debt load leaves less room to absorb weaker earnings or cost shocks and still service debt.",
+        "quote": "As of August 2, 2026, we had approximately $7.137 billion of indebtedness, and this level of indebtedness may have important consequences to our business",
+        "source": "risk factors"
+      },
+      {
+        "point": "Management expects input-cost inflation from tariffs, logistics and geopolitical conflicts to continue in 2027, and says it may not be able to offset it fully with price increases or savings.",
+        "why_it_matters_to_lenders": "If cost increases are not recovered, margins and cash flow available for debt service could fall.",
+        "quote": "In 2027, we expect inflationary pressures and volatility in various input costs to persist, primarily driven by impacts from tariffs, logistics costs and ongoing geopolitical conflicts.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Sales are concentrated: the five largest customers were about 48% of 2026 net sales and Walmart alone was about 22%, with no commitment to continue purchasing.",
+        "why_it_matters_to_lenders": "Losing or renegotiating terms with one large customer could reduce revenue and cash flow.",
+        "quote": "There can be no assurance that our largest customers will continue to purchase our products in the same mix or quantities, or on the same terms as in the past.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Goodwill of $5.321 billion and indefinite-lived intangibles of $3.561 billion are subject to impairment if growth, margin or tariff assumptions are not met.",
+        "why_it_matters_to_lenders": "An impairment is non-cash, but it would reduce net worth and could affect leverage-based measures.",
+        "quote": "As of August 2, 2026, we had goodwill of $5.321 billion and other indefinite-lived intangible assets of $3.561 billion.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Supply disruption is a risk, especially for products made at a single site or bought from a single supplier.",
+        "why_it_matters_to_lenders": "A disruption at a single source could interrupt sales of affected products and reduce cash flow.",
+        "quote": "Failure to take adequate steps to mitigate the likelihood or potential impact of such events, or to effectively manage such events if they occur, may adversely affect our business or financial results, particularly in circumstances when a product is sourced from a single supplier or location or produced at a single location.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The company relies on commercial paper for working capital and general corporate purposes, and says market disruption could reduce how much it can issue and raise borrowing costs.",
+        "why_it_matters_to_lenders": "Dependence on short-term market funding creates refinancing risk if markets close or the company's credit standing weakens.",
+        "quote": "we regularly access the commercial paper markets for working capital needs and other general corporate purposes.",
+        "source": "risk factors"
+      },
+      {
+        "point": "A ratings downgrade or negative outlook could raise borrowing costs and limit unsecured debt and commercial paper access, which would hurt liquidity.",
+        "why_it_matters_to_lenders": "A downgrade could raise refinancing costs and reduce the company's funding options.",
+        "quote": "A downgrade or potential downgrade of our credit ratings could increase our borrowing costs and impair our ability to issue unsecured debt or access the commercial paper markets, which could adversely affect our liquidity.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "The extracts give no debt maturity schedule, committed credit facility size or covenant terms. What are the maturities over the next 24 months, how much of the revolver backs commercial paper, and what financial covenants apply?",
+      "The $140 million second La Regina payment is due May 4, 2027, and the remaining 51% is subject to put and call options. Will the payment be in cash or shares, and what is the maximum cash outlay if the put is exercised?",
+      "La Regina produces all Rao's tomato-based pasta sauces. What supply backup exists if La Regina is disrupted, and how much of the 2027 tariff and input-cost pressure do you expect to recover through pricing and savings?"
+    ]
+  },
+  "input_tokens": 26693,
+  "output_tokens": 3052,
+  "cost_usd": 0.083906
+}

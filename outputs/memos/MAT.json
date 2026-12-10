@@ -1,0 +1,47 @@
+{
+  "ticker": "MAT",
+  "section": {
+    "business_in_one_line": "Mattel designs, makes and sells toys and games (Barbie, Hot Wheels, Fisher-Price, UNO and licensed lines) through North America and International segments, with 44% of 2025 net sales outside the US.",
+    "key_credit_risks": [
+      {
+        "point": "Three customers (Walmart, Target, Amazon) were about 42% of 2025 net sales, and none of them is bound to buy a set volume.",
+        "why_it_matters_to_lenders": "Losing or cutting back one large customer could quickly reduce the revenue and cash flow that service the debt.",
+        "quote": "Customers make no binding long-term commitments to Mattel regarding purchase volumes and make all purchases by delivering one-time purchase orders.",
+        "source": "risk factors"
+      },
+      {
+        "point": "US tariff policy is unsettled after the February 20, 2026 Supreme Court ruling on IEEPA tariffs, and Mattel produces mainly in China, Vietnam, Indonesia, Malaysia, Thailand and Mexico.",
+        "why_it_matters_to_lenders": "Tariff costs that cannot be passed on in prices would reduce margins and cash available for debt service, and the size of the effect is not quantified in the extracts.",
+        "quote": "There remains substantial uncertainty regarding the duration of existing and newly announced tariffs, potential changes or pauses to such tariffs, tariff levels, and whether further additional tariffs or other retaliatory actions may be imposed, modified, or suspended, and the impacts of such actions on Mattel's business.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Earnings depend on a short holiday selling season, so a demand forecasting error or a supply disruption in the second half can have an outsized effect on annual results.",
+        "why_it_matters_to_lenders": "Annual cash flow is concentrated in a few months, so one bad season or a failure to ship on time could hurt coverage for the whole year.",
+        "quote": "As a result, Mattel's operating results depend, in large part, on sales during the holiday season.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Mattel's results rely partly on cost savings programs that may not deliver the expected amounts or timing.",
+        "why_it_matters_to_lenders": "If the savings fall short, margins and cash flow could be below what a lender's projections assume.",
+        "quote": "There can be no assurance that Mattel will be able to realize the cost savings from its previously announced cost savings programs in the anticipated amounts or within the anticipated timeframes or at all",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Mattel refers to a material weakness in its internal control over financial reporting and to remediation controls it has added.",
+        "why_it_matters_to_lenders": "Weak controls reduce confidence in the reported financials that covenant compliance and credit analysis rely on.",
+        "quote": "the sufficiency of additional controls and procedures that Mattel has implemented to remediate the material weakness in Mattel's internal control over financial reporting",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What are the debt maturities, committed credit facilities and financial covenants, and how much covenant headroom is there? The extracts we were given do not cover these.",
+      "What is the estimated annual cost of current tariffs after the February 2026 Supreme Court ruling, and how much of it can be offset through pricing or by moving production?",
+      "What was the material weakness in internal control over financial reporting, which financial statement areas did it affect, and when will remediation be complete and tested?"
+    ]
+  },
+  "input_tokens": 27256,
+  "output_tokens": 3071,
+  "cost_usd": 0.085222
+}

@@ -1,0 +1,46 @@
+ticker,data_model,values_for_analyst,flags,quotes,quotes_found,memo_cost_usd
+WHR,claude-haiku-5-5,0,Net debt above 4x EBITDA,5,5,0.082004
+NWL,claude-sonnet-5-5,1,Net debt above 4x EBITDA,5,5,0.07847
+GT,claude-haiku-5-5,0,Negative free cash flow; EBITDA not calculated: an input needs the analyst,8,8,0.091686
+MAT,claude-sonnet-5-5,0,EBITDA not calculated: an input needs the analyst,5,5,0.085222
+HAS,claude-sonnet-5-5,0,EBITDA not calculated: an input needs the analyst,8,8,0.084754
+CLF,claude-sonnet-5-5,1,Negative free cash flow,8,8,0.09079
+CZR,claude-sonnet-5-5,1,,7,7,0.0931
+CCL,claude-haiku-5-5,0,,8,8,0.074546
+RCL,claude-haiku-5-5,0,,8,8,0.078884
+NCLH,claude-sonnet-5-5,0,Net debt above 4x EBITDA; Negative free cash flow,8,8,0.09743
+AAL,claude-sonnet-5-5,1,Net debt above 4x EBITDA; Negative free cash flow; Negative shareholders' equity,8,8,0.09587
+UAL,claude-haiku-5-5,0,,5,5,0.078124
+CHTR,claude-sonnet-5-5,1,Net debt above 4x EBITDA,8,8,0.09584
+LUMN,claude-haiku-5-5,0,Net debt above 4x EBITDA; EBITDA covers interest less than 3x; Negative shareholders' equity,5,5,0.06252
+KHC,claude-haiku-5-5,0,EBITDA covers interest less than 3x,5,5,0.077256
+CAG,claude-sonnet-5-5,1,,8,8,0.074802
+CPB,claude-haiku-5-5,0,Net debt above 4x EBITDA,7,7,0.083906
+SJM,claude-sonnet-5-5,0,EBITDA not calculated: an input needs the analyst,8,8,0.089734
+TSN,claude-sonnet-5-5,0,EBITDA not calculated: an input needs the analyst,8,8,0.082484
+BALL,claude-haiku-5-5,0,EBITDA not calculated: an input needs the analyst,8,8,0.087762
+CCK,claude-haiku-5-5,0,,8,8,0.088576
+OI,claude-sonnet-5-5,0,EBITDA not calculated: an input needs the analyst,8,8,0.085136
+IP,claude-sonnet-5-5,0,Negative free cash flow; EBITDA not calculated: an input needs the analyst,5,5,0.086514
+MOS,claude-sonnet-5-5,0,Negative free cash flow,8,8,0.08918
+DVA,claude-haiku-5-5,0,Negative shareholders' equity,8,8,0.089226
+THC,claude-haiku-5-5,0,,8,8,0.096192
+UHS,claude-sonnet-5-5,1,,8,8,0.091348
+HCA,claude-haiku-5-5,0,Negative shareholders' equity; EBITDA not calculated: an input needs the analyst,7,7,0.084048
+M,claude-sonnet-5-5,0,,7,7,0.078432
+KSS,claude-sonnet-5-5,1,,8,8,0.081016
+DAL,claude-sonnet-5-5,0,,5,5,0.080962
+LUV,claude-haiku-5-5,0,Negative free cash flow,5,5,0.086614
+ALK,claude-haiku-5-5,0,,8,8,0.086308
+HLT,claude-haiku-5-5,0,Negative shareholders' equity,5,5,0.080262
+MAR,claude-haiku-5-5,0,Negative shareholders' equity,8,8,0.077524
+WYNN,claude-sonnet-5-5,1,Net debt above 4x EBITDA; Negative shareholders' equity,6,6,0.08608
+MGM,claude-sonnet-5-5,1,,8,8,0.089852
+PENN,claude-sonnet-5-5,1,Negative free cash flow,8,8,0.09069
+SIRI,claude-haiku-5-5,0,Net debt above 4x EBITDA,8,8,0.078868
+BBWI,claude-sonnet-5-5,1,Negative shareholders' equity; EBITDA not calculated: an input needs the analyst,8,8,0.089306
+AAP,claude-haiku-5-5,0,EBITDA covers interest less than 3x; Negative free cash flow,8,8,0.08818
+ACI,claude-sonnet-5-5,1,,5,5,0.058724
+DLTR,claude-sonnet-5-5,1,,8,7,0.07577
+URI,claude-sonnet-5-5,0,,8,8,0.092428
+KR,claude-sonnet-5-5,0,,8,8,0.083126

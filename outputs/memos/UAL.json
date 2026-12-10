@@ -1,0 +1,47 @@
+{
+  "ticker": "UAL",
+  "section": {
+    "business_in_one_line": "United Airlines Holdings, Inc. is the holding company for United Airlines, Inc., a global passenger and cargo airline with U.S. hubs in Chicago, Denver, Houston, Los Angeles, New York/Newark, San Francisco and Washington, D.C., plus Guam.",
+    "key_credit_risks": [
+      {
+        "point": "About 83% of employees are union-represented, several contracts are open for amendment, and flight attendants rejected a tentative agreement in July 2025.",
+        "why_it_matters_to_lenders": "Settling open contracts is expected to raise labor expense materially, and a dispute could disrupt operations, either of which would reduce cash flow available for debt service.",
+        "quote": "We remain in negotiations regarding certain of these collective bargaining agreements and anticipate that any new contracts involving the relevant labor groups may include material increases in salaries and other benefits, which would significantly increase our labor expense.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Fuel was 21% of 2025 operating expense (about $11.4 billion), and the company does not currently hedge its fuel price exposure.",
+        "why_it_matters_to_lenders": "A fuel price spike would flow straight into operating costs, because purchase contracts give no material price protection and no hedges are in place.",
+        "quote": "The Company's current strategy is to not enter into financial transactions to hedge the market price exposure of its expected fuel consumption, although the Company regularly reviews its strategy based on market conditions and other factors.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company derives significant revenue from international operations, which are exposed to geopolitical conflict and security events, and it states that its resources and insurance may not cover the effects of such events.",
+        "why_it_matters_to_lenders": "A major security or conflict event could cut revenue and drain liquidity at the same time, with insurance possibly not covering the loss.",
+        "quote": "The Company's financial resources and insurance coverage may not be sufficient to absorb the adverse effects of any future terrorist attacks, international hostilities or other security events, which could have a material adverse impact on the Company's financial condition, liquidity and operating results.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company carries pension and retiree benefit obligations and contributes to a multi-employer plan covering IAM-represented employees.",
+        "why_it_matters_to_lenders": "Investment losses or actuarial changes could require large cash contributions, which would compete with debt service for cash.",
+        "quote": "We could be required from time to time to fund the pension plans with significant amounts of cash.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The business depends heavily on automated systems and AI, and has had system failures, disruptions or cyber incidents in the past.",
+        "why_it_matters_to_lenders": "A major outage or breach could stop flights and sales, and insurance may not cover the cost, which would hurt revenue and cash flow.",
+        "quote": "Substantial or repeated systems failures or disruptions may adversely affect the Company's business, operating results, financial condition and business strategy.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What are the scheduled debt maturities over the next five years, and what undrawn credit facilities, covenants and liquidity levels are available to cover them? The extracts provided contain no debt or covenant information.",
+      "What is the estimated annual cost of settling the open flight attendant, fleet service, passenger service and technician contracts, and how is it reflected in the cash flow and capital spending plan?",
+      "How will the 630-plus aircraft deliveries planned through 2034 be funded, and what is the expected capital expenditure and debt issuance if fuel prices or demand turn against the company? Does management plan to hedge fuel in that case?"
+    ]
+  },
+  "input_tokens": 26997,
+  "output_tokens": 2413,
+  "cost_usd": 0.078124
+}

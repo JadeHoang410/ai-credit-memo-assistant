@@ -1,0 +1,47 @@
+{
+  "ticker": "ACI",
+  "section": {
+    "business_in_one_line": "Albertsons Companies is a US food and drug retailer that operated 2,244 stores under 22 banners in 35 states and the District of Columbia as of February 28, 2026, with in-store pharmacies, fuel centers and 19 manufacturing plants.",
+    "key_credit_risks": [
+      {
+        "point": "Competitors' price investment has already reduced operating margins, and the company says industry margins are thin.",
+        "why_it_matters_to_lenders": "A thin margin leaves little room to absorb price cuts, promotions or cost increases before cash flow available for debt service falls.",
+        "quote": "Price investment by our competitors has also adversely affected our operating margins.",
+        "source": "risk factors"
+      },
+      {
+        "point": "About 190,000 employees are covered by collective bargaining agreements, and agreements covering about 22,000 employees expire in fiscal 2026; failure to agree acceptable terms could lead to strikes.",
+        "why_it_matters_to_lenders": "A strike would disrupt store operations and cut cash flow, and higher wage, health care and pension terms would raise the cost base.",
+        "quote": "If, upon the expiration of such collective bargaining agreements, we are unable to negotiate acceptable contracts with labor unions, it could result in strikes by the affected workers and significantly disrupt our operations.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company contributes to 28 multiemployer pension plans and sponsors its own defined benefit plans. Exiting a market or ceasing contributions could trigger a withdrawal liability, and the 10-K extract does not give an amount.",
+        "why_it_matters_to_lenders": "A withdrawal liability could be a large, sudden cash claim that ranks alongside or ahead of debt service, and the size of the exposure is not in these extracts.",
+        "quote": "In the event we were to exit certain markets or otherwise cease contributing to multiemployer plans, we could trigger a substantial withdrawal liability.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Management's expected savings from productivity initiatives, which are meant to offset cost inflation, may not arrive in the amounts or on the timing assumed.",
+        "why_it_matters_to_lenders": "If savings fall short, earnings and cash flow could be lower than a base case that relies on them.",
+        "quote": "There can be no assurance that all of our initiatives will be successful or that we will realize the estimated benefits in the currently anticipated amounts or timeframe, if at all.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company runs 1,713 in-store pharmacies, is exposed to liability including for opioids, and says its insurance may not cover future claims.",
+        "why_it_matters_to_lenders": "Claims above insurance limits or self-insured amounts would be paid from operating cash flow, reducing funds available to repay debt.",
+        "quote": "we cannot guarantee that the coverage limits under our insurance programs will be adequate to protect us against future claims",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What are the total debt, the maturity schedule, the revolver availability and the financial covenants, and how much headroom is there under each covenant? (The liquidity section was not in the extracts provided.)",
+      "What is the estimated withdrawal liability across the 28 multiemployer pension plans, and what are the expected pension contributions and the funded status of the company's own plans?",
+      "Which contracts covering about 22,000 employees expire in fiscal 2026, what wage and benefit increases are assumed, and what is the cash flow impact of a strike?"
+    ]
+  },
+  "input_tokens": 19107,
+  "output_tokens": 2051,
+  "cost_usd": 0.058724
+}

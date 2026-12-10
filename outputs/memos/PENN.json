@@ -1,0 +1,66 @@
+{
+  "ticker": "PENN",
+  "section": {
+    "business_in_one_line": "PENN Entertainment operates 42 gaming and racing properties in 19 states plus online sports betting and iCasino in the U.S. and Ontario, and leases most of its real estate from REIT landlords, mainly GLPI.",
+    "key_credit_risks": [
+      {
+        "point": "Cash flow is committed to interest and rent before it can go to debt repayment.",
+        "why_it_matters_to_lenders": "Fixed rent and interest claims reduce the cash left to repay debt, and a revenue decline would cut into that cushion quickly.",
+        "quote": "A significant portion of our cash flow from operations is used to make interest payments and rent payments under our debt and lease agreements.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Most facilities are leased, and the two largest GLPI master leases are tied together, so a default on one could spread to the other.",
+        "why_it_matters_to_lenders": "A lease default could put many properties at risk at once, and those properties generate the cash that services the debt.",
+        "quote": "The AR PENN Master Lease along with the 2023 Master Lease (as defined and discussed below) are cross-defaulted, cross-collateralized, and coterminous, and subject to a parent guarantee.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The ESPN sportsbook partnership ended early on December 1, 2025, and the U.S. sportsbook was rebranded as theScore Bet.",
+        "why_it_matters_to_lenders": "Customer acquisition and Interactive segment earnings may be weaker without the ESPN brand, which reduces expected cash flow from the digital business.",
+        "quote": "The termination of our partnership with ESPN could negatively impact our business, reputation, financial condition, and results of operations.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Revenue is concentrated in certain geographic regions, and the company ties debt service capacity to their performance.",
+        "why_it_matters_to_lenders": "A regional downturn, new competition or regulatory change in a key market could hurt repayment capacity more than the diversified portfolio suggests.",
+        "quote": "We generate a significant percentage of our revenues from certain geographic regions and our ability to meet our operating and debt service requirements is dependent, in part, upon the continued success of these regions.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company says it may need more capital for growth and that this capital may not be available on acceptable terms.",
+        "why_it_matters_to_lenders": "Development projects and growth spending could require new debt or rent obligations, which would add leverage or fixed charges ahead of existing lenders' repayment.",
+        "quote": "We may require additional capital to support our growth plans, and such capital may not be available on terms acceptable to us, if at all.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The company bought back 20.1 million shares in 2025 and approved a new $750.0 million repurchase program running through 2028, funded from available liquidity.",
+        "why_it_matters_to_lenders": "Cash spent on buybacks is not available for debt reduction, and the new program lets that spending continue.",
+        "quote": "During the year ended December 31, 2025, the Company repurchased 20,090,831 shares of its common stock at an average price of $17.64 per share.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Development funding from GLPI is structured as added rent, so the Aurora project will raise fixed lease obligations, and the company is required to draw the funds.",
+        "why_it_matters_to_lenders": "Each draw increases annual rent, which ranks ahead of debt service in the cash flow, and the Joliet and M Resort projects already added $10.1 million and $11.7 million of annual rent.",
+        "quote": "GLPI has committed up to $225.0 million in funding for the Aurora Project at a 7.75% cap rate, which we are required to draw and the funding will be structured as rent under the 2023 Master Lease",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The Amended Credit Facilities and senior unsecured notes restrict dividends and other actions, so covenants exist, but the extract does not give their terms or the debt maturities.",
+        "why_it_matters_to_lenders": "Covenant headroom and the maturity schedule determine refinancing risk and cannot be assessed from the extract.",
+        "quote": "In addition, our Amended Credit Facilities and senior unsecured notes limit, among other things, our ability to pay dividends.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the maturities, financial covenants and current headroom under the Amended Credit Facilities and the senior unsecured notes, and when do you plan to refinance?",
+      "How do you expect Interactive segment revenue and EBITDA to change after the ESPN BET termination, and what marketing spend is needed to build theScore Bet in the U.S.?",
+      "How will you prioritize share repurchases under the new $750.0 million authorization against debt reduction, and how much will total annual rent increase once the Aurora project is funded by GLPI?"
+    ]
+  },
+  "input_tokens": 30525,
+  "output_tokens": 2964,
+  "cost_usd": 0.09069
+}

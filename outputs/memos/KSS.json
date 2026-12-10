@@ -1,0 +1,66 @@
+{
+  "ticker": "KSS",
+  "section": {
+    "business_in_one_line": "Kohl's is a U.S. omnichannel retailer that operated 1,153 department stores and Kohls.com at January 31, 2026. It sells moderately-priced apparel, footwear, accessories, beauty and home products under proprietary and national brands.",
+    "key_credit_risks": [
+      {
+        "point": "Credit ratings have been cut several times, and the S&P and Fitch outlooks are negative, so further S&P downgrades would raise borrowing costs.",
+        "why_it_matters_to_lenders": "Higher interest cost and weaker access to debt markets reduce cash available for debt service and make refinancing harder.",
+        "quote": "Further downgrades by S&P would cause our cost of borrowing to further increase.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Demand depends on a moderate-income U.S. customer, and all stores are in the U.S., so there is no geographic diversification.",
+        "why_it_matters_to_lenders": "A U.S. consumer slowdown could cut sales and raise markdowns, which would reduce the earnings and cash flow that support repayment.",
+        "quote": "Because all of our physical stores are located in the United States, we are especially susceptible to deteriorations in the U.S. economy compared to more geographically diversified competitors.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Most merchandise is made outside the U.S., so new or higher tariffs could raise merchandise costs. The company states that this could affect liquidity.",
+        "why_it_matters_to_lenders": "If tariff costs cannot be diversified away or passed through in prices, gross margin and operating cash flow would fall.",
+        "quote": "Recent or potential impositions of new or increased tariffs on imported products, or the removal of de minimis thresholds for direct-to-consumer imports, could increase our merchandise costs and have a material adverse effect on our business, results of operations, and liquidity.",
+        "source": "risk factors"
+      },
+      {
+        "point": "2025 operating cash flow of $1.38 billion was helped by a $129 million lawsuit settlement gain and a 7% inventory reduction. 2024 operating cash flow was $648 million.",
+        "why_it_matters_to_lenders": "Part of the 2025 cash generation may not recur, so debt service capacity should be assessed on underlying cash flow rather than the 2025 figure alone.",
+        "quote": "Operating cash flow increased due to a higher net income, partially driven by a $129 million gain recognized with respect to settlement of a credit card interchange fee lawsuit and inventory decreasing 7% to last year compared to an increase of 2% in 2024.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Credit card program revenue is shared with a third-party owner of the accounts. It depends on customer credit quality and is exposed to regulatory change, including possible federal limits on card interest rates.",
+        "why_it_matters_to_lenders": "Lower credit card revenue would reduce a higher-margin income stream and weaken cash flow.",
+        "quote": "The profitability of our credit card program is sensitive to the economic health of our core moderate-income customer.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "In 2025 the company issued $360 million of 10.000% senior secured notes due 2030. It used the proceeds alongside cash to repay $353 million of 4.25% notes that matured.",
+        "why_it_matters_to_lenders": "Refinancing at a much higher coupon, with the new debt secured, raises interest cost and puts secured debt ahead of unsecured lenders.",
+        "quote": "In the second quarter of 2025, we issued $360 million in aggregate principal amount of 10.000% senior secured notes due 2030; in addition $353 million in aggregate principal amount of our 4.25% notes matured and were repaid.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The $1.5 billion asset-based revolver is undrawn at year-end, and cash was $674 million, of which $555 million was short-term investments. Cash was $134 million a year earlier.",
+        "why_it_matters_to_lenders": "Near-term liquidity is stronger than a year ago, but working capital needs build in the fall and peak in the holiday season.",
+        "quote": "There were no outstanding borrowings under the revolving credit facility, recorded as short-term debt, as of January 31, 2026.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The revolver has a springing fixed charge coverage covenant and limits on debt, liens, investments and restricted payments. The company reports compliance at year-end.",
+        "why_it_matters_to_lenders": "A covenant breach could allow lenders to accelerate the revolver and could trigger cross-defaults on other debt.",
+        "quote": "Our senior secured, asset based revolving credit facility contains customary events of default and financial, affirmative and negative covenants, including but not limited to, a springing financial covenant relating to our fixed charge coverage ratio and restrictions on indebtedness, liens, investments, asset dispositions, and restricted payments.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What is the full debt maturity schedule for 2026 to 2031? How much revolver availability remains under the borrowing base, and how close is the fixed charge coverage ratio to the level at which the springing covenant applies?",
+      "How much of 2025 operating cash flow of $1.38 billion do you expect to recur without the $129 million settlement gain and the 7% inventory reduction? How does that compare with planned 2026 capital expenditures of $350 to $400 million and the dividend?",
+      "What tariff cost is built into the 2026 plan, and how much of it do you expect to offset through sourcing changes or price increases? What do you expect from any IEEPA tariff refunds, and how do the negative S&P and Fitch outlooks affect your refinancing plans?"
+    ]
+  },
+  "input_tokens": 22818,
+  "output_tokens": 3538,
+  "cost_usd": 0.081016
+}

@@ -1,0 +1,66 @@
+{
+  "ticker": "MAR",
+  "section": {
+    "business_in_one_line": "Marriott is a worldwide franchisor, operator and licensor of hotel, residential and timeshare properties (9,805 properties at year-end 2025) that earns mostly fees and owns or leases less than one percent of its system.",
+    "key_credit_risks": [
+      {
+        "point": "Marriott's fee income depends on the revenues of hotels it does not own, so a downturn in travel demand reduces its income and its ability to collect amounts owed.",
+        "why_it_matters_to_lenders": "Lower fees from weaker hotel revenue would reduce the operating cash flow available to service about $16.2 billion of debt.",
+        "quote": "reducing revenues at hotels in our system, impacting our fees and the ability of hotels to meet expenses, including payment of amounts owed to us;",
+        "source": "risk factors"
+      },
+      {
+        "point": "Marriott has made loans and guaranty advances to or for hotel owners, and weak economic conditions could impair those owners' ability to repay them.",
+        "why_it_matters_to_lenders": "Owner defaults could lead to write-offs or cash calls on Marriott, which would reduce cash available for debt service.",
+        "quote": "affecting the ability or willingness of hotel owners to service, repay or refinance existing indebtedness or similar obligations, including loans or guaranty advances we have made to or for them;",
+        "source": "risk factors"
+      },
+      {
+        "point": "Hotel owners can end management and franchise agreements early in some circumstances, and Marriott may not be able to collect damages if they do.",
+        "why_it_matters_to_lenders": "Losing agreements removes long-term fee streams, and any damages collected may be less than the fees lost.",
+        "quote": "A significant loss of these agreements could materially hurt our financial performance or our ability to grow our business.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Total debt rose in 2025 while Marriott also spent $3.3 billion on share repurchases, and it says it expects to keep returning cash to stockholders.",
+        "why_it_matters_to_lenders": "Debt-funded or cash-funded shareholder returns reduce the cushion available to creditors and may keep leverage higher.",
+        "quote": "Debt increased by $1,757 million in 2025, to $16,204 million at year-end 2025 from $14,447 million at year-end 2024",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Marriott expects higher capital and investment spending in 2026 and says possible acquisitions are excluded from that figure and could be large.",
+        "why_it_matters_to_lenders": "Spending of this size, plus any acquisition, could increase borrowing needs and leverage.",
+        "quote": "We expect capital expenditures and other investments will total approximately $1.0 billion to $1.1 billion for 2026",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The $4.5 billion revolving Credit Facility, which backs the commercial paper program and general corporate needs, expires in December 2027.",
+        "why_it_matters_to_lenders": "Marriott needs to extend or replace the facility, which is its main committed liquidity source, within roughly two years of the filing.",
+        "quote": "The Credit Facility expires on December 14, 2027.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The Credit Facility has a single financial covenant capping leverage, and the filing does not disclose the actual ratio.",
+        "why_it_matters_to_lenders": "A rise in debt or a fall in EBITDA that narrows headroom could limit access to the facility that backs the commercial paper.",
+        "quote": "a single financial covenant that limits our maximum leverage (consisting of the ratio of Adjusted Total Debt to EBITDA, each as defined in the Credit Facility) to not more than 4.5 to 1.0",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Marriott relies on commercial paper, which has no committed buyers, and the filing says outstanding commercial paper is classified as long-term based on its ability and intent to refinance it.",
+        "why_it_matters_to_lenders": "If the commercial paper market closes, Marriott would need to draw on the Credit Facility to repay it, which reduces available liquidity.",
+        "quote": "Because we do not have purchase commitments from buyers for our commercial paper, our ability to issue commercial paper is subject to market demand.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What was the Adjusted Total Debt to EBITDA ratio at year-end 2025 against the 4.5x covenant, and what level of EBITDA decline would breach it?",
+      "What are your plans and timing to extend or replace the $4.5 billion Credit Facility that expires in December 2027, and how much commercial paper is outstanding against it?",
+      "How do you rank share repurchases, dividends, the 2026 investment budget of $1.0 to $1.1 billion and possible acquisitions against your leverage target, and what would make you cut buybacks?"
+    ]
+  },
+  "input_tokens": 23277,
+  "output_tokens": 3097,
+  "cost_usd": 0.077524
+}

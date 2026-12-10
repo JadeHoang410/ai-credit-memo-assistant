@@ -1,0 +1,47 @@
+{
+  "ticker": "LUMN",
+  "section": {
+    "business_in_one_line": "Lumen Technologies provides fiber-based network, cloud, security and voice services mainly to enterprise, public sector and wholesale customers, and it sold its Mass Markets Fiber-to-the-Home business to AT&T on February 2, 2026.",
+    "key_credit_risks": [
+      {
+        "point": "Part of the revenue base is legacy services that the company manages for cash flow instead of growth, and the filing refers to declines in those services.",
+        "why_it_matters_to_lenders": "Declining legacy revenue can reduce the cash flow available for debt service unless growth products offset it.",
+        "quote": "driving growth opportunities while effectively managing legacy service declines",
+        "source": "risk factors"
+      },
+      {
+        "point": "The February 2026 sale of the Mass Markets Fiber-to-the-Home business to AT&T removes a business line, and proceeds are described as gross and subject to adjustment.",
+        "why_it_matters_to_lenders": "Lenders lose that business's earnings and cash flows, and net proceeds and their use for debt reduction are not stated in these extracts.",
+        "quote": "in exchange for gross cash proceeds of $5.75 billion, subject to post-closing adjustments",
+        "source": "risk factors"
+      },
+      {
+        "point": "A substantial portion of the fiber network is leased from other carriers under arrangements that must be renewed or replaced.",
+        "why_it_matters_to_lenders": "Non-renewal or repricing of leases could raise operating costs or disrupt service to customers, which would weaken cash flow.",
+        "quote": "we lease a substantial portion of our fiber network from several other communication companies under arrangements that will periodically need to be renewed or replaced to support our current network operations",
+        "source": "risk factors"
+      },
+      {
+        "point": "As a critical infrastructure provider, Lumen faces ongoing cyber threats and reports occasional security incidents and service disruptions.",
+        "why_it_matters_to_lenders": "A serious breach or outage could cause customer losses, remediation costs and higher ongoing security spending, all of which reduce cash available for debt service.",
+        "quote": "We experience occasional security incidents and service disruptions in the ordinary course of business",
+        "source": "risk factors"
+      },
+      {
+        "point": "Weather events can interrupt the company's ability to deliver services across its network.",
+        "why_it_matters_to_lenders": "Outages and repair costs from such events can reduce revenue and increase capital spending.",
+        "quote": "Weather events such as severe flooding, wildfires and hurricanes can impact our ability to deliver services",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What were the net proceeds of the $5.75 billion AT&T sale after post-closing adjustments, taxes and costs, and how much will go to repaying specific debt tranches?",
+      "What are the debt maturities for the next five years, which credit facilities and covenants apply, and how much headroom is there under each covenant after the divestiture?",
+      "What is the expected rate of decline in Harvest and legacy copper revenue, and what growth in PCF and other Grow products is needed to keep free cash flow after interest stable as a single-segment company?"
+    ]
+  },
+  "input_tokens": 20215,
+  "output_tokens": 2209,
+  "cost_usd": 0.06252
+}

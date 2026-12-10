@@ -1,0 +1,66 @@
+{
+  "ticker": "AAP",
+  "section": {
+    "business_in_one_line": "Advance Auto Parts is a North American automotive aftermarket parts retailer and distributor. It ran 4,305 stores at fiscal year-end 2025, serves professional and DIY customers, and had net sales of $8.6 billion from continuing operations.",
+    "key_credit_risks": [
+      {
+        "point": "Continuing operations did not generate cash in fiscal 2025, and the business was still loss-making at the operating line.",
+        "why_it_matters_to_lenders": "Operating cash flow was negative, so debt service in 2025 depended on cash already on the balance sheet (Worldpac sale and note proceeds) and not on earnings.",
+        "quote": "Cash flows used in operating activities from continuing operations was $46 million during fiscal 2025",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Interest expense rose to $139 million from $81 million after the company added debt in the third quarter of fiscal 2025, against an operating loss of $43 million.",
+        "why_it_matters_to_lenders": "Operating income did not cover interest expense in fiscal 2025, so interest coverage is negative until operating profit recovers.",
+        "quote": "interest expense increased as compared to the fifty-two weeks ended December 28, 2024, due to an increase in the principal amount of interest bearing long-term debt in the third quarter of fiscal 2025.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The restructuring is not finished in cash terms. The company expects further cash charges, mainly lease exit costs, and warns that actual costs could be higher.",
+        "why_it_matters_to_lenders": "These charges will use cash in fiscal 2026, and benefits from the restructuring are not assured.",
+        "quote": "the Company expects to incur approximately $30 million to $40 million of additional restructuring charges through fiscal 2026",
+        "source": "risk factors"
+      },
+      {
+        "point": "After closing about 500 stores, the company is opening stores more slowly than competitors, which puts its market position and sales at risk.",
+        "why_it_matters_to_lenders": "Net sales fell 5.4% in fiscal 2025, and further sales erosion would make it harder to recover profit and cover fixed charges.",
+        "quote": "some of the Company's competitors are opening new stores at a significantly higher pace than the Company is currently opening new stores, threatening the Company's competitive position in certain markets.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company depends on vendor payment terms, and its fiscal 2025 operating cash outflow was partly caused by lower accounts payable. A major vendor also filed for Chapter 11 in the third quarter, which led to a $28 million credit-loss charge.",
+        "why_it_matters_to_lenders": "If suppliers tighten terms or fail, working capital needs could rise at a time when operating cash flow is already negative.",
+        "quote": "The Company is dependent on its vendors continuing to supply it with quality products on payment terms that are favorable to the Company.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The company issued $1.95 billion of Senior Unsecured Notes in fiscal 2025 and redeemed its 5.90% Senior Notes that were due in March 2026. This removed the near-term maturity and added debt.",
+        "why_it_matters_to_lenders": "The near-term refinancing risk on the 2026 notes is gone, but the new unsecured notes are debt that ranks behind any secured ABL borrowings and that operating results must service.",
+        "quote": "Issuance of $1.95 billion in Senior Unsecured Notes (as defined below) and redemption of the Company's 5.90% Senior Notes due March 9, 2026",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The 2021 revolving credit facility was terminated and replaced with an asset-based revolver (ABL Facility). The extract does not give its size, borrowing base, maturity or covenants.",
+        "why_it_matters_to_lenders": "An ABL lends against inventory and receivables, so availability depends on collateral. Any secured ABL borrowings would rank ahead of unsecured lenders on those assets.",
+        "quote": "which was replaced by a new asset-based loan revolving credit facility",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Cash balances rose after the Worldpac sale and the note issuance. The notes raised net proceeds of $1.6 billion after the redemption of the 2026 notes, and the cash earns interest income.",
+        "why_it_matters_to_lenders": "Cash is the main support for debt service while operating cash flow is negative. Interest income on that cash fell into other income and will shrink as cash is spent.",
+        "quote": "higher interest income earned from higher cash and cash equivalent balances held",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the size, borrowing base, maturity, financial covenants and current availability of the ABL Facility, and what are the maturities and covenants of the $1.95 billion Senior Unsecured Notes?",
+      "What is the year-end cash balance, and what operating cash flow and capital spending does management expect in fiscal 2026 after the $30 million to $40 million of remaining restructuring cash costs? When does management expect operating income to cover the higher interest expense?",
+      "How much of the fiscal 2025 operating cash outflow came from lower accounts payable? Have suppliers or any supply chain financing providers changed payment terms or limits since the vendor Chapter 11 filing and the tariff increases?"
+    ]
+  },
+  "input_tokens": 27675,
+  "output_tokens": 3283,
+  "cost_usd": 0.08818
+}

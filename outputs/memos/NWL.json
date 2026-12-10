@@ -1,0 +1,47 @@
+{
+  "ticker": "NWL",
+  "section": {
+    "business_in_one_line": "Newell Brands is a global consumer goods company that sells brands such as Rubbermaid, Sharpie, Graco, Coleman and Yankee Candle through three segments (Home and Commercial Solutions, Learning and Development, Outdoor and Recreation) and is in the middle of a multi-year turnaround.",
+    "key_credit_risks": [
+      {
+        "point": "Sales depend on a few large retailers (Amazon was about 17% and Walmart about 13% of 2025 net sales), and these customers have no binding purchase commitments.",
+        "why_it_matters_to_lenders": "Orders can be cut or cancelled at short notice, which would reduce the cash flow available for debt service.",
+        "quote": "the Company generally does not have long-term supply or binding contracts or guarantees of minimum purchases with its largest customers",
+        "source": "risk factors"
+      },
+      {
+        "point": "The turnaround and restructuring plan, which is the basis for expected margin and cash flow improvement and deleveraging, may fall short of its targets or cost more than planned.",
+        "why_it_matters_to_lenders": "If savings fall short or costs run over, the cash flow available for debt reduction would be lower than planned.",
+        "quote": "These initiatives may not be substantially completed in the expected timeframe, may be more costly to implement than expected, or may not fully achieve the anticipated cost savings.",
+        "source": "risk factors"
+      },
+      {
+        "point": "New 2025 U.S. tariffs, mainly on goods from China, have raised costs for a company that sources a significant amount of its products from outside the U.S.",
+        "why_it_matters_to_lenders": "If mitigation falls short, margins and operating cash flow would be squeezed.",
+        "quote": "there can be no assurance as to the extent to which the Company will be able to offset the impact through mitigation actions",
+        "source": "risk factors"
+      },
+      {
+        "point": "Retailer pricing power limits the Company's ability to pass through input, labor and tariff cost inflation.",
+        "why_it_matters_to_lenders": "Margin compression from costs it cannot recover reduces earnings available to cover interest and principal.",
+        "quote": "There is no assurance that we will be able to fully offset any such cost increases through cost reduction programs or price increases of our products, especially given the competitive environment.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The Baby business unit, part of the Graco and NUK business within the L&D segment, relies on one third-party supplier for products that make up most of its sales. That supplier owns the intellectual property for many of those products.",
+        "why_it_matters_to_lenders": "A supply disruption or a change in terms would hit that unit's sales, and the Company could not easily replace the supplier.",
+        "quote": "the Baby business unit within the Company\u2019s L&D segment has a single source of supply for products that comprise a majority of its sales",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What are the debt maturities for the next 24 to 36 months, what credit facilities and covenants apply, and how much headroom is there under the covenants? The liquidity extract has no debt, facility or covenant data.",
+      "What operating cash flow and leverage reduction does the 2026 plan assume, and how much of it relies on the Productivity Plan savings, working capital release and tariff mitigation? What are the expected cash restructuring costs?",
+      "What is the status of pricing, contract terms and shelf-space discussions with Amazon and Walmart, and what volume or margin loss is assumed if either customer cuts orders or demands lower prices?"
+    ]
+  },
+  "input_tokens": 27035,
+  "output_tokens": 2440,
+  "cost_usd": 0.07847
+}

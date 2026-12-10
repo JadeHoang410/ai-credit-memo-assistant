@@ -1,0 +1,66 @@
+{
+  "ticker": "SJM",
+  "section": {
+    "business_in_one_line": "The J. M. Smucker Company makes and sells branded packaged food, coffee and pet products, mainly in the U.S. Its main products are coffee, frozen handhelds (Uncrustables), peanut butter, pet food and Hostess sweet baked goods.",
+    "key_credit_risks": [
+      {
+        "point": "Sales depend on a few retail customers. Walmart, including Sam's Club, was 34 percent of 2026 net sales and 29 percent of trade receivables.",
+        "why_it_matters_to_lenders": "Losing or repricing one large account would hit cash flow and the receivables balance, and cash flow is the main source of debt repayment.",
+        "quote": "During 2026, our top 10 customers, collectively, accounted for approximately 60 percent of consolidated net sales.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Substantially all coffee production is at one New Orleans site, and the company names KDP as the single-source supplier of liquid coffee for Away From Home. Coffee is a core category.",
+        "why_it_matters_to_lenders": "A hurricane or a supplier failure could stop output in a core category, and insurance may not cover the loss.",
+        "quote": "substantially all of our coffee production takes place in New Orleans, Louisiana and is subject to risks associated with hurricane and other weather-related events",
+        "source": "risk factors"
+      },
+      {
+        "point": "Input costs (green coffee, peanuts, flour, sugar and others) are volatile and tied to macroeconomic conditions. The company describes continued elevated commodity and supply chain costs in 2026.",
+        "why_it_matters_to_lenders": "Cost spikes that cannot be passed on through pricing would reduce operating cash flow available for debt service.",
+        "quote": "volatility in commodity and other input costs could continue due to adverse macroeconomic conditions;",
+        "source": "risk factors"
+      },
+      {
+        "point": "The Hostess Brands acquisition (November 2023) may not deliver the expected benefits, and the company flags possible impairments of goodwill and intangibles.",
+        "why_it_matters_to_lenders": "Shortfalls would weaken earnings and equity. Shareholders' equity fell to $5,543.8 from $6,082.6 over the year.",
+        "quote": "we may not realize all of the anticipated benefits of the acquisition of Hostess Brands, or those benefits may take longer to realize than expected",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company faces putative class actions alleging Folgers canisters misstate the number of servings. No loss has been recorded, and the company says the outcome cannot be predicted.",
+        "why_it_matters_to_lenders": "A large judgment or settlement would be an unreserved cash outflow, and sales of the product could suffer as well.",
+        "quote": "if we are required to pay significant damages, our business and financial results could be adversely impacted",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "Total debt was $6,963.7 at April 30, 2026, down from $7,677.6. $421.0 of commercial paper was outstanding. The $2.0 billion revolver backs the commercial paper program and matures in March 2030.",
+        "why_it_matters_to_lenders": "Commercial paper outstanding reduces the revolver capacity available, so short-term funding relies on the bank group staying committed.",
+        "quote": "We have available a $2.0 billion unsecured revolving credit facility with a group of ten banks that matures in March 2030.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Management expects cash on hand, operating cash flow and facilities to cover the next 12 months, including $150.0 of principal due in 2027. It warns that financing and refinancing could become costlier or harder to obtain. The maturity table shows $1,250.0 of debt due in 2028-2029.",
+        "why_it_matters_to_lenders": "Near-term coverage looks supported (2026 free cash flow was $1,156.2, against dividends of $464.7). Refinancing the later maturities depends on market access.",
+        "quote": "we may experience an increase in the cost or the difficulty to obtain debt or equity financing, or to refinance our debt in the future",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company reports covenant compliance and expects it to continue. The extract does not give the covenant levels or the headroom.",
+        "why_it_matters_to_lenders": "Headroom under the covenants cannot be assessed from these extracts. A covenant breach could restrict the revolver and commercial paper backstop.",
+        "quote": "We are in compliance with all our debt covenants as of April 30, 2026, and expect to be for the next 12 months.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the financial covenant definitions and levels in Note 8, and how much headroom is there under them? How would they be affected by impairment charges or a drop in EBITDA?",
+      "What is the plan to refinance the $1,250.0 of debt due in 2028-2029, and is further debt reduction planned beyond the required $150.0 in 2027, given the dividend of about $469 and a commercial paper balance that is lower than last year?",
+      "What is the estimated exposure from the Folgers serving-size class actions? How much of the Walmart relationship (34 percent of sales) is under contract or up for renegotiation, and what is the contingency plan if the New Orleans coffee plant is disrupted?"
+    ]
+  },
+  "input_tokens": 25302,
+  "output_tokens": 3913,
+  "cost_usd": 0.089734
+}

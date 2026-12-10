@@ -1,0 +1,66 @@
+{
+  "ticker": "BALL",
+  "section": {
+    "business_in_one_line": "Ball Corporation is a global maker of aluminum packaging, mainly beverage cans, with 2025 consolidated net sales of $13.16 billion, of which 48% came from North and Central America, 30% from EMEA and 16% from South America.",
+    "key_credit_risks": [
+      {
+        "point": "Total debt rose to $7.01 billion at year-end 2025 from $5.69 billion a year earlier, a $1.32 billion increase.",
+        "why_it_matters_to_lenders": "Higher debt means more cash goes to interest and principal and less cushion if earnings fall.",
+        "quote": "Total debt of $7.01 billion and $5.69 billion was outstanding at December 31, 2025 and 2024, respectively.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Ball spent $1.32 billion on share repurchases and $220 million on dividends in 2025 while operating cash flow was $1.26 billion, and plans another $600 million of buybacks in 2026. Net borrowings of $1.23 billion helped fund this.",
+        "why_it_matters_to_lenders": "Shareholder distributions that exceed internally generated cash are being financed partly with debt, which slows deleveraging.",
+        "quote": "The company plans to continue capital return to shareholders via an estimated $600 million in share repurchases in 2026.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Ball sells most of its products to a small group of large customers, and its contracts can be terminated in some circumstances.",
+        "why_it_matters_to_lenders": "Losing a major customer or a change in its terms would cut revenue and cash flow in a capital-intensive business that needs high plant utilisation.",
+        "quote": "We sell a majority of our packaging products to a relatively limited number of major beverage, personal care and household product companies, some of which operate in multiple geographical markets we serve.",
+        "source": "risk factors"
+      },
+      {
+        "point": "U.S. Customs and Border Protection challenged the tariff classification and duty rate on certain aluminum imports in September 2025. Ball has not recorded a reserve and cannot estimate the loss.",
+        "why_it_matters_to_lenders": "An unreserved and unquantified duty, interest and penalty claim could be a cash outflow that is not in current projections.",
+        "quote": "While the outcome of this matter is uncertain at this time, the company believes it is reasonably possible any such additional tariffs, interest and penalties could be owed and impact our results of operations.",
+        "source": "risk factors"
+      },
+      {
+        "point": "About 53% of 2025 net sales came from outside the U.S. A significant share of assets, debt and earnings is in non-U.S. currencies, including those of Argentina, Egypt and Turkey.",
+        "why_it_matters_to_lenders": "Currency moves and emerging-market instability can lower reported earnings and cash flow available to service dollar debt, and hedges may not fully offset them.",
+        "quote": "The company\u2019s financial results are exposed to currency exchange rate fluctuations and a significant proportion of assets, liabilities and earnings are denominated in non-U.S. dollar currencies.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "In November 2025 Ball refinanced its senior credit facilities into a $1.50 billion term loan and revolvers of up to $2.00 billion, both maturing in November 2030. About $1.95 billion of the committed revolvers was undrawn at year-end. Other 2025 refinancing included new 2032 and 2033 notes and redemption of the 2028 and 2026 notes.",
+        "why_it_matters_to_lenders": "The 2025 refinancing pushed the bank maturities out to 2030 and added committed liquidity, but the extracts do not give the schedule of bond maturities.",
+        "quote": "The company\u2019s senior credit facilities include a $1.50 billion term loan and long-term multi-currency revolving facilities that mature in November 2030, which provide the company with up to U.S. dollar equivalent of $2.00 billion.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The tightest covenant caps leverage at 4.5 times. Ball was in compliance at year-end and says it could borrow another $2.66 billion without breaching its covenants. The actual ratio is not given in the extracts.",
+        "why_it_matters_to_lenders": "Headroom depends on earnings holding up, and debt-funded buybacks or acquisitions would use it up.",
+        "quote": "The most restrictive of our debt covenants requires us to maintain a leverage ratio (as defined) of no greater than 4.5 times.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Ball also uses receivables factoring programs (limits of about $1.82 billion) and supplier finance programs ($424 million of confirmed obligations outstanding at year-end 2025).",
+        "why_it_matters_to_lenders": "If banks reduced or withdrew these programs, working capital would absorb cash, though Ball says its payment terms do not depend on supplier participation.",
+        "quote": "The amount of obligations outstanding that the company confirmed as valid to the financial institutions under the company's programs was $424 million and $423 million at December 31, 2025 and 2024, respectively.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What was the leverage ratio under the 4.5x covenant at December 31, 2025, and what ratio level would lead you to cut the planned $600 million of 2026 share repurchases?",
+      "What is the possible size of the U.S. Customs and Border Protection duty claim, and how would paying it affect 2026 cash flow and covenant headroom?",
+      "What is the bond and term loan maturity schedule for 2026 to 2030, and how much of 2026 capital expenditures (about $600 million, of which $320 million is committed) and shareholder returns will be funded from operating cash flow versus new borrowing?"
+    ]
+  },
+  "input_tokens": 26131,
+  "output_tokens": 3550,
+  "cost_usd": 0.087762
+}

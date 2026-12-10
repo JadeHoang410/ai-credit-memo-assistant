@@ -1,0 +1,66 @@
+{
+  "ticker": "URI",
+  "section": {
+    "business_in_one_line": "United Rentals is the largest equipment rental company in the world, renting general and specialty equipment mainly in the United States and Canada through 1,768 rental locations, with a smaller presence in Europe, Australia and New Zealand.",
+    "key_credit_risks": [
+      {
+        "point": "Total debt was $14.2 billion at year-end 2025, of which $4.1 billion (29 percent) carries variable interest rates.",
+        "why_it_matters_to_lenders": "A large debt load takes a substantial share of cash flow for debt service, and higher market rates raise interest cost on the variable portion.",
+        "quote": "At December 31, 2025, our total indebtedness was $14.2 billion.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Demand depends on private non-residential construction and industrial activity, and the company has a fixed-cost base that magnifies the effect of weaker demand on margins.",
+        "why_it_matters_to_lenders": "In a downturn, lower revenue and rates combined with fixed costs would reduce the cash flow available to service debt.",
+        "quote": "Such decreases have adversely affected our operating results by causing our revenues to decline and, because certain of our costs are fixed, our operating margins to be reduced.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Shareholder distributions are large relative to free cash flow: 2025 share repurchases ($1.969 billion) plus dividends ($464 million) came to $2.433 billion, against free cash flow of $2.181 billion, and a new $5.0 billion repurchase program is planned.",
+        "why_it_matters_to_lenders": "Distributions above free cash flow are funded from borrowings or cash, which limits debt reduction and cash reserves.",
+        "quote": "Free cash flow for the year ended December 31, 2025 was $2.181 billion, an increase of $123, or 6.0 percent, as compared to $2.058 billion for the year ended December 31, 2024.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Availability under the ABL and receivables securitization facilities, the main sources of liquidity, depends on the value of the collateral supporting them, and the ABL agent has some discretion over that value.",
+        "why_it_matters_to_lenders": "If equipment or receivable values fall, available borrowing capacity could shrink at the point when the company most needs liquidity.",
+        "quote": "our access to credit under the ABL facility and the accounts receivable securitization facility is potentially subject to significant fluctuations depending on the value of the borrowing base of eligible assets as of any measurement date",
+        "source": "risk factors"
+      },
+      {
+        "point": "The cost of new rental equipment has risen, including from tariffs, and the company spent $2.736 billion net on rental capital expenditures in 2025.",
+        "why_it_matters_to_lenders": "Higher fleet replacement costs absorb more operating cash flow and leave less for debt repayment.",
+        "quote": "The cost of new equipment for use in our rental fleet has increased, and could continue to increase in the future, due to increased material costs for our suppliers (including tariffs on raw materials) or other factors beyond our control.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "The $1.459 billion accounts receivable securitization facility expires on June 24, 2026, and extension requires agreement from the purchasers.",
+        "why_it_matters_to_lenders": "If the facility is not extended or replaced, the company would need to find other funding, probably by drawing on the ABL facility, which had $2.822 billion of borrowing capacity at year-end.",
+        "quote": "the accounts receivable securitization facility expires on June 24, 2026 and may be extended on a 364-day basis by mutual agreement with the purchasers under the facility.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The only ABL financial covenant (fixed charge coverage ratio) is not currently applicable, but it would apply if availability fell below the 10 percent threshold.",
+        "why_it_matters_to_lenders": "Covenant protection for the ABL lenders is limited to periods of low availability, so the covenant would not give early warning of deterioration.",
+        "quote": "the fixed charge coverage ratio covenant under the ABL facility will only apply in the future if specified availability under the ABL facility falls below 10 percent of the maximum revolver amount under the ABL facility for five consecutive business days.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company is rated Ba1 by Moody's and BB+ by S&P, both with a stable outlook, and relies on its ratings to access capital markets.",
+        "why_it_matters_to_lenders": "A downgrade would raise funding costs and could limit refinancing options, including for the $1.577 billion of debt and finance lease principal due in 2026.",
+        "quote": "Lower credit ratings generally result in higher borrowing costs and reduced access to debt capital markets.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the plans and timing to extend or replace the accounts receivable securitization facility that expires June 24, 2026, and to repay or refinance the $1.577 billion of debt and finance lease principal due in 2026?",
+      "With 2025 buybacks and dividends exceeding free cash flow and $1.15 billion of buybacks planned for 2026 under the new program, what leverage target governs the pace of repurchases, and what conditions would lead you to reduce them?",
+      "How much of the roughly $2.7 billion in net annual rental capital expenditure could be cut in a downturn, and how would that affect fleet age, maintenance cost and ABL borrowing base availability?"
+    ]
+  },
+  "input_tokens": 25359,
+  "output_tokens": 4171,
+  "cost_usd": 0.092428
+}

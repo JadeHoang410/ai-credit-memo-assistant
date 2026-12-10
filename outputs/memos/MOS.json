@@ -1,0 +1,66 @@
+{
+  "ticker": "MOS",
+  "section": {
+    "business_in_one_line": "Mosaic is a Tampa-based producer of phosphate and potash crop nutrients, with mines in Florida, Brazil, Peru, Saskatchewan and New Mexico, and a large Brazilian distribution business.",
+    "key_credit_risks": [
+      {
+        "point": "Crop nutrient prices and volumes are cyclical, and the company has previously curtailed production when demand fell.",
+        "why_it_matters_to_lenders": "Cash flow available for debt service can fall quickly in a downturn, because lower sales raise fixed costs as a percentage of sales.",
+        "quote": "As a result, crop nutrient prices and volumes have been, and are expected to continue to be, volatile.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "In Brazil the company guarantees customers' bank financing and extends trade credit, which exposes it to customer defaults.",
+        "why_it_matters_to_lenders": "Defaults would lead to guarantee payments and receivable losses, which reduce cash available to repay debt.",
+        "quote": "In Brazil, where there are fewer third-party financing sources available to farmers, we also have several programs under which we guarantee customers\u2019 financing from financial institutions that they use to purchase our products.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Seasonal demand means the company must fund inventory ahead of the planting seasons.",
+        "why_it_matters_to_lenders": "Working capital needs rise before cash is collected, which makes the company rely on short-term liquidity and market access.",
+        "quote": "The seasonal nature of our businesses requires significant working capital for inventory in advance of the planting seasons.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Brazilian subsidiaries fund inventory purchases with U.S. dollar liabilities, and Canadian entities have mostly U.S. dollar sales but Canadian dollar costs.",
+        "why_it_matters_to_lenders": "A strengthening dollar can reduce net earnings through currency losses and cash flow volatility, which can reduce debt service capacity.",
+        "quote": "However, we finance our Brazilian inventory purchases with U.S. dollar-denominated liabilities.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Some tax authorities require payment of reassessments before disputes are resolved.",
+        "why_it_matters_to_lenders": "Cash paid on contested assessments can be tied up for long periods and reduce liquidity.",
+        "quote": "This may result in tying up significant funds and/or creating adverse treasury and credit risks that may interrupt, impede or otherwise materially affect our business operations.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "In November 2025 the company issued $900 million of senior notes maturing in 2029 and 2030.",
+        "why_it_matters_to_lenders": "These are new public debt claims that mature in 2029 and 2030, and the extracts do not state how they rank against bank debt or whether they are secured.",
+        "quote": "In November 2025, we completed a $900 million public bond offering, consisting of $500 million aggregate principal amount of 4.350% senior notes due 2029 and $400 million aggregate principal amount of 4.600% senior notes due 2030.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company says its funding depends on operating cash flow, committed credit facilities and debt financing, and warns that a weaker financial performance could limit its financing.",
+        "why_it_matters_to_lenders": "If markets tighten or results weaken, the company could need to cut capital expenditure or accept worse financing terms, and the extracts give no facility size, maturity or covenants to assess this.",
+        "quote": "Our ability to fund operations, meet obligations, and pursue strategic initiatives depends on maintaining sufficient liquidity and access to capital markets.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Credit ratings affect the company's borrowing cost and market access.",
+        "why_it_matters_to_lenders": "A downgrade would raise the company's interest costs and restrict its access to credit markets, which are its main sources of refinancing.",
+        "quote": "Our credit ratings significantly affect our cost of borrowing and access to financing.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the size, maturity, financial covenants and current availability of the committed credit facilities, and what is the full debt maturity schedule beyond the 2029 and 2030 notes?",
+      "How much of the exposure from guaranteed Brazilian customer financing and trade receivables is outstanding, and what have credit losses been in recent years?",
+      "What cash do you expect to get from the Carlsbad sale and the deferred payments on the Patos de Minas and Taquari sales, and how will you use it: debt reduction, capital expenditure or working capital?"
+    ]
+  },
+  "input_tokens": 29625,
+  "output_tokens": 2993,
+  "cost_usd": 0.08918
+}

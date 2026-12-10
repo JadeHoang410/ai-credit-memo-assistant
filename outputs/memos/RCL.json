@@ -1,0 +1,66 @@
+{
+  "ticker": "RCL",
+  "section": {
+    "business_in_one_line": "Royal Caribbean Group owns and operates three global cruise brands (Royal Caribbean, Celebrity Cruises, Silversea) and holds 50% of TUI Cruises, with a combined fleet of 69 ships and about 179,720 berths at December 31, 2025.",
+    "key_credit_risks": [
+      {
+        "point": "Ships on order carry a large remaining payment burden, with $9.1 billion of ship purchase obligations due through 2028 and the largest instalment ($4.6 billion) in 2028.",
+        "why_it_matters_to_lenders": "Only $1.0 billion of the $11.3 billion cost has been deposited, so most of the cost will be paid from future cash flow and new borrowing, which ranks alongside existing debt service.",
+        "quote": "As of December 31, 2025, the aggregate cost of our ships on order, excluding any ships on order by our Partner Brands, was approximately $11.3 billion, of which we had deposited $1.0 billion.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "About 64% of the ship-order cost is exposed to the Euro, while revenue is mainly sourced from North America.",
+        "why_it_matters_to_lenders": "A stronger Euro raises the dollar cost of the newbuild program and the cash needed to fund it, unless it is hedged (hedge coverage is not stated in the extract).",
+        "quote": "Approximately 64.1% of the aggregate cost is exposed to fluctuations in the Euro exchange rate at December 31, 2025.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Scheduled interest on debt totals $5.6 billion, including $994 million in 2026, and part of the debt bears variable rates.",
+        "why_it_matters_to_lenders": "Fixed interest charges take a large share of operating cash flow, and a rise in rates would increase the variable-rate portion.",
+        "quote": "Long-term debt obligations mature at various dates through fiscal year 2042 and bear interest at fixed and variable rates.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Shareholder distributions rose sharply in 2025, with $1.2 billion of buybacks and $824 million of dividends against $107 million of dividends in 2024.",
+        "why_it_matters_to_lenders": "Cash paid to shareholders is not available for debt reduction or for funding the newbuild program.",
+        "quote": "$1.2 billion in repurchases of common stock and $824 million in dividend payments in 2025 compared to $107 million in 2024",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company has chosen not to insure ships against business interruption, and its war risk cover can be cancelled at short notice.",
+        "why_it_matters_to_lenders": "If a ship is out of service for a long period, lost revenue is not recovered through insurance, which could weaken cash flow available for debt service.",
+        "quote": "We do not carry business interruption insurance for our ships based on our evaluation of the risks involved and protective measures already in place, as compared to the cost of insurance.",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "Operating cash flow of $6.5 billion in 2025 exceeded the $5.0 billion used in investing activities.",
+        "why_it_matters_to_lenders": "Internally generated cash covered 2025 capital spending, but the 2025 result rests on higher operating income and may not hold if demand weakens.",
+        "quote": "increased by $1.2 billion to $6.5 billion for the year ended December 31, 2025, compared to $5.3 billion in 2024",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Committed financing covers about 80% of the cost of the five Global Brand ships on order, backed by sovereign guarantees, but the Celebrity River Cruises ships are excluded.",
+        "why_it_matters_to_lenders": "This lowers the cash the company must raise for most newbuilds, but the river ships and the remaining roughly 20% of cost still need to be funded.",
+        "quote": "We have committed financing arrangements in place covering approximately 80% of the cost of the ship for the five ships on order for our Global Brands, all of which include sovereign financing guarantees, excluding ships on order for Celebrity River Cruises.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The company expects about $5 billion of capital expenditure in 2026 on ships already on order, excluding Partner Brand ships.",
+        "why_it_matters_to_lenders": "This is a large cash call in the next year, and it does not include the January 2026 commitment for 10 more river ships or any other new orders.",
+        "quote": "As of December 31, 2025, we anticipate overall full year capital expenditures, based on our existing ships on order, will be approximately $5 billion for 2026.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What are the scheduled debt maturities for 2026-2030, and how much cash and undrawn revolver capacity is available against them? The extracts give no maturity table, cash balance, revolver size or covenant terms.",
+      "What share of the $11.3 billion ship order book is hedged against the Euro, and what are the funding plans for the Celebrity River Cruises ships and the 10 additional river ships committed in January 2026?",
+      "What is the policy on buybacks and dividends relative to debt reduction and leverage targets, and which covenants (if any) limit distributions?"
+    ]
+  },
+  "input_tokens": 23427,
+  "output_tokens": 3203,
+  "cost_usd": 0.078884
+}

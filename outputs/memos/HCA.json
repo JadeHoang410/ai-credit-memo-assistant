@@ -1,0 +1,60 @@
+{
+  "ticker": "HCA",
+  "section": {
+    "business_in_one_line": "HCA Healthcare operates 190 hospitals, 121 freestanding ambulatory surgery centers and 31 freestanding endoscopy centers in 19 U.S. states and England, and reported 2025 revenues of $75,600 million.",
+    "key_credit_risks": [
+      {
+        "point": "Close to half of revenue comes from Medicare and Medicaid, so changes in government payment policy flow directly into cash flow.",
+        "why_it_matters_to_lenders": "Cuts to government reimbursement would reduce the operating cash flow available for debt service, and private payers may follow the cuts.",
+        "quote": "Specifically, we derived 45.4% of our revenues from the Medicare and Medicaid programs in 2025.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The 2025 Federal Budget Act (FBA) requires caps on Medicaid state directed payments (SDPs) tied to Medicare rates instead of commercial rates, and HCA expects this to affect payment rates in Texas and other states where it operates.",
+        "why_it_matters_to_lenders": "Supplemental and SDP revenue in key states could fall, and the size and timing of the loss are not quantified in the extracts.",
+        "quote": "a change that we anticipate will impact payment rates in many states in which we operate, including Texas",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Medicare outpatient payment cuts are already in effect, including a 340B-related offset that began in 2026 and may be accelerated, along with site-neutral payment expansion.",
+        "why_it_matters_to_lenders": "These cuts reduce outpatient revenue and margins for several years, and payments from Medicare, which is about 15% of revenue, are growing more slowly than costs if rate updates (2.6% for 2026) trail cost inflation.",
+        "quote": "additional reductions to payments for non-drug item and services took effect in calendar year 2026 and will continue for several years, until the past invalidated payments are offset.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Facilities are heavily concentrated in Florida and Texas, and both states are exposed to the Medicaid funding changes and hurricane risk noted elsewhere in the filing.",
+        "why_it_matters_to_lenders": "A regulatory, economic or weather event in either state would affect a large share of earnings and cash flow at the same time, with little diversification to offset it.",
+        "quote": "Our facilities are heavily concentrated in Florida and Texas, which makes us sensitive to regulatory, economic, public health, environmental and competitive conditions and changes in those states.",
+        "source": "risk factors"
+      },
+      {
+        "point": "HCA is exposed to government investigations, qui tam suits and payer audits, and a resolution involving conduct considered systemic could be material.",
+        "why_it_matters_to_lenders": "Large settlements, repayments or penalties would be a cash claim ahead of debt service, and exclusion from Medicare or Medicaid would threaten core revenue.",
+        "quote": "Depending on whether the underlying conduct in these or future inquiries or investigations could be considered systemic, their resolution could have a material, adverse effect on our financial position, results of operations and liquidity.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "HCA lists inability to generate enough cash to service all debt, or to refinance on favorable terms, as a principal risk, but the extracts give no maturity schedule, debt amounts or facility sizes.",
+        "why_it_matters_to_lenders": "Refinancing capacity cannot be assessed from these extracts, and the debt note and MD&A liquidity section are needed for maturities and available liquidity.",
+        "quote": "We may not be able to generate sufficient cash to service all of our indebtedness and may not be able to refinance our indebtedness on favorable terms.",
+        "source": "risk factors"
+      },
+      {
+        "point": "HCA states that its debt agreements restrict how it can operate, but the extracts do not give the specific covenants or headroom.",
+        "why_it_matters_to_lenders": "Covenant restrictions could limit new debt, dividends or asset sales, and covenant terms should be compared with our proposed facility.",
+        "quote": "Our debt agreements contain restrictions that limit our flexibility in operating our business.",
+        "source": "risk factors"
+      }
+    ],
+    "questions_for_management": [
+      "What is your estimate, by year and by state (Texas and Florida first), of the revenue and EBITDA effect of the FBA limits on provider taxes and SDP arrangements, and what mitigation is planned?",
+      "What are the debt maturities over the next five years, how much revolver capacity is available, and what financial covenants apply, with current headroom?",
+      "What is the combined annual effect on outpatient revenue of the 340B offset (including the possible acceleration in 2027), expanded site-neutral payments and the phase-out of the inpatient-only list?"
+    ]
+  },
+  "input_tokens": 27284,
+  "output_tokens": 2948,
+  "cost_usd": 0.084048
+}

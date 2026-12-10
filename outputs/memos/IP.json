@@ -1,0 +1,47 @@
+{
+  "ticker": "IP",
+  "section": {
+    "business_in_one_line": "International Paper makes containerboard and corrugated packaging from renewable fiber, with mills and plants in North America, Latin America, Europe and North Africa, and reported 2025 net sales of $23.63 billion across two segments (Packaging Solutions North America and Packaging Solutions EMEA).",
+    "key_credit_risks": [
+      {
+        "point": "The company lists its own debt level as a risk to its financial condition, after the DS Smith acquisition added to its debt and foreign-currency exposure.",
+        "why_it_matters_to_lenders": "The extract gives no debt amounts or leverage figures, so the analyst must size this risk from the financial statements, but the company itself flags that debt could limit its flexibility.",
+        "quote": "The level of our indebtedness could adversely affect our financial condition and impair our ability to operate our business.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company plans to split into two public companies (North America and EMEA) around the end of 2026 or early 2027, and says the split may be delayed or not happen.",
+        "why_it_matters_to_lenders": "A separation could change which entities hold the debt and cash flows that support repayment, and the extract does not say how existing debt would be allocated.",
+        "quote": "The proposed separation of our EMEA packaging business may not be completed, on the currently contemplated timeline or at all.",
+        "source": "risk factors"
+      },
+      {
+        "point": "IP has taken on guarantor obligations for the DS Smith Euro Medium Term Notes programme and also carries variable rate debt.",
+        "why_it_matters_to_lenders": "The guarantee adds debt-like obligations of an acquired group, and variable rate debt raises interest cost if rates rise, which reduces cash available for repayment.",
+        "quote": "our obligations related to becoming the guarantor of the DS Smith Euro Medium Term Notes programme, risks associated with our variable rate debt",
+        "source": "risk factors"
+      },
+      {
+        "point": "Packaging prices and volumes move in cycles, and the company says past declines could recur.",
+        "why_it_matters_to_lenders": "Lower prices or volumes would reduce operating cash flow, which is the main source of debt service.",
+        "quote": "Product prices and sales volumes have fallen in the past, and there can be no assurance that this will not recur.",
+        "source": "risk factors"
+      },
+      {
+        "point": "The company has not always passed higher input costs (fiber, energy, freight, chemicals) on to customers, and recovery can lag cost increases.",
+        "why_it_matters_to_lenders": "Margin squeeze from unrecovered costs would lower cash flow available for debt service.",
+        "quote": "we have not always been able to, and may in the future be unable to, recoup past or future increases in the costs of any raw materials, energy sources or transportation sources from customers",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "How will existing debt, including the guarantee of the DS Smith Euro Medium Term Notes programme, be allocated between the North America and EMEA companies in the planned separation, and which entity would be borrower or guarantor of each facility and bond?",
+      "What are the debt maturities over the next three years, the split between fixed and variable rate debt, and the planned use of the $1.5 billion Global Cellulose Fibers sale proceeds received in January 2026?",
+      "In 2025, operating cash flow was $1.7 billion, while capital expenditures were about $1.9 billion and dividends were $977 million; how does the company plan to fund 2026 capital expenditures of $2.0 to $2.1 billion and the dividend, and what would it cut first if cash flow falls short?"
+    ]
+  },
+  "input_tokens": 28452,
+  "output_tokens": 2961,
+  "cost_usd": 0.086514
+}

@@ -1,0 +1,66 @@
+{
+  "ticker": "TSN",
+  "section": {
+    "business_in_one_line": "Tyson Foods is a vertically integrated US protein and prepared foods producer with five segments (Beef, Pork, Chicken, Prepared Foods, International), selling to retail, foodservice and export customers in about 140 countries and regions.",
+    "key_credit_risks": [
+      {
+        "point": "Earnings depend on livestock and feed costs that Tyson does not control and does not fully hedge; feed alone was about 52% of the cost of raising a domestic chicken in fiscal 2026.",
+        "why_it_matters_to_lenders": "If Tyson cannot pass on higher input costs, margins and operating cash flow, the main source of debt service, would fall.",
+        "quote": "While we use derivative financial instruments, primarily futures and options, to reduce the effect of changing prices and as a mechanism to procure the underlying commodity, we do not fully hedge against changes in commodity prices.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Walmart alone was 19.0% of fiscal 2026 sales and appears in every segment, and customers are consolidating and pushing for lower prices and tougher contract terms.",
+        "why_it_matters_to_lenders": "Losing this customer or accepting worse trade terms would reduce sales and operating income, and customer agreements are generally short-term.",
+        "quote": "Walmart Inc., which accounted for 19.0% of our sales in fiscal 2026",
+        "source": "risk factors"
+      },
+      {
+        "point": "Animal disease outbreaks (ASF, HPAI, New World screwworm and others) could cut livestock supply, force destruction of animals and lead to export restrictions.",
+        "why_it_matters_to_lenders": "A disease event could disrupt production and sales across several segments at once, reducing cash flow with little warning.",
+        "quote": "and if an outbreak of ASF were to occur in the United States, the Company\u2019s supply of hogs and pork could be materially impacted.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Foreign sales were $7.6 billion in fiscal 2026, including $4.8 billion of US exports, so tariffs, trade disputes and border closures could affect a large share of revenue.",
+        "why_it_matters_to_lenders": "Trade restrictions or currency moves could lower export volumes and prices, which would hurt earnings available for debt service.",
+        "quote": "Our sales to customers in foreign countries for fiscal 2026 totaled $7.6 billion, of which $4.8 billion related to export sales from the United States.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Part of the fiscal 2026 rise in operating cash flow came from stretching payables through supplier financing programs, and the same period had large payments for legal contingencies.",
+        "why_it_matters_to_lenders": "Cash flow helped by payables timing may not repeat, and a change in supplier financing availability could reverse the benefit.",
+        "quote": "due to higher days payable outstanding primarily resulting from increased usage of our supplier financing programs.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "Undrawn committed bank facilities total $3.25 billion (a $2.5 billion revolver maturing April 2030 and a $750 million revolving term loan maturing December 2028), with $824 million of cash and no commercial paper outstanding.",
+        "why_it_matters_to_lenders": "This gives a sizeable backstop for near-term maturities, but $562 million of the cash is held by foreign subsidiaries and the facilities carry covenants, including a minimum interest expense coverage ratio.",
+        "quote": "At October 3, 2026, amounts available for borrowing under our revolving credit and revolving term loan credit facilities totaled $3.25 billion.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Tyson has $848 million of current debt at year-end and expects to repay it from operating cash flow and other existing or new liquidity sources.",
+        "why_it_matters_to_lenders": "Repayment relies on operating cash flow or new financing, while capex is guided to $1.1 to $1.4 billion for fiscal 2027 and dividends were $704 million in fiscal 2026.",
+        "quote": "At October 3, 2026, we had current debt of $848 million, which we intend to pay with cash generated from our operating activities and other existing or new liquidity sources.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Net debt to EBITDA was 2.9x at year-end, down from 3.0x, and pricing on the bank facilities steps up if ratings fall below the current Baa2/BBB.",
+        "why_it_matters_to_lenders": "Leverage is moderate but leaves limited room for an earnings shock, and a downgrade would raise borrowing costs.",
+        "quote": "At October 3, 2026 and September 27, 2025, the ratio of our net debt to EBITDA was 2.9x and 3.0x, respectively.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "How much headroom is there under the minimum interest expense coverage ratio in the bank facilities, and what earnings decline would bring it close to the limit?",
+      "What is the outstanding balance under the supplier financing programs, and how much of the fiscal 2026 operating cash flow depended on higher days payable?",
+      "How does management prioritize fiscal 2027 capex of $1.1 to $1.4 billion, dividends and share buybacks against debt reduction, and what further payments for accrued legal contingencies are expected?"
+    ]
+  },
+  "input_tokens": 25037,
+  "output_tokens": 3241,
+  "cost_usd": 0.082484
+}

@@ -1,21 +1,21 @@
 {
   "measured": {
-    "ai_cost_per_memo": 0.1165,
+    "ai_cost_per_memo": 0.1009,
     "values_flagged_per_memo": 0.4,
-    "quotes_flagged_per_memo": 1.0,
-    "memo_step_measured": false
+    "quotes_flagged_per_memo": 0.02,
+    "memo_step_measured": true
   },
   "base_case": {
     "hours_saved": 7000.0,
-    "check_hours": 233.3,
-    "analyst_value": 433066.7,
-    "ai_usage_cost": 233.0,
+    "check_hours": 70.4,
+    "analyst_value": 443496.3,
+    "ai_usage_cost": 201.9,
     "run_cost": 120000,
-    "net_benefit_per_year": 312833.6,
-    "fte_released": 3.9,
-    "payback_months": 11.5,
-    "three_year_value": 638500.9
+    "net_benefit_per_year": 323294.4,
+    "fte_released": 4.0,
+    "payback_months": 11.1,
+    "three_year_value": 669883.2
   },
-  "breakeven_time_saved_share": 0.184,
+  "breakeven_time_saved_share": 0.176,
   "pilot_memos_per_arm": 63
 }

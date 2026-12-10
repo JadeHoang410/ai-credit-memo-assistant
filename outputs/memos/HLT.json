@@ -1,0 +1,47 @@
+{
+  "ticker": "HLT",
+  "section": {
+    "business_in_one_line": "Hilton is a global hotel company that earns most of its revenue from management and franchise fees on 9,158 properties (1,351,351 rooms) in 143 countries and territories, and also leases 40 hotels in its ownership segment.",
+    "key_credit_risks": [
+      {
+        "point": "The company describes its indebtedness as substantial and says it could limit its ability to pay debts, but the extracts do not give the amount, maturities or terms of that debt.",
+        "why_it_matters_to_lenders": "Required debt and interest payments take priority over other uses of operating cash flow, so the size and timing of the debt need to be established before the risk can be measured.",
+        "quote": "and our ability to pay our debts, and could require us to divert our cash flows from operations to make required debt or interest payments",
+        "source": "risk factors"
+      },
+      {
+        "point": "Fee revenue falls when the economy weakens, including the incentive management fees that depend on hotel profits, and Hilton says revenue has been volatile in past cycles.",
+        "why_it_matters_to_lenders": "A downturn could reduce the fee income that supports debt service, and incentive fees would fall faster than room revenue.",
+        "quote": "Also, declines in hotel profitability during an economic downturn directly affect the incentive portion of our management fees, which is based on hotel profitability measures.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Many of Hilton's costs are fixed, and the leased hotels in the ownership segment are hit hardest in a downturn.",
+        "why_it_matters_to_lenders": "If costs cannot be cut as fast as demand falls, profit and cash flow decline by more than revenue, which reduces cash available for debt service.",
+        "quote": "Economic downturns generally affect the results of our ownership segment more significantly than the results of our management and franchise segment due to the high fixed costs associated with operating a leased hotel.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Fee income depends on third-party owners and franchisees, who can terminate or fail to comply with their contracts.",
+        "why_it_matters_to_lenders": "Loss of owners or contracts would directly reduce the recurring fees that make up most of Hilton's revenue.",
+        "quote": "including the risk that owners or strategic partners may terminate or fail to comply with our management, franchise, joint venture or strategic partner contracts",
+        "source": "risk factors"
+      },
+      {
+        "point": "High inflation and interest rates have already delayed hotel openings and new development, which are the source of Hilton's fee growth.",
+        "why_it_matters_to_lenders": "Slower openings would reduce future fee growth, and any growth assumed in repayment projections would be at risk.",
+        "quote": "The current economic environment, including elevated levels of inflation and interest rates, has posed certain challenges to the execution of our growth strategy, which in some cases have included and may continue to include delays in openings and new development.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "What is the total debt outstanding, split into secured and unsecured and by maturity year, and how much falls due in the next 24 months?",
+      "Which credit facilities and notes carry financial covenants, what are the current covenant levels against the limits, and how much of the revolving facility is undrawn?",
+      "In a downturn, how much would Adjusted EBITDA fall, given the incentive management fees and the fixed costs of the 40 leased hotels, and how would that affect leverage and interest coverage?"
+    ]
+  },
+  "input_tokens": 27771,
+  "output_tokens": 2472,
+  "cost_usd": 0.080262
+}

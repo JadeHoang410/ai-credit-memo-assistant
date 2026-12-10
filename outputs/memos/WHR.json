@@ -1,0 +1,47 @@
+{
+  "ticker": "WHR",
+  "section": {
+    "business_in_one_line": "Whirlpool Corporation makes and sells major home appliances (laundry, refrigeration, cooking, dishwashers) and KitchenAid small appliances, mainly in North America and Latin America, with about $16 billion of net sales and 41,000 employees in 2025.",
+    "key_credit_risks": [
+      {
+        "point": "A single retailer, Lowe's, accounted for 15% of 2025 net sales and 44% of year-end receivables, and most sales are not under long-term contracts.",
+        "why_it_matters_to_lenders": "Losing Lowe's volume, or a Lowe's credit problem, would hit both cash flow and the collectability of a large share of receivables.",
+        "quote": "Lowe's represented approximately 44% and 38% of our consolidated accounts receivable as of December 31, 2025 and 2024, respectively.",
+        "source": "risk factors"
+      },
+      {
+        "point": "U.S. tariffs have raised the cost of raw materials and components, and foreign competitors' inventory pre-loading has delayed the benefit Whirlpool expected from tariffs.",
+        "why_it_matters_to_lenders": "Higher input costs without the expected pricing relief can compress margins and reduce cash available for debt service.",
+        "quote": "These actions have increased the cost of certain raw materials and components, impacting our cost of products sold",
+        "source": "risk factors"
+      },
+      {
+        "point": "Whirlpool names aggressive pricing by large, low-cost global competitors as a risk to its market share and financial performance.",
+        "why_it_matters_to_lenders": "Price competition can force Whirlpool to cut prices or spend more on promotions, which weakens margins and cash generation.",
+        "quote": "have aggressively priced their products and/or introduced new products to increase market share and expand into new geographies",
+        "source": "risk factors"
+      },
+      {
+        "point": "Whirlpool's portfolio transformation (Europe contributed to Beko Europe, MENA sold, Whirlpool India stake cut to about 40%) may not deliver the expected profit gains, and the company says this could limit its ability to fund other initiatives.",
+        "why_it_matters_to_lenders": "Debt repayment capacity depends on the smaller, retained business earning higher margins, and the filing says these benefits may be late or smaller than planned.",
+        "quote": "If we are unable to fully realize the anticipated benefits from our portfolio transformation, including increased profitability driven by higher-growth, higher-margin businesses, our ability to fund other initiatives may be adversely affected.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Whirlpool kept certain legacy EMEA legal liabilities when it contributed its European business to Beko Europe, and it says retained liabilities from divestitures have been material before.",
+        "why_it_matters_to_lenders": "These retained liabilities could require cash payments that are not offset by earnings from the divested business.",
+        "quote": "we agreed to retain certain liabilities relating to legacy EMEA legal matters (see Note 7) in connection with the European contribution transaction which closed in April 2024",
+        "source": "risk factors"
+      }
+    ],
+    "liquidity_and_refinancing": [],
+    "questions_for_management": [
+      "The extracts give no debt maturity schedule, credit facility terms or covenants. What are the maturities through 2028, the committed undrawn capacity and the financial covenants with current headroom? How much of the planned 2026 debt reduction depends on selling more of the Whirlpool India stake?",
+      "What is the amount and expected cash timing of the retained legacy EMEA legal liabilities (Note 7), and are they included in the free cash flow guidance?",
+      "What are the terms and expiry of the Lowe's relationship, and what is the 2026 net tariff cost after pricing and sourcing offsets, given that the dividend was cut from $1.75 to $0.90 per share and debt repayment was about $320 million in 2025?"
+    ]
+  },
+  "input_tokens": 26592,
+  "output_tokens": 2882,
+  "cost_usd": 0.082004
+}

@@ -1,0 +1,66 @@
+{
+  "ticker": "CCK",
+  "section": {
+    "business_in_one_line": "Crown Holdings is a global metal packaging manufacturer (aluminum and steel cans and ends, plus transit packaging) that made $12.4 billion of net sales in 2025, about 73% of it from beverage cans.",
+    "key_credit_risks": [
+      {
+        "point": "Crown has about $6 billion of debt, and interest takes a large share of its cash flow.",
+        "why_it_matters_to_lenders": "If cash generation weakens, there is less capacity to service and refinance this debt, and the Company says it may lack sufficient cash flow or borrowing availability to repay it.",
+        "quote": "As of December 31, 2025, the Company and its subsidiaries had approximately $6 billion of indebtedness, excluding unamortized discounts and debt issuance costs.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Aluminum and steel are 55% of cost of products sold, and pass-through of price increases to customers is incomplete.",
+        "why_it_matters_to_lenders": "Cost increases that cannot be recovered, including from tariffs, would cut operating income and cash available for debt service.",
+        "quote": "In 2025, consumption of aluminum and steel represented 47% and 8% of the Company\u2019s consolidated cost of products sold, excluding depreciation and amortization.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Customer concentration is high: the top ten customers are about 48% of sales, and two customers are each about 11-12%.",
+        "why_it_matters_to_lenders": "Losing or repricing one major customer could reduce revenue and cash flow materially.",
+        "quote": "The Company\u2019s top ten global customers represented in the aggregate approximately 48% of its 2025 consolidated net sales.",
+        "source": "risk factors"
+      },
+      {
+        "point": "Crown Cork has a $177 million asbestos accrual and about 59,900 claims outstanding, and the actual cost could exceed the accrual.",
+        "why_it_matters_to_lenders": "Asbestos payments ($19 million in 2025) reduce cash available for debt payments, and higher-than-estimated claims would increase that drain.",
+        "quote": "As of December 31, 2025, Crown Cork\u2019s accrual for pending and future asbestos-related claims and related legal costs was $177 million, including $125 million for unasserted claims.",
+        "source": "liquidity section"
+      },
+      {
+        "point": "Subsidiaries and joint ventures may be restricted from paying cash up to the parent, and 61% of sales are outside the U.S.",
+        "why_it_matters_to_lenders": "Cash held or earned abroad may not be available to service debt at the parent level.",
+        "quote": "As a result, the Company may not be able to access a portion of its cash flow to service the Company\u2019s debt.",
+        "source": "liquidity section"
+      }
+    ],
+    "liquidity_and_refinancing": [
+      {
+        "point": "Most of the term loans mature in 2027, the same year the $1,650 million revolver and the securitization facilities expire.",
+        "why_it_matters_to_lenders": "A single 2027 refinancing window for term debt and the main liquidity sources concentrates refinancing risk.",
+        "quote": "$32 million in 2026 and $1,730 million in 2027",
+        "source": "liquidity section"
+      },
+      {
+        "point": "A $400 million senior note falls due in September 2026, the nearest bond maturity.",
+        "why_it_matters_to_lenders": "It must be repaid from cash, revolver borrowings or new debt within about a year of the balance sheet date.",
+        "quote": "The Company\u2019s indebtedness includes its $400 million 4.25% senior notes due in September 2026",
+        "source": "liquidity section"
+      },
+      {
+        "point": "The senior secured credit facilities carry financial ratio covenants, and a breach could trigger default and acceleration across the debt.",
+        "why_it_matters_to_lenders": "The extract does not give covenant levels or headroom, so cushion cannot be assessed from it, and cross-default could accelerate other debt.",
+        "quote": "The Company\u2019s senior secured credit facilities require the Company to maintain specified financial ratios and satisfy other financial conditions.",
+        "source": "liquidity section"
+      }
+    ],
+    "questions_for_management": [
+      "What is the plan and timing to refinance the $400 million notes due September 2026, and the $1,730 million of term loans, $1,650 million of revolving credit facilities and securitization programs that mature or expire in 2027?",
+      "What are the financial covenant levels in the senior secured credit facilities, and how much headroom is there at December 31, 2025 and under downside cases?",
+      "What share of aluminum and steel cost increases, including tariffs, is passed through to customers under contract, and when do the contracts with the two largest customers (about 11-12% of sales each) come up for renewal?"
+    ]
+  },
+  "input_tokens": 27398,
+  "output_tokens": 3378,
+  "cost_usd": 0.088576
+}
