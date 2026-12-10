@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "WYNN",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "7,137,924",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total operating revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,118,384",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(625,556)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Interest expense, net of amounts capitalized",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "$ 327,334",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net income attributable to Wynn Resorts, Limited",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "620,633",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,352,653",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(660,433)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Capital expenditures, net of construction payables and retention",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "1,463,442",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "13,108,117",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(275,492)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Total Wynn Resorts, Limited stockholders' deficit",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "10,537,402",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7698,
+  "output_tokens": 953,
+  "latency_s": 4.71,
+  "cost_usd": 0.024926
+}

@@ -1,0 +1,78 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "SJM",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2026-04-30",
+    "revenue": {
+      "value_as_printed": "9,050.9",
+      "sign": "positive",
+      "source_line": "Net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "360.2",
+      "sign": "positive",
+      "source_line": "Operating Income (Loss)",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "381.2",
+      "sign": "positive",
+      "source_line": "Interest expense \u2013 net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(138.7)",
+      "sign": "negative",
+      "source_line": "Net Income (Loss)",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "346.4",
+      "sign": "positive",
+      "source_line": "Depreciation",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,473.6",
+      "sign": "positive",
+      "source_line": "Net Cash Provided by (Used for) Operating Activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "317.4",
+      "sign": "negative",
+      "source_line": "Additions to property, plant, and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "58.6",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "16,219.4",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "5,543.8",
+      "sign": "positive",
+      "source_line": "Total Shareholders\u2019 Equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "6,392.8",
+      "sign": "positive",
+      "source_line": "Long-term debt, less current portion",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7804,
+  "output_tokens": 888,
+  "latency_s": 2.81,
+  "cost_usd": 0.0012244
+}

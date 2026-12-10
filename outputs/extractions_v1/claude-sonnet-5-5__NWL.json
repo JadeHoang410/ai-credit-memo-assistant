@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "NWL",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "operating_income": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "(285)",
+      "sign": "negative",
+      "source_line": "Net loss",
+      "statement": "cash flow statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "311",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "264",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(247)",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "$ 203",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "10,715",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "2,391",
+      "sign": "positive",
+      "source_line": "Total stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,543",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 5420,
+  "output_tokens": 1136,
+  "latency_s": 6.75,
+  "cost_usd": 0.0222
+}

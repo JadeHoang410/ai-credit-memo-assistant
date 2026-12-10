@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "PENN",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "6,961.0",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "(673.6)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Operating income (loss)",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "405.8",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(843.1)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Net loss attributable to PENN Entertainment, Inc.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "446.9",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "508.2",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "647.7",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "686.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "14,268.5",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "1,834.0",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total PENN Entertainment, Inc. stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "2,848.9",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt, net of current maturities, debt discount, and debt issuance costs",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 8604,
+  "output_tokens": 968,
+  "latency_s": 3.57,
+  "cost_usd": 0.0013444000000000002
+}

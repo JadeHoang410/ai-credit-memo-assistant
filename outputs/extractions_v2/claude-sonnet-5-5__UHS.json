@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "UHS",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "17,364,829",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,994,015",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Income from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "156,068",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "1,488,796",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net income attributable to UHS",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "618,743",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Depreciation & amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,864,397",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,015,152)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Property and equipment additions",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "137,797",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "15,527,593",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "7,275,792",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Universal Health Services, Inc. common stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,004,393",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7546,
+  "output_tokens": 923,
+  "latency_s": 4.62,
+  "cost_usd": 0.024322
+}

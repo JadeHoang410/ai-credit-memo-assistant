@@ -1,0 +1,88 @@
+{
+  "model": "claude-opus-5-5",
+  "ticker": "BBWI",
+  "data": {
+    "fiscal_year_end": "2026-01-31",
+    "revenue": {
+      "value_as_printed": "7,291",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net Sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,126",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating Income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(276)",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest Expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "649",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net Income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "254",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation of Long-lived Assets",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,102",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net Cash Provided by Operating Activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(237)",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Capital Expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "953",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and Cash Equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "5,069",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(1,281)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Total Shareholders\u2019 Equity (Deficit)",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "3,612",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term Debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6385,
+  "output_tokens": 936,
+  "latency_s": 6.61,
+  "cost_usd": 0.04426
+}

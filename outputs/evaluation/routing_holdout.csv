@@ -1,0 +1,4 @@
+companies,setup,accuracy_before_review,wrong_numbers_before_review,values_sent_to_analyst,wrong_numbers_reaching_memo,cost_per_100_memos
+15,Haiku only,0.9805194805194806,3,9,1,0.12437599999999935
+15,Sonnet only,0.987012987012987,2,6,0,2.527586666666666
+15,"Haiku first, Sonnet if a check fails",0.987012987012987,2,6,0,1.6510159999999996

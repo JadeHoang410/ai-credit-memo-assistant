@@ -1,0 +1,78 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "THC",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "21,310",
+      "sign": "positive",
+      "source_line": "Net operating revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "3,508",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(821)",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "1,407",
+      "sign": "positive",
+      "source_line": "Net income available to Tenet Healthcare Corporation common shareholders",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "863",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "3,540",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,010)",
+      "sign": "negative",
+      "source_line": "Purchases of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "2,883",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "29,677",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "4,220",
+      "sign": "positive",
+      "source_line": "Total shareholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "13,092",
+      "sign": "positive",
+      "source_line": "Long-term debt, net of current portion",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6876,
+  "output_tokens": 875,
+  "latency_s": 2.84,
+  "cost_usd": 0.0011251
+}

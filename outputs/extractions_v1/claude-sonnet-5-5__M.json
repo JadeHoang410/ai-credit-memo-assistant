@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "M",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2026-01-31",
+    "revenue": {
+      "value_as_printed": "22,621",
+      "sign": "positive",
+      "source_line": "Total revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,030",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "$ 642",
+      "sign": "positive",
+      "source_line": "Net income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "894",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,430",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(373)",
+      "sign": "negative",
+      "source_line": "Purchase of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "$ 1,246",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "16,238",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "4,860",
+      "sign": "positive",
+      "source_line": "Total Shareholders' Equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "2,432",
+      "sign": "positive",
+      "source_line": "Long-Term Debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 5857,
+  "output_tokens": 1113,
+  "latency_s": 6.59,
+  "cost_usd": 0.022844
+}

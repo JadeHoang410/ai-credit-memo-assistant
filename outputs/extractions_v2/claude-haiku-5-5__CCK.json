@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "CCK",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "12,365",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,553",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Income from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "398",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "738",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income attributable to Crown Holdings",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "456",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,530",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(413)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "764",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "14,272",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "2,999",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Crown Holdings shareholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "5,401",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt, excluding current maturities",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6777,
+  "output_tokens": 914,
+  "latency_s": 2.93,
+  "cost_usd": 0.0011347
+}

@@ -1,0 +1,88 @@
+{
+  "model": "claude-opus-5-5",
+  "ticker": "CHTR",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "54,774",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "REVENUES",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "12,908",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Income from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "units": "millions",
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "4,987",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income attributable to Charter shareholders",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "8,711",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "16,077",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash flows from operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(11,659)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Purchases of property, plant and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "477",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "154,213",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "16,054",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Charter shareholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "94,006",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "LONG-TERM DEBT",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6786,
+  "output_tokens": 1128,
+  "latency_s": 8.27,
+  "cost_usd": 0.049704
+}

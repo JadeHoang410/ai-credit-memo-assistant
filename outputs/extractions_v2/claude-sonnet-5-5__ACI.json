@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "ACI",
+  "data": {
+    "fiscal_year_end": "2026-02-28",
+    "revenue": {
+      "value_as_printed": "83,172.5",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net sales and other revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "727.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "504.2",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "217.4",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,913.7",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "2,366.7",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,839.4)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Payments for property, equipment and intangibles, including payments for lease buyouts",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "198.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "26,765.9",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "TOTAL ASSETS",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "1,836.2",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "8,412.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt and finance lease obligations",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7672,
+  "output_tokens": 924,
+  "latency_s": 5.44,
+  "cost_usd": 0.024584
+}

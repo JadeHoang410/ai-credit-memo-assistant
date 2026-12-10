@@ -1,0 +1,6 @@
+companies,setup,accuracy_before_review,wrong_numbers_before_review,values_sent_to_analyst,wrong_numbers_reaching_memo,cost_per_100_memos
+30,Haiku only,0.9703947368421053,9,19,0,0.12480933333333168
+30,Sonnet only,0.993421052631579,2,8,0,2.57772
+30,Opus only,1.0,0,1,0,5.284906666666667
+30,"Haiku first, Sonnet if a check fails",0.993421052631579,2,8,0,1.6032226666666651
+30,"Haiku first, Opus if a check fails",1.0,0,1,0,3.149769333333331

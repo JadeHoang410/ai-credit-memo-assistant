@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "MAT",
+  "data": {
+    "units": "thousands",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "5,347,623",
+      "sign": "positive",
+      "source_line": "Net Sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "546,424",
+      "sign": "positive",
+      "source_line": "Operating Income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "118,681",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "397,584",
+      "sign": "positive",
+      "source_line": "Net Income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "593,255",
+      "sign": "positive",
+      "source_line": "Net cash flows provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "cash": {
+      "value_as_printed": "1,242,927",
+      "sign": "positive",
+      "source_line": "Cash and equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "6,640,382",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "2,233,048",
+      "sign": "positive",
+      "source_line": "Total stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "2,331,675",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6227,
+  "output_tokens": 1069,
+  "latency_s": 6.46,
+  "cost_usd": 0.023144
+}

@@ -1,0 +1,78 @@
+{
+  "model": "claude-opus-5-5",
+  "ticker": "LUMN",
+  "data": {
+    "units": "units",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "12,402,000,000",
+      "sign": "positive",
+      "source_line": "OPERATING REVENUE",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "(812,000,000)",
+      "sign": "negative",
+      "source_line": "OPERATING (LOSS) INCOME",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(1,284,000,000)",
+      "sign": "negative",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(1,739,000,000)",
+      "sign": "negative",
+      "source_line": "NET LOSS",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "2,749,000,000",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "4,738,000,000",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(4,367,000,000)",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "1,003",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "34,342",
+      "sign": "positive",
+      "source_line": "TOTAL ASSETS",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(1,117)",
+      "sign": "negative",
+      "source_line": "Total stockholders' (deficit) equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "17,353",
+      "sign": "positive",
+      "source_line": "LONG-TERM DEBT",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7423,
+  "output_tokens": 1333,
+  "latency_s": 10.65,
+  "cost_usd": 0.056352
+}

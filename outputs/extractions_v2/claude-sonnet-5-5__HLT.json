@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "HLT",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "$ 12,039",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "2,693",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(620)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "$ 1,457",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income attributable to Hilton stockholders",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "177",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization expenses",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "2,129",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(101)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures for property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "$ 918",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "16,774",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(5,388)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Total Hilton stockholders' deficit",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "12,338",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 8322,
+  "output_tokens": 893,
+  "latency_s": 4.53,
+  "cost_usd": 0.025574
+}

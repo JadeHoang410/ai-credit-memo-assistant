@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "CAG",
+  "data": {
+    "fiscal_year_end": "2026-05-31",
+    "revenue": {
+      "value_as_printed": "11,281.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "(1,628.4)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Operating profit (loss)",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "382.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(1,916.2)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Net income (loss) attributable to Conagra Brands, Inc.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "396.0",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,402.1",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash flows from operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(423.4)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Additions to property, plant and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "218.0",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "17,274.4",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "6,357.6",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "6,456.0",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Senior long-term debt, excluding current installments",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7475,
+  "output_tokens": 920,
+  "latency_s": 4.79,
+  "cost_usd": 0.02415
+}

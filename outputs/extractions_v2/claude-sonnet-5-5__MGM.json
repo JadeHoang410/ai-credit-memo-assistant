@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "MGM",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "17,537,683",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,001,780",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(419,042)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Interest expense, net of amounts capitalized",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "205,862",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net income attributable to MGM Resorts International",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,017,794",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "2,529,378",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,068,927)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "2,062,994",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "41,373,786",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "2,429,917",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total MGM Resorts International stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "6,230,141",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Long-term debt, net",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7965,
+  "output_tokens": 936,
+  "latency_s": 4.9,
+  "cost_usd": 0.02529
+}

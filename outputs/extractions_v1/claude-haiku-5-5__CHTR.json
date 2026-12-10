@@ -1,0 +1,78 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "CHTR",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "54,774",
+      "sign": "positive",
+      "source_line": "REVENUES",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "12,908",
+      "sign": "positive",
+      "source_line": "Income from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "5,042",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "4,987",
+      "sign": "positive",
+      "source_line": "Net income attributable to Charter shareholders",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "8,711",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "16,077",
+      "sign": "positive",
+      "source_line": "Net cash flows from operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "11,659",
+      "sign": "positive",
+      "source_line": "Purchases of property, plant and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "477",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "154,213",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "16,054",
+      "sign": "positive",
+      "source_line": "Total Charter shareholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "94,006",
+      "sign": "positive",
+      "source_line": "LONG-TERM DEBT",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6263,
+  "output_tokens": 869,
+  "latency_s": 2.8,
+  "cost_usd": 0.0010608000000000002
+}

@@ -1,0 +1,1431 @@
+model,ticker,field,printed,ai_musd,truth_musd,source_line,graded,correct,outcome,traceable,xbrl_tag
+claude-haiku-5-5,AAL,revenue,"54,633",54633.0,54633.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,AAL,operating_income,"1,467",1467.0,1467.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,AAL,interest_expense,"1,716",1716.0,1716.0,"Interest expense, net",True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,AAL,net_income,111,111.0,111.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,AAL,depreciation_amortization,"2,219",2219.0,2219.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-haiku-5-5,AAL,operating_cash_flow,"3,099",3099.0,3099.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,AAL,capex,"3,779",3779.0,3779.0,Capital expenditures and aircraft purchase deposits,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,AAL,cash,954,954.0,,Cash,False,False,not graded,True,
+claude-haiku-5-5,AAL,total_assets,"61,774",61774.0,61774.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,AAL,total_equity,"(3,727)",-3727.0,-3727.0,Total stockholders' deficit,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,AAL,long_term_debt,"25,254",25254.0,25254.0,"Long-term debt and finance leases, net of current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,AAP,revenue,"8,601",8601.0,8601.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,AAP,operating_income,(43),-43.0,-43.0,Operating (loss) income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,AAP,interest_expense,(139),139.0,,Interest expense,False,False,not graded,True,
+claude-haiku-5-5,AAP,net_income,44,44.0,44.0,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,AAP,depreciation_amortization,272,272.0,272.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,AAP,operating_cash_flow,(46),-46.0,-46.0,Net cash (used in) provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,AAP,capex,(252),252.0,252.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,AAP,cash,"3,123",3123.0,3123.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,AAP,total_assets,"11,826",11826.0,11826.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,AAP,total_equity,"2,198",2198.0,2198.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,AAP,long_term_debt,"3,412",3412.0,3412.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,ACI,revenue,"83,172.5",83172.5,83172.5,Net sales and other revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,ACI,operating_income,727.6,727.6,727.6,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,ACI,interest_expense,504.2,504.2,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,ACI,net_income,217.4,217.4,217.4,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,ACI,depreciation_amortization,"1,913.7",1913.7,1913.7,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,ACI,operating_cash_flow,"2,366.7",2366.7,2366.7,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,ACI,capex,"(1,839.4)",1839.4,1839.4,"Payments for property, equipment and intangibles, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,ACI,cash,198.6,198.6,198.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,ACI,total_assets,"26,765.9",26765.9,26765.9,TOTAL ASSETS,True,True,correct,True,Assets
+claude-haiku-5-5,ACI,total_equity,"1,836.2",1836.2,1836.2,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,ACI,long_term_debt,"8,412.6",8412.6,8412.6,Long-term debt and finance lease obligations,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,ALK,revenue,"14,239",14239.0,14239.0,Revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,ALK,operating_income,303,303.0,303.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,ALK,interest_expense,272,272.0,272.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,ALK,net_income,100,100.0,100.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,ALK,depreciation_amortization,795,795.0,795.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,ALK,operating_cash_flow,"1,249",1249.0,1249.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,ALK,capex,"(1,063)",1063.0,,Aircraft and aircraft purchase deposits,False,False,not graded,True,
+claude-haiku-5-5,ALK,cash,627,627.0,627.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,ALK,total_assets,"20,361",20361.0,20361.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,ALK,total_equity,"4,118",4118.0,4118.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,ALK,long_term_debt,"4,834",4834.0,4834.0,"Long-term debt and finance leases, net of current portion",True,True,correct,True,reviewed
+claude-haiku-5-5,BALL,revenue,"13,161",13161.0,13161.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,BALL,operating_income,,,,,False,False,not graded,False,
+claude-haiku-5-5,BALL,interest_expense,(314),314.0,314.0,Interest expense,True,True,correct,True,InterestExpenseDebt
+claude-haiku-5-5,BALL,net_income,912,912.0,,Net earnings attributable to Ball Corporation,False,False,not graded,True,
+claude-haiku-5-5,BALL,depreciation_amortization,622,622.0,622.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,BALL,operating_cash_flow,"1,262",1262.0,1262.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,BALL,capex,(474),474.0,474.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,BALL,cash,"1,212",1212.0,1212.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,BALL,total_assets,"19,524",19524.0,19524.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,BALL,total_equity,"5,421",5421.0,5421.0,Total Ball Corporation shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,BALL,long_term_debt,"6,991",6991.0,6991.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,BBWI,revenue,"7,291",7291.0,7291.0,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,BBWI,operating_income,"1,126",1126.0,1126.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,BBWI,interest_expense,(276),276.0,276.0,Interest Expense,True,True,correct,True,InterestExpense
+claude-haiku-5-5,BBWI,net_income,649,649.0,649.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,BBWI,depreciation_amortization,254,254.0,,Depreciation of Long-lived Assets,False,False,not graded,True,
+claude-haiku-5-5,BBWI,operating_cash_flow,"1,102",1102.0,1102.0,Net Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,BBWI,capex,(237),237.0,237.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,BBWI,cash,953,953.0,953.0,Cash and Cash Equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,BBWI,total_assets,"5,069",5069.0,5069.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,BBWI,total_equity,"(1,281)",-1281.0,-1281.0,Total Shareholders' Equity (Deficit),True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,BBWI,long_term_debt,"3,612",3612.0,3612.0,Long-term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CAG,revenue,"11,281.6",11281.6,11281.6,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,CAG,operating_income,"(1,628.4)",-1628.4,-1628.4,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CAG,interest_expense,382.6,382.6,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,CAG,net_income,"(1,916.2)",-1916.2,-1916.2,"Net income (loss) attributable to Conagra Brands, Inc.",True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CAG,depreciation_amortization,396.0,396.0,396.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,CAG,operating_cash_flow,"1,402.1",1402.1,1402.1,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CAG,capex,(423.4),423.4,423.4,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CAG,cash,218.0,218.0,218.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CAG,total_assets,"17,274.4",17274.4,17274.4,Assets,True,True,correct,True,Assets
+claude-haiku-5-5,CAG,total_equity,"6,357.6",6357.6,,Total stockholders' equity,False,False,not graded,True,
+claude-haiku-5-5,CAG,long_term_debt,"6,456.0",6456.0,6456.0,"Senior long-term debt, excluding current installments",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CCK,revenue,"12,365",12365.0,12365.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,CCK,operating_income,"1,553",1553.0,1553.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CCK,interest_expense,398,398.0,398.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,CCK,net_income,738,738.0,738.0,Net income attributable to Crown Holdings,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CCK,depreciation_amortization,456,456.0,,Depreciation and amortization,False,False,not graded,True,
+claude-haiku-5-5,CCK,operating_cash_flow,"1,530",1530.0,1530.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CCK,capex,(413),413.0,413.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CCK,cash,764,764.0,764.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CCK,total_assets,"14,272",14272.0,14272.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,CCK,total_equity,"2,999",2999.0,2999.0,Crown Holdings shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CCK,long_term_debt,"5,401",5401.0,5401.0,"Long-term debt, excluding current maturities",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CCL,revenue,"26,622",26622.0,26622.0,Total Revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,CCL,operating_income,"4,483",4483.0,4483.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CCL,interest_expense,"(1,349)",1349.0,1349.0,"Interest expense, net of capitalized interest",True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,CCL,net_income,"2,760",2760.0,2760.0,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CCL,depreciation_amortization,"2,790",2790.0,2790.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,CCL,operating_cash_flow,"6,218",6218.0,6218.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CCL,capex,"(3,611)",3611.0,3611.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CCL,cash,"1,928",1928.0,1928.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CCL,total_assets,"51,687",51687.0,51687.0,Assets,True,True,correct,True,Assets
+claude-haiku-5-5,CCL,total_equity,"12,284",12284.0,12284.0,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CCL,long_term_debt,"24,037",24037.0,24037.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CHTR,revenue,"54,774",54774.0,54774.0,REVENUES,True,True,correct,True,Revenues
+claude-haiku-5-5,CHTR,operating_income,"12,908",12908.0,12908.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CHTR,interest_expense,"(5,042)",5042.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,CHTR,net_income,"4,987",4987.0,4987.0,Net income attributable to Charter shareholders,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CHTR,depreciation_amortization,"8,711",8711.0,8711.0,Depreciation and amortization,True,True,correct,True,DepreciationAmortizationAndAccretionNet
+claude-haiku-5-5,CHTR,operating_cash_flow,"16,077",16077.0,16077.0,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CHTR,capex,"(11,659)",11659.0,11659.0,"Purchases of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CHTR,cash,477,477.0,477.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CHTR,total_assets,"154,213",154213.0,154213.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,CHTR,total_equity,"16,054",16054.0,16054.0,Total Charter shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CHTR,long_term_debt,"94,006",94006.0,94006.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CLF,revenue,"18,610",18610.0,18610.0,Revenues,True,True,correct,True,Revenues
+claude-haiku-5-5,CLF,operating_income,"(1,579)",-1579.0,-1579.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CLF,interest_expense,(594),594.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,CLF,net_income,"(1,478)",-1478.0,-1478.0,Net income (loss) attributable to Cliffs shareholders,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CLF,depreciation_amortization,"1,235",1235.0,1235.0,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,CLF,operating_cash_flow,(462),-462.0,-462.0,Net cash provided (used) by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CLF,capex,(561),561.0,561.0,"Purchase of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CLF,cash,57,57.0,57.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CLF,total_assets,"20,012",20012.0,20012.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-haiku-5-5,CLF,total_equity,"6,116",6116.0,6116.0,Total Cliffs shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CLF,long_term_debt,"7,253",7253.0,7253.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,CPB,revenue,"9,744",9744.0,9744.0,Net sales,True,True,correct,True,Revenues
+claude-haiku-5-5,CPB,operating_income,852,852.0,exclude,Earnings before interest and taxes,False,False,not graded,True,reviewed
+claude-haiku-5-5,CPB,interest_expense,331,331.0,331.0,Interest expense,True,True,correct,True,InterestExpense
+claude-haiku-5-5,CPB,net_income,403,403.0,403.0,Net earnings attributable to The Campbell's Company,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CPB,depreciation_amortization,413,413.0,413.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,CPB,operating_cash_flow,"1,039",1039.0,1039.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CPB,capex,(361),361.0,361.0,Purchases of plant assets,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CPB,cash,394,394.0,394.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CPB,total_assets,"15,648",15648.0,15648.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,CPB,total_equity,"3,850",3850.0,3850.0,Total The Campbell Company's shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CPB,long_term_debt,"6,160",6160.0,6160.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,CZR,revenue,"11,486",11486.0,11486.0,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,CZR,operating_income,"1,858",1858.0,1858.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,CZR,interest_expense,"2,304",2304.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,CZR,net_income,(502),-502.0,-502.0,Net income (loss) attributable to Caesars,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,CZR,depreciation_amortization,"1,417",1417.0,1417.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,CZR,operating_cash_flow,"1,302",1302.0,1302.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,CZR,capex,(805),805.0,805.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,CZR,cash,887,887.0,887.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,CZR,total_assets,"31,639",31639.0,31639.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,CZR,total_equity,"3,504",3504.0,3504.0,Caesars stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,CZR,long_term_debt,"11,670",11670.0,11670.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,DAL,revenue,"63,364",63364.0,63364.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,DAL,operating_income,"5,822",5822.0,5822.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,DAL,interest_expense,(679),679.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,DAL,net_income,"5,005",5005.0,5005.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,DAL,depreciation_amortization,"2,443",2443.0,2443.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,DAL,operating_cash_flow,"8,342",8342.0,8342.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,DAL,capex,"(3,521)",3521.0,blank,"Flight equipment, including advance payments",True,False,wrong number,True,reviewed
+claude-haiku-5-5,DAL,cash,"4,310",4310.0,4310.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,DAL,total_assets,"81,317",81317.0,81317.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,DAL,total_equity,"20,853",20853.0,20853.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,DAL,long_term_debt,"12,507",12507.0,12507.0,Debt and finance leases,True,True,correct,True,reviewed
+claude-haiku-5-5,DLTR,revenue,"19,411.8",19411.8,19411.8,Total revenue,True,True,correct,True,Revenues
+claude-haiku-5-5,DLTR,operating_income,"1,653.1",1653.1,1653.1,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,DLTR,interest_expense,85.5,85.5,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,DLTR,net_income,"1,282.5",1282.5,1282.5,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,DLTR,depreciation_amortization,648.1,648.1,648.1,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,DLTR,operating_cash_flow,"2,190.7",2190.7,,Net cash provided by operating activities of continuing operations,False,False,not graded,True,
+claude-haiku-5-5,DLTR,capex,"1,134.0",1134.0,1134.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,DLTR,cash,717.8,717.8,717.8,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,DLTR,total_assets,"13,466.2",13466.2,13466.2,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,DLTR,total_equity,"3,754.9",3754.9,3754.9,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,DLTR,long_term_debt,"2,431.7",2431.7,2431.7,"Long-term debt, net, excluding current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,DVA,revenue,"13,643,069",13643.069,13643.069,Total revenues,True,True,correct,True,Revenues
+claude-haiku-5-5,DVA,operating_income,"2,043,615",2043.615,2043.615,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,DVA,interest_expense,"579,926",579.926,exclude,Debt expense,False,False,not graded,True,reviewed
+claude-haiku-5-5,DVA,net_income,"746,803",746.803,746.803,Net income attributable to DaVita Inc.,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,DVA,depreciation_amortization,"715,348",715.3480000000001,715.348,Depreciation and amortization,True,True,correct,True,reviewed
+claude-haiku-5-5,DVA,operating_cash_flow,"1,886,500",1886.5,1886.5,"Net Cash Provided by (Used in) Operating Activities, Total",True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,DVA,capex,"(575,864)",575.864,575.864,Additions of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,DVA,cash,"676,438",676.438,676.438,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,DVA,total_assets,"17,480,103",17480.103,17480.103,"Assets, Total",True,True,correct,True,Assets
+claude-haiku-5-5,DVA,total_equity,"(651,082)",-651.082,-651.082,Total DaVita Inc. shareholders' equity (deficit),True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,DVA,long_term_debt,"10,163,988",10163.988,10163.988,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,GT,revenue,"18,280",18280.0,18280.0,Net Sales (Note 3),True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,GT,operating_income,,,,,False,False,not graded,False,
+claude-haiku-5-5,GT,interest_expense,445,445.0,445.0,Interest expense (Note 5),True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,GT,net_income,"(1,721)",-1721.0,-1721.0,Goodyear Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,GT,depreciation_amortization,"1,045",1045.0,1045.0,Depreciation and Amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,GT,operating_cash_flow,796,796.0,796.0,Total Cash Flows from Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,GT,capex,(826),826.0,826.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,GT,cash,801,801.0,801.0,Cash and Cash Equivalents (Note 1),True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,GT,total_assets,"18,208",18208.0,18208.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,GT,total_equity,"3,233",3233.0,3233.0,Goodyear Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,GT,long_term_debt,"5,328",5328.0,5328.0,Long Term Debt and Finance Leases (Notes 15 and 16),True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,HAS,revenue,"4,701.3",4701.3,4701.3,Net revenues,True,True,correct,True,reviewed
+claude-haiku-5-5,HAS,operating_income,11.1,11.1,11.1,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,HAS,interest_expense,163.4,163.4,163.4,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,HAS,net_income,(322.4),-322.4,-322.4,"Net (loss) earnings attributable to Hasbro, Inc.",True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,HAS,depreciation_amortization,69.5,69.5,blank,"Depreciation of property, plant and equipment",True,False,wrong number,True,reviewed
+claude-haiku-5-5,HAS,operating_cash_flow,893.2,893.2,893.2,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,HAS,capex,63.3,63.3,63.3,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,HAS,cash,776.6,776.6,,"Cash and cash equivalents, including restricted cash of $0.4 and $0.3",False,False,not graded,True,
+claude-haiku-5-5,HAS,total_assets,"5,552.0",5552.0,5552.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,HAS,total_equity,565.5,565.5,,Total shareholders’ equity,False,False,not graded,True,
+claude-haiku-5-5,HAS,long_term_debt,"2,767.9",2767.9,2767.9,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,HCA,revenue,"75,600",75600.0,75600.0,Revenues,True,True,correct,True,Revenues
+claude-haiku-5-5,HCA,operating_income,,,,,False,False,not graded,False,
+claude-haiku-5-5,HCA,interest_expense,"2,248",2248.0,2248.0,Interest expense,True,True,correct,True,InterestExpense
+claude-haiku-5-5,HCA,net_income,"6,784",6784.0,6784.0,"Net income attributable to HCA Healthcare, Inc.",True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,HCA,depreciation_amortization,"3,523",3523.0,3523.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,HCA,operating_cash_flow,"12,636",12636.0,12636.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,HCA,capex,"(4,944)",4944.0,4944.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,HCA,cash,"1,040",1040.0,1040.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,HCA,total_assets,"60,720",60720.0,60720.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,HCA,total_equity,"(6,027)",-6027.0,-6027.0,"Stockholders' deficit attributable to HCA Healthcare, Inc.",True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,HCA,long_term_debt,"41,603",41603.0,41603.0,"Long-term debt, less debt issuance costs and discounts of $436 and $369",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,HLT,revenue,"12,039",12039.0,12039.0,Revenues,True,True,correct,True,Revenues
+claude-haiku-5-5,HLT,operating_income,"2,693",2693.0,2693.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,HLT,interest_expense,(620),620.0,620.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,HLT,net_income,"1,457",1457.0,1457.0,Net income attributable to Hilton stockholders,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,HLT,depreciation_amortization,177,177.0,177.0,Depreciation and amortization expenses,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,HLT,operating_cash_flow,"2,129",2129.0,2129.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,HLT,capex,(101),101.0,101.0,Capital expenditures for property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,HLT,cash,918,918.0,918.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,HLT,total_assets,"16,774",16774.0,16774.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,HLT,total_equity,"(5,388)",-5388.0,-5388.0,Total Hilton stockholders' deficit,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,HLT,long_term_debt,"12,338",12338.0,12338.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,IP,revenue,"23,634",23634.0,23634.0,Total net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,IP,operating_income,,,,,False,False,not graded,False,
+claude-haiku-5-5,IP,interest_expense,372,372.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,IP,net_income,"(3,516)",-3516.0,-3516.0,NET EARNINGS (LOSS),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,IP,depreciation_amortization,"2,882",2882.0,2882.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-haiku-5-5,IP,operating_cash_flow,"1,698",1698.0,1698.0,CASH PROVIDED BY (USED FOR) OPERATING ACTIVITIES,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,IP,capex,"(1,857)",1857.0,1857.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,IP,cash,"1,145",1145.0,1145.0,Cash and temporary investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,IP,total_assets,"37,964",37964.0,37964.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-haiku-5-5,IP,total_equity,"14,827",14827.0,14827.0,Total Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,IP,long_term_debt,"8,839",8839.0,8839.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,KHC,revenue,"24,942",24942.0,24942.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,KHC,operating_income,"(4,669)",-4669.0,-4669.0,Operating income/(loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,KHC,interest_expense,947,947.0,947.0,Interest expense,True,True,correct,True,InterestExpense
+claude-haiku-5-5,KHC,net_income,"(5,846)",-5846.0,-5846.0,Net income/(loss) attributable to common shareholders,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,KHC,depreciation_amortization,968,968.0,968.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,KHC,operating_cash_flow,"4,462",4462.0,4462.0,Net cash provided by/(used for) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,KHC,capex,(801),801.0,801.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,KHC,cash,"2,615",2615.0,2615.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,KHC,total_assets,"81,786",81786.0,81786.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-haiku-5-5,KHC,total_equity,"41,664",41664.0,41664.0,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,KHC,long_term_debt,"19,311",19311.0,19311.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,KR,revenue,"147,642",147642.0,147642.0,Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,KR,operating_income,"1,890",1890.0,1890.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,KR,interest_expense,639,639.0,,Net interest expense (see Note 5),False,False,not graded,True,
+claude-haiku-5-5,KR,net_income,"1,016",1016.0,1016.0,Net earnings attributable to The Kroger Co.,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,KR,depreciation_amortization,"3,332",3332.0,3332.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,KR,operating_cash_flow,"7,311",7311.0,7311.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,KR,capex,"3,855",3855.0,3855.0,"Payments for property and equipment, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,KR,cash,"3,334",3334.0,3334.0,Cash and temporary cash investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,KR,total_assets,"49,953",49953.0,49953.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,KR,total_equity,"5,927",5927.0,5927.0,Total Shareowners' Equity - The Kroger Co.,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,KR,long_term_debt,"15,764",15764.0,15764.0,Long-term debt including obligations under finance leases,True,True,correct,True,reviewed
+claude-haiku-5-5,KSS,revenue,"15,527",15527.0,15527.0,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,KSS,operating_income,624,624.0,624.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,KSS,interest_expense,288,288.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,KSS,net_income,272,272.0,272.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,KSS,depreciation_amortization,700,700.0,700.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,KSS,operating_cash_flow,"1,380",1380.0,1380.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,KSS,capex,(372),372.0,372.0,Acquisition of property and equipment,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,KSS,cash,674,674.0,674.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,KSS,total_assets,"13,362",13362.0,13362.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,KSS,total_equity,"4,048",4048.0,4048.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,KSS,long_term_debt,"1,436",1436.0,1436.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,LUMN,revenue,"12,402,000,000",12402.0,12402.0,OPERATING REVENUE,True,True,correct,True,Revenues
+claude-haiku-5-5,LUMN,operating_income,"(812,000,000)",-812.0,-812.0,OPERATING (LOSS) INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,LUMN,interest_expense,"1,284,000,000",1284.0,1284.0,Interest expense,True,True,correct,True,InterestExpense
+claude-haiku-5-5,LUMN,net_income,"(1,739,000,000)",-1739.0,-1739.0,NET LOSS,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,LUMN,depreciation_amortization,"2,749,000,000",2749.0,2749.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,LUMN,operating_cash_flow,"4,738,000,000",4738.0,4738.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,LUMN,capex,"(4,367,000,000)",4367.0,4367.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,LUMN,cash,"1,003",1003.0,1003.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,LUMN,total_assets,"34,342",34342.0,34342.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-haiku-5-5,LUMN,total_equity,"(1,117)",-1117.0,-1117.0,Total stockholders' (deficit) equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,LUMN,long_term_debt,"17,353",17353.0,17353.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,LUV,revenue,"28,063",28063.0,28063.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,LUV,operating_income,428,428.0,428.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,LUV,interest_expense,167,167.0,167.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,LUV,net_income,441,441.0,441.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,LUV,depreciation_amortization,"1,560",1560.0,1560.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,LUV,operating_cash_flow,"1,842",1842.0,1842.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,LUV,capex,"2,673",2673.0,2673.0,"Capital expenditures, net",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,LUV,cash,"3,231",3231.0,3231.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,LUV,total_assets,"29,061",29061.0,29061.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,LUV,total_equity,"7,981",7981.0,7981.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,LUV,long_term_debt,"4,577",4577.0,4577.0,Long-term debt less current maturities,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,M,revenue,"22,621",22621.0,22621.0,Total revenue,True,True,correct,True,Revenues
+claude-haiku-5-5,M,operating_income,"1,030",1030.0,1030.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,M,interest_expense,97,97.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,M,net_income,642,642.0,642.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,M,depreciation_amortization,894,894.0,894.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,M,operating_cash_flow,"1,430",1430.0,1430.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,M,capex,(373),373.0,373.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,M,cash,"1,246",1246.0,1246.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,M,total_assets,"16,238",16238.0,16238.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,M,total_equity,"4,860",4860.0,4860.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,M,long_term_debt,"2,432",2432.0,2432.0,Long-Term Debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,MAR,revenue,"26,186",26186.0,26186.0,Revenue,True,True,correct,True,Revenues
+claude-haiku-5-5,MAR,operating_income,"4,141",4141.0,4141.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,MAR,interest_expense,(809),809.0,809.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,MAR,net_income,"2,601",2601.0,2601.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,MAR,depreciation_amortization,599,599.0,,"Depreciation, amortization, and other (including depreciation and amortization classified in reimbursed expenses)",False,False,not graded,True,
+claude-haiku-5-5,MAR,operating_cash_flow,"3,212",3212.0,3212.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,MAR,capex,(604),604.0,604.0,Capital and technology expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,MAR,cash,358,358.0,358.0,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,MAR,total_assets,"27,540",27540.0,27540.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,MAR,total_equity,"(3,771)",-3771.0,-3771.0,Stockholders’ deficit,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,MAR,long_term_debt,"14,995",14995.0,14995.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,MAT,revenue,"5,347,623",5347.6230000000005,5347.623,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,MAT,operating_income,"546,424",546.424,546.424,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,MAT,interest_expense,"118,681",118.681,118.681,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,MAT,net_income,"397,584",397.584,397.584,Net Income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,MAT,depreciation_amortization,"136,473",136.473,blank,Depreciation,True,False,wrong number,True,reviewed
+claude-haiku-5-5,MAT,operating_cash_flow,"593,255",593.255,593.255,Net cash flows provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,MAT,capex,"(71,374)",71.374,,"Purchases of tools, dies, and molds",False,False,not graded,True,
+claude-haiku-5-5,MAT,cash,"1,242,927",1242.9270000000001,1242.927,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,MAT,total_assets,"6,640,382",6640.3820000000005,6640.382,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,MAT,total_equity,"2,233,048",2233.0480000000002,2233.048,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,MAT,long_term_debt,"2,331,675",2331.675,2331.675,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,MGM,revenue,"17,537,683",17537.683,17537.683,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,MGM,operating_income,"1,001,780",1001.78,1001.78,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,MGM,interest_expense,"419,042",419.04200000000003,419.042,"Interest expense, net of amounts capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,MGM,net_income,"205,862",205.862,205.862,Net income attributable to MGM Resorts International,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,MGM,depreciation_amortization,"1,017,794",1017.794,1017.794,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,MGM,operating_cash_flow,"2,529,378",2529.378,2529.378,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,MGM,capex,"(1,068,927)",1068.9270000000001,1068.927,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,MGM,cash,"2,062,994",2062.994,2062.994,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,MGM,total_assets,"41,373,786",41373.786,41373.786,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,MGM,total_equity,"2,429,917",2429.917,2429.917,Total MGM Resorts International stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,MGM,long_term_debt,"6,230,141",6230.1410000000005,6230.141,"Long-term debt, net",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,MOS,revenue,"12,052.4",12052.4,12052.4,Net sales to external customers,True,True,correct,True,Revenues
+claude-haiku-5-5,MOS,operating_income,821.5,821.5,821.5,Operating earnings,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,MOS,interest_expense,187.7,187.7,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,MOS,net_income,540.7,540.7,540.7,Net earnings attributable to Mosaic,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,MOS,depreciation_amortization,"1,049.9",1049.9,1049.9,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,MOS,operating_cash_flow,824.8,824.8,824.8,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,MOS,capex,"1,359.4",1359.4,1359.4,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,MOS,cash,276.6,276.6,276.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,MOS,total_assets,"24,480.1",24480.1,24480.1,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,MOS,total_equity,"12,084.9",12084.9,12084.9,Total Mosaic stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,MOS,long_term_debt,"4,250.9",4250.9,4250.9,"Long-term debt, less current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,NCLH,revenue,"9,827,592",9827.592,9827.592,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,NCLH,operating_income,"1,560,868",1560.868,1560.868,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,NCLH,interest_expense,"953,506",953.506,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,NCLH,net_income,"423,246",423.246,423.246,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,NCLH,depreciation_amortization,"1,162,108",1162.108,1162.108,Depreciation and amortization expense,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,NCLH,operating_cash_flow,"2,089,746",2089.746,2089.746,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,NCLH,capex,"3,259,606",3259.606,3259.606,"Additions to property and equipment, net",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,NCLH,cash,"209,893",209.893,209.893,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,NCLH,total_assets,"22,541,401",22541.401,22541.401,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,NCLH,total_equity,"2,209,888",2209.888,2209.888,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,NCLH,long_term_debt,"13,730,277",13730.277,13730.277,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,NWL,revenue,"7,204",7204.0,7204.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,NWL,operating_income,39,39.0,39.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,NWL,interest_expense,321,321.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,NWL,net_income,(285),-285.0,-285.0,Net loss,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,NWL,depreciation_amortization,311,311.0,311.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,NWL,operating_cash_flow,264,264.0,264.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,NWL,capex,(247),247.0,247.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,NWL,cash,203,203.0,203.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,NWL,total_assets,"10,715",10715.0,10715.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,NWL,total_equity,"2,391",2391.0,2391.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,NWL,long_term_debt,"4,543",4543.0,4543.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,OI,revenue,"6,426",6426.0,6426.0,Net sales,True,True,correct,True,Revenues
+claude-haiku-5-5,OI,operating_income,,,,,False,False,not graded,False,
+claude-haiku-5-5,OI,interest_expense,341,341.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,OI,net_income,(129),-129.0,-129.0,Net loss attributable to the Company,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,OI,depreciation_amortization,391,391.0,blank,Depreciation,True,False,wrong number,True,reviewed
+claude-haiku-5-5,OI,operating_cash_flow,600,600.0,600.0,Cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,OI,capex,(432),432.0,432.0,"Cash payments for property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,OI,cash,759,759.0,759.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,OI,total_assets,"9,243",9243.0,9243.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,OI,total_equity,"1,294",1294.0,1294.0,Total share owners' equity of the Company,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,OI,long_term_debt,"4,837",4837.0,4837.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,PENN,revenue,"6,961.0",6961.0,6961.0,Total revenues,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,PENN,operating_income,(673.6),-673.6,-673.6,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,PENN,interest_expense,405.8,405.8,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,PENN,net_income,(843.1),-843.1,-843.1,"Net loss attributable to PENN Entertainment, Inc.",True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,PENN,depreciation_amortization,446.9,446.9,446.9,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,PENN,operating_cash_flow,508.2,508.2,508.2,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,PENN,capex,647.7,647.7,,Capital expenditures,False,False,not graded,True,
+claude-haiku-5-5,PENN,cash,686.6,686.6,686.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,PENN,total_assets,"14,268.5",14268.5,14268.5,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,PENN,total_equity,"1,834.0",1834.0,1834.0,"Total PENN Entertainment, Inc. stockholders' equity",True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,PENN,long_term_debt,"2,848.9",2848.9,2848.9,"Long-term debt, net of current maturities, debt discount, and debt issuance costs",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,RCL,revenue,"17,935",17935.0,17935.0,Total revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,RCL,operating_income,"4,910",4910.0,4910.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,RCL,interest_expense,(992),992.0,992.0,"Interest expense, net of interest capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,RCL,net_income,"4,268",4268.0,4268.0,Net Income attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,RCL,depreciation_amortization,"1,718",1718.0,1718.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,RCL,operating_cash_flow,"6,465",6465.0,6465.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,RCL,capex,"(5,229)",5229.0,5229.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,RCL,cash,825,825.0,825.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,RCL,total_assets,"41,619",41619.0,41619.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,RCL,total_equity,"10,037",10037.0,10037.0,Total shareholders’ equity attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,RCL,long_term_debt,"18,165",18165.0,18165.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,SIRI,revenue,"8,558",8558.0,8558.0,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,SIRI,operating_income,"1,471",1471.0,1471.0,Income (loss) from operations,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,SIRI,interest_expense,459,459.0,459.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,SIRI,net_income,805,805.0,805.0,Net income (loss) attributable to Sirius XM Holdings Inc.,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,SIRI,depreciation_amortization,547,547.0,547.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-haiku-5-5,SIRI,operating_cash_flow,"1,898",1898.0,1898.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,SIRI,capex,(653),653.0,653.0,Additions to property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,SIRI,cash,94,94.0,94.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,SIRI,total_assets,"27,237",27237.0,27237.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,SIRI,total_equity,"11,563",11563.0,11563.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,SIRI,long_term_debt,"8,648",8648.0,8648.0,"Long-term debt, including $579 and $594 measured at fair value at December 31, 2025 and December 31, 2024, respectively (Note 12)",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,SJM,revenue,"9,050.9",9050.9,9050.9,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,SJM,operating_income,360.2,360.2,360.2,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,SJM,interest_expense,381.2,381.2,,Interest expense – net,False,False,not graded,True,
+claude-haiku-5-5,SJM,net_income,(138.7),-138.7,-138.7,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,SJM,depreciation_amortization,346.4,346.4,,Depreciation,False,False,not graded,True,
+claude-haiku-5-5,SJM,operating_cash_flow,"1,473.6",1473.6,1473.6,Net Cash Provided by (Used for) Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,SJM,capex,317.4,317.4,317.4,"Additions to property, plant, and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,SJM,cash,58.6,58.6,,Cash and cash equivalents,False,False,not graded,True,
+claude-haiku-5-5,SJM,total_assets,"16,219.4",16219.4,16219.4,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,SJM,total_equity,"5,543.8",5543.8,5543.8,Total Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,SJM,long_term_debt,"6,392.8",6392.8,6392.8,"Long-term debt, less current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,THC,revenue,"21,310",21310.0,21310.0,Net operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,THC,operating_income,"3,508",3508.0,3508.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,THC,interest_expense,(821),821.0,821.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,THC,net_income,"1,407",1407.0,,Net income available to Tenet Healthcare Corporation common shareholders,False,False,not graded,True,
+claude-haiku-5-5,THC,depreciation_amortization,863,863.0,863.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,THC,operating_cash_flow,"3,540",3540.0,3540.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,THC,capex,"(1,010)",1010.0,1010.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,THC,cash,"2,883",2883.0,2883.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,THC,total_assets,"29,677",29677.0,29677.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,THC,total_equity,"4,220",4220.0,4220.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,THC,long_term_debt,"13,092",13092.0,13092.0,"Long-term debt, net of current portion",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,TSN,revenue,"56,419",56419.0,56419.0,Sales,True,True,correct,True,Revenues
+claude-haiku-5-5,TSN,operating_income,"1,100",1100.0,1100.0,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,TSN,interest_expense,406,406.0,406.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,TSN,net_income,453,453.0,453.0,Net Income Attributable to Tyson,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,TSN,depreciation_amortization,"1,167",1167.0,,Depreciation,False,False,not graded,True,
+claude-haiku-5-5,TSN,operating_cash_flow,"2,433",2433.0,2433.0,Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,TSN,capex,770,770.0,770.0,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,TSN,cash,824,824.0,824.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,TSN,total_assets,"35,106",35106.0,35106.0,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,TSN,total_equity,"17,614",17614.0,17614.0,Total Tyson Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,TSN,long_term_debt,"6,902",6902.0,6902.0,Total long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,UAL,revenue,"59,070",59070.0,59070.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,UAL,operating_income,"4,713",4713.0,4713.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,UAL,interest_expense,"(1,373)",1373.0,1373.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,UAL,net_income,"3,353",3353.0,3353.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,UAL,depreciation_amortization,"2,939",2939.0,2939.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,UAL,operating_cash_flow,"8,431",8431.0,8431.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,UAL,capex,"(5,874)",5874.0,5874.0,"Capital expenditures, net of flight equipment purchase deposit returns",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-haiku-5-5,UAL,cash,"5,942",5942.0,5942.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,UAL,total_assets,"76,448",76448.0,76448.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,UAL,total_equity,"15,282",15282.0,15282.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,UAL,long_term_debt,"20,562",20562.0,exclude,"Long-term debt, finance leases, and other financial liabilities",False,False,not graded,True,reviewed
+claude-haiku-5-5,UHS,revenue,"17,364,829",17364.829,17364.829,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,UHS,operating_income,"1,994,015",1994.015,1994.015,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,UHS,interest_expense,"156,068",156.068,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,UHS,net_income,"1,488,796",1488.796,1488.796,Net income attributable to UHS,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,UHS,depreciation_amortization,"618,743",618.743,618.743,Depreciation & amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,UHS,operating_cash_flow,"1,864,397",1864.397,1864.397,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,UHS,capex,"(1,015,152)",1015.152,1015.152,Property and equipment additions,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,UHS,cash,"137,797",137.797,137.797,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,UHS,total_assets,"15,527,593",15527.593,15527.593,Total Assets,True,True,correct,True,Assets
+claude-haiku-5-5,UHS,total_equity,"7,275,792",7275.792,7275.792,"Universal Health Services, Inc. common stockholders' equity",True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,UHS,long_term_debt,"4,004,393",4004.393,4004.393,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,URI,revenue,"16,099",16099.0,16099.0,Total revenues,True,True,correct,True,Revenues
+claude-haiku-5-5,URI,operating_income,"3,973",3973.0,3973.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,URI,interest_expense,716,716.0,,"Interest expense, net",False,False,not graded,True,
+claude-haiku-5-5,URI,net_income,"2,494",2494.0,2494.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,URI,depreciation_amortization,"3,108",3108.0,3108.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-haiku-5-5,URI,operating_cash_flow,"5,190",5190.0,5190.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,URI,capex,"(4,149)",4149.0,,Payments for purchases of rental equipment,False,False,not graded,True,
+claude-haiku-5-5,URI,cash,459,459.0,459.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,URI,total_assets,"29,866",29866.0,29866.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,URI,total_equity,"8,968",8968.0,8968.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,URI,long_term_debt,"12,652",12652.0,12652.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-haiku-5-5,WHR,revenue,"15,524",15524.0,15524.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-haiku-5-5,WHR,operating_income,838,838.0,838.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,WHR,interest_expense,341,341.0,341.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,WHR,net_income,318,318.0,318.0,Net earnings (loss) available to Whirlpool,True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,WHR,depreciation_amortization,338,338.0,338.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-haiku-5-5,WHR,operating_cash_flow,470,470.0,470.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,WHR,capex,(389),389.0,389.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,WHR,cash,669,669.0,669.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,WHR,total_assets,"16,001",16001.0,16001.0,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,WHR,total_equity,"2,726",2726.0,2726.0,Total Whirlpool stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,WHR,long_term_debt,"5,583",5583.0,5583.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-haiku-5-5,WYNN,revenue,"7,137,924",7137.924,7137.924,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-haiku-5-5,WYNN,operating_income,"1,118,384",1118.384,1118.384,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-haiku-5-5,WYNN,interest_expense,"625,556",625.556,625.556,"Interest expense, net of amounts capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-haiku-5-5,WYNN,net_income,"327,334",327.334,327.334,"Net income attributable to Wynn Resorts, Limited",True,True,correct,True,NetIncomeLoss
+claude-haiku-5-5,WYNN,depreciation_amortization,"620,633",620.633,620.633,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-haiku-5-5,WYNN,operating_cash_flow,"1,352,653",1352.653,1352.653,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-haiku-5-5,WYNN,capex,"660,433",660.433,660.433,"Capital expenditures, net of construction payables and retention",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-haiku-5-5,WYNN,cash,"1,463,442",1463.442,1463.442,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-haiku-5-5,WYNN,total_assets,"13,108,117",13108.117,13108.117,Total assets,True,True,correct,True,Assets
+claude-haiku-5-5,WYNN,total_equity,"(275,492)",-275.492,-275.492,"Total Wynn Resorts, Limited stockholders' deficit",True,True,correct,True,StockholdersEquity
+claude-haiku-5-5,WYNN,long_term_debt,"10,537,402",10537.402,10537.402,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,AAL,revenue,"54,633",54633.0,54633.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,AAL,operating_income,"1,467",1467.0,1467.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,AAL,interest_expense,"(1,716)",1716.0,1716.0,"Interest expense, net",True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,AAL,net_income,111,111.0,111.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,AAL,depreciation_amortization,"2,219",2219.0,2219.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-opus-5-5,AAL,operating_cash_flow,"3,099",3099.0,3099.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,AAL,capex,"(3,779)",3779.0,3779.0,Capital expenditures and aircraft purchase deposits,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,AAL,cash,954,954.0,,Cash,False,False,not graded,True,
+claude-opus-5-5,AAL,total_assets,"61,774",61774.0,61774.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,AAL,total_equity,"(3,727)",-3727.0,-3727.0,Total stockholders’ deficit,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,AAL,long_term_debt,"25,254",25254.0,25254.0,"Long-term debt and finance leases, net of current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,AAP,revenue,"8,601",8601.0,8601.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,AAP,operating_income,(43),-43.0,-43.0,Operating (loss) income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,AAP,interest_expense,(139),139.0,,Interest expense,False,False,not graded,True,
+claude-opus-5-5,AAP,net_income,44,44.0,44.0,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,AAP,depreciation_amortization,272,272.0,272.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,AAP,operating_cash_flow,(46),-46.0,-46.0,Net cash (used in) provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,AAP,capex,(252),252.0,252.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,AAP,cash,"3,123",3123.0,3123.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,AAP,total_assets,"11,826",11826.0,11826.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,AAP,total_equity,"2,198",2198.0,2198.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,AAP,long_term_debt,"3,412",3412.0,3412.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,ACI,revenue,"83,172.5",83172.5,83172.5,Net sales and other revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,ACI,operating_income,727.6,727.6,727.6,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,ACI,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,ACI,net_income,217.4,217.4,217.4,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,ACI,depreciation_amortization,"1,913.7",1913.7,1913.7,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,ACI,operating_cash_flow,"2,366.7",2366.7,2366.7,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,ACI,capex,"(1,839.4)",1839.4,1839.4,"Payments for property, equipment and intangibles, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,ACI,cash,198.6,198.6,198.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,ACI,total_assets,"26,765.9",26765.9,26765.9,TOTAL ASSETS,True,True,correct,True,Assets
+claude-opus-5-5,ACI,total_equity,"1,836.2",1836.2,1836.2,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,ACI,long_term_debt,"8,412.6",8412.6,8412.6,Long-term debt and finance lease obligations,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,ALK,revenue,"14,239",14239.0,14239.0,Revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,ALK,operating_income,303,303.0,303.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,ALK,interest_expense,(272),272.0,272.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,ALK,net_income,100,100.0,100.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,ALK,depreciation_amortization,795,795.0,795.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,ALK,operating_cash_flow,"1,249",1249.0,1249.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,ALK,capex,,,,,False,False,not graded,False,
+claude-opus-5-5,ALK,cash,627,627.0,627.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,ALK,total_assets,"20,361",20361.0,20361.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,ALK,total_equity,"4,118",4118.0,4118.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,ALK,long_term_debt,"4,834",4834.0,4834.0,"Long-term debt and finance leases, net of current portion",True,True,correct,True,reviewed
+claude-opus-5-5,BALL,revenue,"13,161",13161.0,13161.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-opus-5-5,BALL,operating_income,,,,,False,False,not graded,False,
+claude-opus-5-5,BALL,interest_expense,(314),314.0,314.0,Interest expense,True,True,correct,True,InterestExpenseDebt
+claude-opus-5-5,BALL,net_income,912,912.0,,Net earnings attributable to Ball Corporation,False,False,not graded,True,
+claude-opus-5-5,BALL,depreciation_amortization,622,622.0,622.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,BALL,operating_cash_flow,"1,262",1262.0,1262.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,BALL,capex,(474),474.0,474.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,BALL,cash,"1,212",1212.0,1212.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,BALL,total_assets,"19,524",19524.0,19524.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,BALL,total_equity,"5,421",5421.0,5421.0,Total Ball Corporation shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,BALL,long_term_debt,"6,991",6991.0,6991.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,BBWI,revenue,"7,291",7291.0,7291.0,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,BBWI,operating_income,"1,126",1126.0,1126.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,BBWI,interest_expense,(276),276.0,276.0,Interest Expense,True,True,correct,True,InterestExpense
+claude-opus-5-5,BBWI,net_income,649,649.0,649.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,BBWI,depreciation_amortization,254,254.0,,Depreciation of Long-lived Assets,False,False,not graded,True,
+claude-opus-5-5,BBWI,operating_cash_flow,"1,102",1102.0,1102.0,Net Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,BBWI,capex,(237),237.0,237.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,BBWI,cash,953,953.0,953.0,Cash and Cash Equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,BBWI,total_assets,"5,069",5069.0,5069.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,BBWI,total_equity,"(1,281)",-1281.0,-1281.0,Total Shareholders’ Equity (Deficit),True,True,correct,True,StockholdersEquity
+claude-opus-5-5,BBWI,long_term_debt,"3,612",3612.0,3612.0,Long-term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CAG,revenue,"11,281.6",11281.6,11281.6,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,CAG,operating_income,"(1,628.4)",-1628.4,-1628.4,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CAG,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,CAG,net_income,"(1,916.2)",-1916.2,-1916.2,"Net income (loss) attributable to Conagra Brands, Inc.",True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CAG,depreciation_amortization,396.0,396.0,396.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,CAG,operating_cash_flow,"1,402.1",1402.1,1402.1,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CAG,capex,(423.4),423.4,423.4,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CAG,cash,218.0,218.0,218.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CAG,total_assets,"17,274.4",17274.4,17274.4,Assets,True,True,correct,True,Assets
+claude-opus-5-5,CAG,total_equity,"6,357.6",6357.6,,Total stockholders' equity,False,False,not graded,True,
+claude-opus-5-5,CAG,long_term_debt,"6,456.0",6456.0,6456.0,"Senior long-term debt, excluding current installments",True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CCK,revenue,"12,365",12365.0,12365.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,CCK,operating_income,"1,553",1553.0,1553.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CCK,interest_expense,398,398.0,398.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,CCK,net_income,738,738.0,738.0,Net income attributable to Crown Holdings,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CCK,depreciation_amortization,456,456.0,,Depreciation and amortization,False,False,not graded,True,
+claude-opus-5-5,CCK,operating_cash_flow,"1,530",1530.0,1530.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CCK,capex,(413),413.0,413.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CCK,cash,764,764.0,764.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CCK,total_assets,"14,272",14272.0,14272.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,CCK,total_equity,"2,999",2999.0,2999.0,Crown Holdings shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CCK,long_term_debt,"5,401",5401.0,5401.0,"Long-term debt, excluding current maturities",True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CCL,revenue,"26,622",26622.0,26622.0,Total Revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,CCL,operating_income,"4,483",4483.0,4483.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CCL,interest_expense,"(1,349)",1349.0,1349.0,"Interest expense, net of capitalized interest",True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,CCL,net_income,"2,760",2760.0,2760.0,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CCL,depreciation_amortization,"2,790",2790.0,2790.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,CCL,operating_cash_flow,"6,218",6218.0,6218.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CCL,capex,"(3,611)",3611.0,3611.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CCL,cash,"1,928",1928.0,1928.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CCL,total_assets,"51,687",51687.0,51687.0,Assets,True,True,correct,True,Assets
+claude-opus-5-5,CCL,total_equity,"12,284",12284.0,12284.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CCL,long_term_debt,"24,037",24037.0,24037.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CHTR,revenue,"54,774",54774.0,54774.0,REVENUES,True,True,correct,True,Revenues
+claude-opus-5-5,CHTR,operating_income,"12,908",12908.0,12908.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CHTR,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,CHTR,net_income,"4,987",4987.0,4987.0,Net income attributable to Charter shareholders,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CHTR,depreciation_amortization,"8,711",8711.0,8711.0,Depreciation and amortization,True,True,correct,True,DepreciationAmortizationAndAccretionNet
+claude-opus-5-5,CHTR,operating_cash_flow,"16,077",16077.0,16077.0,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CHTR,capex,"(11,659)",11659.0,11659.0,"Purchases of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CHTR,cash,477,477.0,477.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CHTR,total_assets,"154,213",154213.0,154213.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,CHTR,total_equity,"16,054",16054.0,16054.0,Total Charter shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CHTR,long_term_debt,"94,006",94006.0,94006.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CLF,revenue,"18,610",18610.0,18610.0,Revenues,True,True,correct,True,Revenues
+claude-opus-5-5,CLF,operating_income,"(1,579)",-1579.0,-1579.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CLF,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,CLF,net_income,"(1,478)",-1478.0,-1478.0,Net income (loss) attributable to Cliffs shareholders,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CLF,depreciation_amortization,"1,235",1235.0,1235.0,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,CLF,operating_cash_flow,(462),-462.0,-462.0,Net cash provided (used) by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CLF,capex,(561),561.0,561.0,"Purchase of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CLF,cash,57,57.0,57.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CLF,total_assets,"20,012",20012.0,20012.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-opus-5-5,CLF,total_equity,"6,116",6116.0,6116.0,Total Cliffs shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CLF,long_term_debt,"7,253",7253.0,7253.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,CPB,revenue,"9,744",9744.0,9744.0,Net sales,True,True,correct,True,Revenues
+claude-opus-5-5,CPB,operating_income,,,exclude,,False,False,not graded,False,reviewed
+claude-opus-5-5,CPB,interest_expense,331,331.0,331.0,Interest expense,True,True,correct,True,InterestExpense
+claude-opus-5-5,CPB,net_income,403,403.0,403.0,Net earnings attributable to The Campbell's Company,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CPB,depreciation_amortization,413,413.0,413.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,CPB,operating_cash_flow,"1,039",1039.0,1039.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CPB,capex,(361),361.0,361.0,Purchases of plant assets,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CPB,cash,394,394.0,394.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CPB,total_assets,"15,648",15648.0,15648.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,CPB,total_equity,"3,850",3850.0,3850.0,Total The Campbell Company's shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CPB,long_term_debt,"6,160",6160.0,6160.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,CZR,revenue,"$ 11,486",11486.0,11486.0,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,CZR,operating_income,"1,858",1858.0,1858.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,CZR,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,CZR,net_income,$ (502),-502.0,-502.0,Net income (loss) attributable to Caesars,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,CZR,depreciation_amortization,"1,417",1417.0,1417.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,CZR,operating_cash_flow,"1,302",1302.0,1302.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,CZR,capex,(805),805.0,805.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,CZR,cash,$ 887,887.0,887.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,CZR,total_assets,"31,639",31639.0,31639.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,CZR,total_equity,"3,504",3504.0,3504.0,Caesars stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,CZR,long_term_debt,"11,670",11670.0,11670.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,DAL,revenue,"63,364",63364.0,63364.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,DAL,operating_income,"5,822",5822.0,5822.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,DAL,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,DAL,net_income,"5,005",5005.0,5005.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,DAL,depreciation_amortization,"2,443",2443.0,2443.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,DAL,operating_cash_flow,"8,342",8342.0,8342.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,DAL,capex,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,DAL,cash,"4,310",4310.0,4310.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,DAL,total_assets,"81,317",81317.0,81317.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,DAL,total_equity,"20,853",20853.0,20853.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,DAL,long_term_debt,"12,507",12507.0,12507.0,Debt and finance leases (Noncurrent Liabilities),True,True,correct,True,reviewed
+claude-opus-5-5,DLTR,revenue,"19,411.8",19411.8,19411.8,Total revenue,True,True,correct,True,Revenues
+claude-opus-5-5,DLTR,operating_income,"1,653.1",1653.1,1653.1,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,DLTR,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,DLTR,net_income,"1,282.5",1282.5,1282.5,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,DLTR,depreciation_amortization,648.1,648.1,648.1,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,DLTR,operating_cash_flow,"2,190.7",2190.7,,Net cash provided by operating activities of continuing operations,False,False,not graded,True,
+claude-opus-5-5,DLTR,capex,"(1,134.0)",1134.0,1134.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,DLTR,cash,717.8,717.8,717.8,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,DLTR,total_assets,"13,466.2",13466.2,13466.2,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,DLTR,total_equity,"3,754.9",3754.9,3754.9,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,DLTR,long_term_debt,"2,431.7",2431.7,2431.7,"Long-term debt, net, excluding current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,DVA,revenue,"13,643,069",13643.069,13643.069,Total revenues,True,True,correct,True,Revenues
+claude-opus-5-5,DVA,operating_income,"2,043,615",2043.615,2043.615,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,DVA,interest_expense,"(579,926)",579.926,exclude,Debt expense,False,False,not graded,True,reviewed
+claude-opus-5-5,DVA,net_income,"746,803",746.803,746.803,Net income attributable to DaVita Inc.,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,DVA,depreciation_amortization,"715,348",715.3480000000001,715.348,Depreciation and amortization,True,True,correct,True,reviewed
+claude-opus-5-5,DVA,operating_cash_flow,"1,886,500",1886.5,1886.5,"Net Cash Provided by (Used in) Operating Activities, Total",True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,DVA,capex,"(575,864)",575.864,575.864,Additions of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,DVA,cash,"676,438",676.438,676.438,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,DVA,total_assets,"17,480,103",17480.103,17480.103,"Assets, Total",True,True,correct,True,Assets
+claude-opus-5-5,DVA,total_equity,"(651,082)",-651.082,-651.082,Total DaVita Inc. shareholders' equity (deficit),True,True,correct,True,StockholdersEquity
+claude-opus-5-5,DVA,long_term_debt,"10,163,988",10163.988,10163.988,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,GT,revenue,"18,280",18280.0,18280.0,Net Sales (Note 3),True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,GT,operating_income,,,,,False,False,not graded,False,
+claude-opus-5-5,GT,interest_expense,445,445.0,445.0,Interest expense (Note 5),True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,GT,net_income,"(1,721)",-1721.0,-1721.0,Goodyear Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,GT,depreciation_amortization,"1,045",1045.0,1045.0,Depreciation and Amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,GT,operating_cash_flow,796,796.0,796.0,Total Cash Flows from Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,GT,capex,(826),826.0,826.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,GT,cash,801,801.0,801.0,Cash and Cash Equivalents (Note 1),True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,GT,total_assets,"18,208",18208.0,18208.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,GT,total_equity,"3,233",3233.0,3233.0,Goodyear Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,GT,long_term_debt,"5,328",5328.0,5328.0,Long Term Debt and Finance Leases (Notes 15 and 16),True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,HAS,revenue,"4,701.3",4701.3,4701.3,Net revenues,True,True,correct,True,reviewed
+claude-opus-5-5,HAS,operating_income,11.1,11.1,11.1,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,HAS,interest_expense,163.4,163.4,163.4,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,HAS,net_income,(322.4),-322.4,-322.4,"Net (loss) earnings attributable to Hasbro, Inc.",True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,HAS,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,HAS,operating_cash_flow,893.2,893.2,893.2,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,HAS,capex,(63.3),63.3,63.3,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,HAS,cash,776.6,776.6,,"Cash and cash equivalents, including restricted cash of $0.4 and $0.3",False,False,not graded,True,
+claude-opus-5-5,HAS,total_assets,"5,552.0",5552.0,5552.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,HAS,total_equity,,,,,False,False,not graded,False,
+claude-opus-5-5,HAS,long_term_debt,"2,767.9",2767.9,2767.9,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,HCA,revenue,"75,600",75600.0,75600.0,Revenues,True,True,correct,True,Revenues
+claude-opus-5-5,HCA,operating_income,,,,,False,False,not graded,False,
+claude-opus-5-5,HCA,interest_expense,"2,248",2248.0,2248.0,Interest expense,True,True,correct,True,InterestExpense
+claude-opus-5-5,HCA,net_income,"6,784",6784.0,6784.0,"Net income attributable to HCA Healthcare, Inc.",True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,HCA,depreciation_amortization,"3,523",3523.0,3523.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,HCA,operating_cash_flow,"12,636",12636.0,12636.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,HCA,capex,"(4,944)",4944.0,4944.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,HCA,cash,"1,040",1040.0,1040.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,HCA,total_assets,"60,720",60720.0,60720.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,HCA,total_equity,"(6,027)",-6027.0,-6027.0,"Stockholders' deficit attributable to HCA Healthcare, Inc.",True,True,correct,True,StockholdersEquity
+claude-opus-5-5,HCA,long_term_debt,"41,603",41603.0,41603.0,"Long-term debt, less debt issuance costs and discounts of $436 and $369",True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,HLT,revenue,"$ 12,039",12039.0,12039.0,Revenues,True,True,correct,True,Revenues
+claude-opus-5-5,HLT,operating_income,"2,693",2693.0,2693.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,HLT,interest_expense,(620),620.0,620.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,HLT,net_income,"$ 1,457",1457.0,1457.0,Net income attributable to Hilton stockholders,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,HLT,depreciation_amortization,177,177.0,177.0,Depreciation and amortization expenses,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,HLT,operating_cash_flow,"2,129",2129.0,2129.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,HLT,capex,(101),101.0,101.0,Capital expenditures for property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,HLT,cash,$ 918,918.0,918.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,HLT,total_assets,"16,774",16774.0,16774.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,HLT,total_equity,"(5,388)",-5388.0,-5388.0,Total Hilton stockholders' deficit,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,HLT,long_term_debt,"12,338",12338.0,12338.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,IP,revenue,"23,634",23634.0,23634.0,Total net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,IP,operating_income,,,,,False,False,not graded,False,
+claude-opus-5-5,IP,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,IP,net_income,"(3,516)",-3516.0,-3516.0,NET EARNINGS (LOSS),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,IP,depreciation_amortization,"2,882",2882.0,2882.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-opus-5-5,IP,operating_cash_flow,"1,698",1698.0,1698.0,CASH PROVIDED BY (USED FOR) OPERATING ACTIVITIES,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,IP,capex,"(1,857)",1857.0,1857.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,IP,cash,"1,145",1145.0,1145.0,Cash and temporary investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,IP,total_assets,"37,964",37964.0,37964.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-opus-5-5,IP,total_equity,"14,827",14827.0,14827.0,Total Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,IP,long_term_debt,"8,839",8839.0,8839.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,KHC,revenue,"24,942",24942.0,24942.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-opus-5-5,KHC,operating_income,"(4,669)",-4669.0,-4669.0,Operating income/(loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,KHC,interest_expense,947,947.0,947.0,Interest expense,True,True,correct,True,InterestExpense
+claude-opus-5-5,KHC,net_income,"(5,846)",-5846.0,-5846.0,Net income/(loss) attributable to common shareholders,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,KHC,depreciation_amortization,968,968.0,968.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,KHC,operating_cash_flow,"4,462",4462.0,4462.0,Net cash provided by/(used for) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,KHC,capex,(801),801.0,801.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,KHC,cash,"2,615",2615.0,2615.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,KHC,total_assets,"81,786",81786.0,81786.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-opus-5-5,KHC,total_equity,"41,664",41664.0,41664.0,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,KHC,long_term_debt,"19,311",19311.0,19311.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,KR,revenue,"147,642",147642.0,147642.0,Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,KR,operating_income,"1,890",1890.0,1890.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,KR,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,KR,net_income,"1,016",1016.0,1016.0,Net earnings attributable to The Kroger Co.,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,KR,depreciation_amortization,"3,332",3332.0,3332.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,KR,operating_cash_flow,"7,311",7311.0,7311.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,KR,capex,"(3,855)",3855.0,3855.0,"Payments for property and equipment, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,KR,cash,"3,334",3334.0,3334.0,Cash and temporary cash investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,KR,total_assets,"49,953",49953.0,49953.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,KR,total_equity,"5,927",5927.0,5927.0,Total Shareowners' Equity - The Kroger Co.,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,KR,long_term_debt,"15,764",15764.0,15764.0,Long-term debt including obligations under finance leases,True,True,correct,True,reviewed
+claude-opus-5-5,KSS,revenue,"15,527",15527.0,15527.0,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,KSS,operating_income,624,624.0,624.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,KSS,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,KSS,net_income,272,272.0,272.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,KSS,depreciation_amortization,700,700.0,700.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,KSS,operating_cash_flow,"1,380",1380.0,1380.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,KSS,capex,(372),372.0,372.0,Acquisition of property and equipment,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,KSS,cash,674,674.0,674.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,KSS,total_assets,"13,362",13362.0,13362.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,KSS,total_equity,"4,048",4048.0,4048.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,KSS,long_term_debt,"1,436",1436.0,1436.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,LUMN,revenue,"12,402,000,000",12402.0,12402.0,OPERATING REVENUE,True,True,correct,True,Revenues
+claude-opus-5-5,LUMN,operating_income,"(812,000,000)",-812.0,-812.0,OPERATING (LOSS) INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,LUMN,interest_expense,"(1,284,000,000)",1284.0,1284.0,Interest expense,True,True,correct,True,InterestExpense
+claude-opus-5-5,LUMN,net_income,"(1,739,000,000)",-1739.0,-1739.0,NET LOSS,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,LUMN,depreciation_amortization,"2,749,000,000",2749.0,2749.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,LUMN,operating_cash_flow,"4,738,000,000",4738.0,4738.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,LUMN,capex,"(4,367,000,000)",4367.0,4367.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,LUMN,cash,"1,003",1003.0,1003.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,LUMN,total_assets,"34,342",34342.0,34342.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-opus-5-5,LUMN,total_equity,"(1,117)",-1117.0,-1117.0,Total stockholders' (deficit) equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,LUMN,long_term_debt,"17,353",17353.0,17353.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,LUV,revenue,"28,063",28063.0,28063.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,LUV,operating_income,428,428.0,428.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,LUV,interest_expense,167,167.0,167.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,LUV,net_income,441,441.0,441.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,LUV,depreciation_amortization,"1,560",1560.0,1560.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,LUV,operating_cash_flow,"1,842",1842.0,1842.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,LUV,capex,"(2,673)",2673.0,2673.0,"Capital expenditures, net",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,LUV,cash,"3,231",3231.0,3231.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,LUV,total_assets,"29,061",29061.0,29061.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,LUV,total_equity,"7,981",7981.0,7981.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,LUV,long_term_debt,"4,577",4577.0,4577.0,Long-term debt less current maturities,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,M,revenue,"22,621",22621.0,22621.0,Total revenue,True,True,correct,True,Revenues
+claude-opus-5-5,M,operating_income,"1,030",1030.0,1030.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,M,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,M,net_income,$ 642,642.0,642.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,M,depreciation_amortization,894,894.0,894.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,M,operating_cash_flow,"1,430",1430.0,1430.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,M,capex,(373),373.0,373.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,M,cash,"$ 1,246",1246.0,1246.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,M,total_assets,"16,238",16238.0,16238.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,M,total_equity,"4,860",4860.0,4860.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,M,long_term_debt,"2,432",2432.0,2432.0,Long-Term Debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,MAR,revenue,"26,186",26186.0,26186.0,Revenue,True,True,correct,True,Revenues
+claude-opus-5-5,MAR,operating_income,"4,141",4141.0,4141.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,MAR,interest_expense,(809),809.0,809.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,MAR,net_income,"2,601",2601.0,2601.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,MAR,depreciation_amortization,599,599.0,,"Depreciation, amortization, and other (including depreciation and amortization classified in reimbursed expenses)",False,False,not graded,True,
+claude-opus-5-5,MAR,operating_cash_flow,"3,212",3212.0,3212.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,MAR,capex,(604),604.0,604.0,Capital and technology expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,MAR,cash,358,358.0,358.0,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,MAR,total_assets,"27,540",27540.0,27540.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,MAR,total_equity,"(3,771)",-3771.0,-3771.0,Stockholders’ deficit,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,MAR,long_term_debt,"14,995",14995.0,14995.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,MAT,revenue,"5,347,623",5347.6230000000005,5347.623,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,MAT,operating_income,"546,424",546.424,546.424,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,MAT,interest_expense,"118,681",118.681,118.681,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,MAT,net_income,"397,584",397.584,397.584,Net Income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,MAT,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,MAT,operating_cash_flow,"593,255",593.255,593.255,Net cash flows provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,MAT,capex,,,,,False,False,not graded,False,
+claude-opus-5-5,MAT,cash,"1,242,927",1242.9270000000001,1242.927,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,MAT,total_assets,"6,640,382",6640.3820000000005,6640.382,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,MAT,total_equity,"2,233,048",2233.0480000000002,2233.048,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,MAT,long_term_debt,"2,331,675",2331.675,2331.675,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,MOS,revenue,"12,052.4",12052.4,12052.4,Net sales to external customers,True,True,correct,True,Revenues
+claude-opus-5-5,MOS,operating_income,821.5,821.5,821.5,Operating earnings,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,MOS,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,MOS,net_income,540.7,540.7,540.7,Net earnings attributable to Mosaic,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,MOS,depreciation_amortization,"1,049.9",1049.9,1049.9,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,MOS,operating_cash_flow,824.8,824.8,824.8,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,MOS,capex,"(1,359.4)",1359.4,1359.4,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,MOS,cash,276.6,276.6,276.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,MOS,total_assets,"24,480.1",24480.1,24480.1,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,MOS,total_equity,"12,084.9",12084.9,12084.9,Total Mosaic stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,MOS,long_term_debt,"4,250.9",4250.9,4250.9,"Long-term debt, less current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,NCLH,revenue,"9,827,592",9827.592,9827.592,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-opus-5-5,NCLH,operating_income,"1,560,868",1560.868,1560.868,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,NCLH,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,NCLH,net_income,"423,246",423.246,423.246,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,NCLH,depreciation_amortization,"1,162,108",1162.108,1162.108,Depreciation and amortization expense,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,NCLH,operating_cash_flow,"2,089,746",2089.746,2089.746,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,NCLH,capex,"(3,259,606)",3259.606,3259.606,"Additions to property and equipment, net",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,NCLH,cash,"209,893",209.893,209.893,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,NCLH,total_assets,"22,541,401",22541.401,22541.401,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,NCLH,total_equity,"2,209,888",2209.888,2209.888,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,NCLH,long_term_debt,"13,730,277",13730.277,13730.277,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,NWL,revenue,"$ 7,204",7204.0,7204.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,NWL,operating_income,39,39.0,39.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,NWL,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,NWL,net_income,$ (285),-285.0,-285.0,Net loss,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,NWL,depreciation_amortization,311,311.0,311.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,NWL,operating_cash_flow,264,264.0,264.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,NWL,capex,(247),247.0,247.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,NWL,cash,$ 203,203.0,203.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,NWL,total_assets,"10,715",10715.0,10715.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,NWL,total_equity,"2,391",2391.0,2391.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,NWL,long_term_debt,"4,543",4543.0,4543.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,OI,revenue,"6,426",6426.0,6426.0,Net sales,True,True,correct,True,Revenues
+claude-opus-5-5,OI,operating_income,,,,,False,False,not graded,False,
+claude-opus-5-5,OI,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,OI,net_income,(129),-129.0,-129.0,Net loss attributable to the Company,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,OI,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,OI,operating_cash_flow,600,600.0,600.0,Cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,OI,capex,(432),432.0,432.0,"Cash payments for property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,OI,cash,759,759.0,759.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,OI,total_assets,"9,243",9243.0,9243.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,OI,total_equity,"1,294",1294.0,1294.0,Total share owners' equity of the Company,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,OI,long_term_debt,"4,837",4837.0,4837.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,RCL,revenue,"17,935",17935.0,17935.0,Total revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,RCL,operating_income,"4,910",4910.0,4910.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,RCL,interest_expense,(992),992.0,992.0,"Interest expense, net of interest capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,RCL,net_income,"4,268",4268.0,4268.0,Net Income attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,RCL,depreciation_amortization,"1,718",1718.0,1718.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,RCL,operating_cash_flow,"6,465",6465.0,6465.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,RCL,capex,"(5,229)",5229.0,5229.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,RCL,cash,825,825.0,825.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,RCL,total_assets,"41,619",41619.0,41619.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,RCL,total_equity,"10,037",10037.0,10037.0,Total shareholders’ equity attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,RCL,long_term_debt,"18,165",18165.0,18165.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,SJM,revenue,"9,050.9",9050.9,9050.9,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-opus-5-5,SJM,operating_income,360.2,360.2,360.2,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,SJM,interest_expense,,,,,False,False,not graded,False,
+claude-opus-5-5,SJM,net_income,(138.7),-138.7,-138.7,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,SJM,depreciation_amortization,,,,,False,False,not graded,False,
+claude-opus-5-5,SJM,operating_cash_flow,"1,473.6",1473.6,1473.6,Net Cash Provided by (Used for) Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,SJM,capex,(317.4),317.4,317.4,"Additions to property, plant, and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,SJM,cash,58.6,58.6,,Cash and cash equivalents,False,False,not graded,True,
+claude-opus-5-5,SJM,total_assets,"16,219.4",16219.4,16219.4,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,SJM,total_equity,"5,543.8",5543.8,5543.8,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,SJM,long_term_debt,"6,392.8",6392.8,6392.8,"Long-term debt, less current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,THC,revenue,"21,310",21310.0,21310.0,Net operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,THC,operating_income,"3,508",3508.0,3508.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,THC,interest_expense,(821),821.0,821.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,THC,net_income,"1,407",1407.0,,Net income available to Tenet Healthcare Corporation common shareholders,False,False,not graded,True,
+claude-opus-5-5,THC,depreciation_amortization,863,863.0,863.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,THC,operating_cash_flow,"3,540",3540.0,3540.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,THC,capex,"(1,010)",1010.0,1010.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,THC,cash,"2,883",2883.0,2883.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,THC,total_assets,"29,677",29677.0,29677.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,THC,total_equity,"4,220",4220.0,4220.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,THC,long_term_debt,"13,092",13092.0,13092.0,"Long-term debt, net of current portion",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,TSN,revenue,"56,419",56419.0,56419.0,Sales,True,True,correct,True,Revenues
+claude-opus-5-5,TSN,operating_income,"1,100",1100.0,1100.0,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,TSN,interest_expense,406,406.0,406.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,TSN,net_income,453,453.0,453.0,Net Income Attributable to Tyson,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,TSN,depreciation_amortization,,,,,False,False,not graded,False,
+claude-opus-5-5,TSN,operating_cash_flow,"2,433",2433.0,2433.0,Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,TSN,capex,(770),770.0,770.0,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,TSN,cash,824,824.0,824.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,TSN,total_assets,"35,106",35106.0,35106.0,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,TSN,total_equity,"17,614",17614.0,17614.0,Total Tyson Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,TSN,long_term_debt,"6,902",6902.0,6902.0,Total long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-opus-5-5,UAL,revenue,"59,070",59070.0,59070.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,UAL,operating_income,"4,713",4713.0,4713.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,UAL,interest_expense,"(1,373)",1373.0,1373.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,UAL,net_income,"3,353",3353.0,3353.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,UAL,depreciation_amortization,"2,939",2939.0,2939.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,UAL,operating_cash_flow,"8,431",8431.0,8431.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,UAL,capex,"(5,874)",5874.0,5874.0,"Capital expenditures, net of flight equipment purchase deposit returns",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-opus-5-5,UAL,cash,"5,942",5942.0,5942.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,UAL,total_assets,"76,448",76448.0,76448.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,UAL,total_equity,"15,282",15282.0,15282.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,UAL,long_term_debt,"20,562",20562.0,exclude,"Long-term debt, finance leases, and other financial liabilities",False,False,not graded,True,reviewed
+claude-opus-5-5,UHS,revenue,"17,364,829",17364.829,17364.829,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,UHS,operating_income,"1,994,015",1994.015,1994.015,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,UHS,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-opus-5-5,UHS,net_income,"1,488,796",1488.796,1488.796,Net income attributable to UHS,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,UHS,depreciation_amortization,"618,743",618.743,618.743,Depreciation & amortization,True,True,correct,True,DepreciationAndAmortization
+claude-opus-5-5,UHS,operating_cash_flow,"1,864,397",1864.397,1864.397,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,UHS,capex,"(1,015,152)",1015.152,1015.152,Property and equipment additions,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,UHS,cash,"137,797",137.797,137.797,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,UHS,total_assets,"15,527,593",15527.593,15527.593,Total Assets,True,True,correct,True,Assets
+claude-opus-5-5,UHS,total_equity,"7,275,792",7275.792,7275.792,"Universal Health Services, Inc. common stockholders’ equity",True,True,correct,True,StockholdersEquity
+claude-opus-5-5,UHS,long_term_debt,"4,004,393",4004.393,4004.393,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-opus-5-5,WHR,revenue,"15,524",15524.0,15524.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-opus-5-5,WHR,operating_income,838,838.0,838.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-opus-5-5,WHR,interest_expense,341,341.0,341.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-opus-5-5,WHR,net_income,318,318.0,318.0,Net earnings (loss) available to Whirlpool,True,True,correct,True,NetIncomeLoss
+claude-opus-5-5,WHR,depreciation_amortization,338,338.0,338.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-opus-5-5,WHR,operating_cash_flow,470,470.0,470.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-opus-5-5,WHR,capex,(389),389.0,389.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-opus-5-5,WHR,cash,669,669.0,669.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-opus-5-5,WHR,total_assets,"16,001",16001.0,16001.0,Total assets,True,True,correct,True,Assets
+claude-opus-5-5,WHR,total_equity,"2,726",2726.0,2726.0,Total Whirlpool stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-opus-5-5,WHR,long_term_debt,"5,583",5583.0,5583.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,AAL,revenue,"54,633",54633.0,54633.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,AAL,operating_income,"1,467",1467.0,1467.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,AAL,interest_expense,"(1,716)",1716.0,1716.0,"Interest expense, net",True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,AAL,net_income,$ 111,111.0,111.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,AAL,depreciation_amortization,"2,219",2219.0,2219.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-sonnet-5-5,AAL,operating_cash_flow,"3,099",3099.0,3099.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,AAL,capex,"(3,779)",3779.0,3779.0,Capital expenditures and aircraft purchase deposits,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,AAL,cash,$ 954,954.0,,Cash,False,False,not graded,True,
+claude-sonnet-5-5,AAL,total_assets,"61,774",61774.0,61774.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,AAL,total_equity,"(3,727)",-3727.0,-3727.0,Total stockholders’ deficit,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,AAL,long_term_debt,"25,254",25254.0,25254.0,"Long-term debt and finance leases, net of current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,AAP,revenue,"8,601",8601.0,8601.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,AAP,operating_income,(43),-43.0,-43.0,Operating (loss) income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,AAP,interest_expense,(139),139.0,,Interest expense,False,False,not graded,True,
+claude-sonnet-5-5,AAP,net_income,$ 44,44.0,44.0,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,AAP,depreciation_amortization,272,272.0,272.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,AAP,operating_cash_flow,(46),-46.0,-46.0,Net cash (used in) provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,AAP,capex,(252),252.0,252.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,AAP,cash,"$ 3,123",3123.0,3123.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,AAP,total_assets,"11,826",11826.0,11826.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,AAP,total_equity,"2,198",2198.0,2198.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,AAP,long_term_debt,"3,412",3412.0,3412.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,ACI,revenue,"83,172.5",83172.5,83172.5,Net sales and other revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,ACI,operating_income,727.6,727.6,727.6,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,ACI,interest_expense,504.2,504.2,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,ACI,net_income,217.4,217.4,217.4,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,ACI,depreciation_amortization,"1,913.7",1913.7,1913.7,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,ACI,operating_cash_flow,"2,366.7",2366.7,2366.7,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,ACI,capex,"(1,839.4)",1839.4,1839.4,"Payments for property, equipment and intangibles, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,ACI,cash,198.6,198.6,198.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,ACI,total_assets,"26,765.9",26765.9,26765.9,TOTAL ASSETS,True,True,correct,True,Assets
+claude-sonnet-5-5,ACI,total_equity,"1,836.2",1836.2,1836.2,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,ACI,long_term_debt,"8,412.6",8412.6,8412.6,Long-term debt and finance lease obligations,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,ALK,revenue,"$ 14,239",14239.0,14239.0,Revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,ALK,operating_income,303,303.0,303.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,ALK,interest_expense,(272),272.0,272.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,ALK,net_income,$ 100,100.0,100.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,ALK,depreciation_amortization,795,795.0,795.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,ALK,operating_cash_flow,"1,249",1249.0,1249.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,ALK,capex,,,,,False,False,not graded,False,
+claude-sonnet-5-5,ALK,cash,$ 627,627.0,627.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,ALK,total_assets,"20,361",20361.0,20361.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,ALK,total_equity,"4,118",4118.0,4118.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,ALK,long_term_debt,"4,834",4834.0,4834.0,"Long-term debt and finance leases, net of current portion",True,True,correct,True,reviewed
+claude-sonnet-5-5,BALL,revenue,"13,161",13161.0,13161.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,BALL,operating_income,,,,,False,False,not graded,False,
+claude-sonnet-5-5,BALL,interest_expense,(314),314.0,314.0,Interest expense,True,True,correct,True,InterestExpenseDebt
+claude-sonnet-5-5,BALL,net_income,912,912.0,,Net earnings attributable to Ball Corporation,False,False,not graded,True,
+claude-sonnet-5-5,BALL,depreciation_amortization,622,622.0,622.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,BALL,operating_cash_flow,"1,262",1262.0,1262.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,BALL,capex,(474),474.0,474.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,BALL,cash,"1,212",1212.0,1212.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,BALL,total_assets,"19,524",19524.0,19524.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,BALL,total_equity,"5,421",5421.0,5421.0,Total Ball Corporation shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,BALL,long_term_debt,"6,991",6991.0,6991.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,BBWI,revenue,"$ 7,291",7291.0,7291.0,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,BBWI,operating_income,"1,126",1126.0,1126.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,BBWI,interest_expense,(276),276.0,276.0,Interest Expense,True,True,correct,True,InterestExpense
+claude-sonnet-5-5,BBWI,net_income,$ 649,649.0,649.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,BBWI,depreciation_amortization,254,254.0,,Depreciation of Long-lived Assets,False,False,not graded,True,
+claude-sonnet-5-5,BBWI,operating_cash_flow,"1,102",1102.0,1102.0,Net Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,BBWI,capex,(237),237.0,237.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,BBWI,cash,$ 953,953.0,953.0,Cash and Cash Equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,BBWI,total_assets,"5,069",5069.0,5069.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,BBWI,total_equity,"(1,281)",-1281.0,-1281.0,Total Shareholders’ Equity (Deficit),True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,BBWI,long_term_debt,"3,612",3612.0,3612.0,Long-term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CAG,revenue,"11,281.6",11281.6,11281.6,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,CAG,operating_income,"(1,628.4)",-1628.4,-1628.4,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CAG,interest_expense,382.6,382.6,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,CAG,net_income,"(1,916.2)",-1916.2,-1916.2,"Net income (loss) attributable to Conagra Brands, Inc.",True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CAG,depreciation_amortization,396.0,396.0,396.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,CAG,operating_cash_flow,"1,402.1",1402.1,1402.1,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CAG,capex,(423.4),423.4,423.4,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CAG,cash,218.0,218.0,218.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CAG,total_assets,"17,274.4",17274.4,17274.4,Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CAG,total_equity,"6,357.6",6357.6,,Total stockholders' equity,False,False,not graded,True,
+claude-sonnet-5-5,CAG,long_term_debt,"6,456.0",6456.0,6456.0,"Senior long-term debt, excluding current installments",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CCK,revenue,"12,365",12365.0,12365.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,CCK,operating_income,"1,553",1553.0,1553.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CCK,interest_expense,398,398.0,398.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,CCK,net_income,738,738.0,738.0,Net income attributable to Crown Holdings,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CCK,depreciation_amortization,456,456.0,,Depreciation and amortization,False,False,not graded,True,
+claude-sonnet-5-5,CCK,operating_cash_flow,"1,530",1530.0,1530.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CCK,capex,(413),413.0,413.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CCK,cash,764,764.0,764.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CCK,total_assets,"14,272",14272.0,14272.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CCK,total_equity,"2,999",2999.0,2999.0,Crown Holdings shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CCK,long_term_debt,"5,401",5401.0,5401.0,"Long-term debt, excluding current maturities",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CCL,revenue,"26,622",26622.0,26622.0,Total Revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,CCL,operating_income,"4,483",4483.0,4483.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CCL,interest_expense,"(1,349)",1349.0,1349.0,"Interest expense, net of capitalized interest",True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,CCL,net_income,"2,760",2760.0,2760.0,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CCL,depreciation_amortization,"2,790",2790.0,2790.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,CCL,operating_cash_flow,"6,218",6218.0,6218.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CCL,capex,"(3,611)",3611.0,3611.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CCL,cash,"1,928",1928.0,1928.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CCL,total_assets,"51,687",51687.0,51687.0,Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CCL,total_equity,"12,284",12284.0,12284.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CCL,long_term_debt,"24,037",24037.0,24037.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CHTR,revenue,"54,774",54774.0,54774.0,REVENUES,True,True,correct,True,Revenues
+claude-sonnet-5-5,CHTR,operating_income,"12,908",12908.0,12908.0,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CHTR,interest_expense,"(5,042)",5042.0,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,CHTR,net_income,"4,987",4987.0,4987.0,Net income attributable to Charter shareholders,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CHTR,depreciation_amortization,"8,711",8711.0,8711.0,Depreciation and amortization,True,True,correct,True,DepreciationAmortizationAndAccretionNet
+claude-sonnet-5-5,CHTR,operating_cash_flow,"16,077",16077.0,16077.0,Net cash flows from operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CHTR,capex,"(11,659)",11659.0,11659.0,"Purchases of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CHTR,cash,477,477.0,477.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CHTR,total_assets,"154,213",154213.0,154213.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CHTR,total_equity,"16,054",16054.0,16054.0,Total Charter shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CHTR,long_term_debt,"94,006",94006.0,94006.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CLF,revenue,"18,610",18610.0,18610.0,Revenues,True,True,correct,True,Revenues
+claude-sonnet-5-5,CLF,operating_income,"(1,579)",-1579.0,-1579.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CLF,interest_expense,(594),594.0,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,CLF,net_income,"(1,478)",-1478.0,-1478.0,Net income (loss) attributable to Cliffs shareholders,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CLF,depreciation_amortization,"1,235",1235.0,1235.0,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,CLF,operating_cash_flow,(462),-462.0,-462.0,Net cash provided (used) by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CLF,capex,(561),561.0,561.0,"Purchase of property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CLF,cash,57,57.0,57.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CLF,total_assets,"20,012",20012.0,20012.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-sonnet-5-5,CLF,total_equity,"6,116",6116.0,6116.0,Total Cliffs shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CLF,long_term_debt,"7,253",7253.0,7253.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,CPB,revenue,"9,744",9744.0,9744.0,Net sales,True,True,correct,True,Revenues
+claude-sonnet-5-5,CPB,operating_income,852,852.0,exclude,Earnings before interest and taxes,False,False,not graded,True,reviewed
+claude-sonnet-5-5,CPB,interest_expense,331,331.0,331.0,Interest expense,True,True,correct,True,InterestExpense
+claude-sonnet-5-5,CPB,net_income,403,403.0,403.0,Net earnings attributable to The Campbell's Company,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CPB,depreciation_amortization,413,413.0,413.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,CPB,operating_cash_flow,"1,039",1039.0,1039.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CPB,capex,(361),361.0,361.0,Purchases of plant assets,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CPB,cash,394,394.0,394.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CPB,total_assets,"15,648",15648.0,15648.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CPB,total_equity,"3,850",3850.0,3850.0,Total The Campbell Company's shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CPB,long_term_debt,"6,160",6160.0,6160.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,CZR,revenue,"11,486",11486.0,11486.0,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,CZR,operating_income,"1,858",1858.0,1858.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,CZR,interest_expense,"(2,304)",2304.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,CZR,net_income,(502),-502.0,-502.0,Net income (loss) attributable to Caesars,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,CZR,depreciation_amortization,"1,417",1417.0,1417.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,CZR,operating_cash_flow,"1,302",1302.0,1302.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,CZR,capex,(805),805.0,805.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,CZR,cash,887,887.0,887.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,CZR,total_assets,"31,639",31639.0,31639.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,CZR,total_equity,"3,504",3504.0,3504.0,Caesars stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,CZR,long_term_debt,"11,670",11670.0,11670.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,DAL,revenue,"63,364",63364.0,63364.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,DAL,operating_income,"5,822",5822.0,5822.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,DAL,interest_expense,,,,,False,False,not graded,False,
+claude-sonnet-5-5,DAL,net_income,"5,005",5005.0,5005.0,Net Income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,DAL,depreciation_amortization,"2,443",2443.0,2443.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,DAL,operating_cash_flow,"8,342",8342.0,8342.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,DAL,capex,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,DAL,cash,"4,310",4310.0,4310.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,DAL,total_assets,"81,317",81317.0,81317.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,DAL,total_equity,"20,853",20853.0,20853.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,DAL,long_term_debt,"12,507",12507.0,12507.0,Debt and finance leases (Noncurrent Liabilities),True,True,correct,True,reviewed
+claude-sonnet-5-5,DLTR,revenue,"19,411.8",19411.8,19411.8,Total revenue,True,True,correct,True,Revenues
+claude-sonnet-5-5,DLTR,operating_income,"1,653.1",1653.1,1653.1,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,DLTR,interest_expense,85.5,85.5,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,DLTR,net_income,"1,282.5",1282.5,1282.5,Net income (loss),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,DLTR,depreciation_amortization,648.1,648.1,648.1,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,DLTR,operating_cash_flow,"2,190.7",2190.7,,Net cash provided by operating activities of continuing operations,False,False,not graded,True,
+claude-sonnet-5-5,DLTR,capex,"(1,134.0)",1134.0,1134.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,DLTR,cash,717.8,717.8,717.8,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,DLTR,total_assets,"13,466.2",13466.2,13466.2,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,DLTR,total_equity,"3,754.9",3754.9,3754.9,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,DLTR,long_term_debt,"2,431.7",2431.7,2431.7,"Long-term debt, net, excluding current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,DVA,revenue,"13,643,069",13643.069,13643.069,Total revenues,True,True,correct,True,Revenues
+claude-sonnet-5-5,DVA,operating_income,"2,043,615",2043.615,2043.615,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,DVA,interest_expense,"(579,926)",579.926,exclude,Debt expense,False,False,not graded,True,reviewed
+claude-sonnet-5-5,DVA,net_income,"746,803",746.803,746.803,Net income attributable to DaVita Inc.,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,DVA,depreciation_amortization,"715,348",715.3480000000001,715.348,Depreciation and amortization,True,True,correct,True,reviewed
+claude-sonnet-5-5,DVA,operating_cash_flow,"1,886,500",1886.5,1886.5,"Net Cash Provided by (Used in) Operating Activities, Total",True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,DVA,capex,"(575,864)",575.864,575.864,Additions of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,DVA,cash,"676,438",676.438,676.438,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,DVA,total_assets,"17,480,103",17480.103,17480.103,"Assets, Total",True,True,correct,True,Assets
+claude-sonnet-5-5,DVA,total_equity,"(651,082)",-651.082,-651.082,Total DaVita Inc. shareholders' equity (deficit),True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,DVA,long_term_debt,"10,163,988",10163.988,10163.988,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,GT,revenue,"18,280",18280.0,18280.0,Net Sales (Note 3),True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,GT,operating_income,,,,,False,False,not graded,False,
+claude-sonnet-5-5,GT,interest_expense,445,445.0,445.0,Interest expense (Note 5),True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,GT,net_income,"(1,721)",-1721.0,-1721.0,Goodyear Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,GT,depreciation_amortization,"1,045",1045.0,1045.0,Depreciation and Amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,GT,operating_cash_flow,796,796.0,796.0,Total Cash Flows from Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,GT,capex,(826),826.0,826.0,Capital Expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,GT,cash,801,801.0,801.0,Cash and Cash Equivalents (Note 1),True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,GT,total_assets,"18,208",18208.0,18208.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,GT,total_equity,"3,233",3233.0,3233.0,Goodyear Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,GT,long_term_debt,"5,328",5328.0,5328.0,Long Term Debt and Finance Leases (Notes 15 and 16),True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,HAS,revenue,"4,701.3",4701.3,4701.3,Net revenues,True,True,correct,True,reviewed
+claude-sonnet-5-5,HAS,operating_income,11.1,11.1,11.1,Operating profit (loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,HAS,interest_expense,163.4,163.4,163.4,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,HAS,net_income,(322.4),-322.4,-322.4,"Net (loss) earnings attributable to Hasbro, Inc.",True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,HAS,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,HAS,operating_cash_flow,893.2,893.2,893.2,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,HAS,capex,(63.3),63.3,63.3,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,HAS,cash,776.6,776.6,,"Cash and cash equivalents, including restricted cash of $0.4 and $0.3",False,False,not graded,True,
+claude-sonnet-5-5,HAS,total_assets,"5,552.0",5552.0,5552.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,HAS,total_equity,,,,,False,False,not graded,False,
+claude-sonnet-5-5,HAS,long_term_debt,"2,767.9",2767.9,2767.9,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,HCA,revenue,"75,600",75600.0,75600.0,Revenues,True,True,correct,True,Revenues
+claude-sonnet-5-5,HCA,operating_income,,,,,False,False,not graded,False,
+claude-sonnet-5-5,HCA,interest_expense,"2,248",2248.0,2248.0,Interest expense,True,True,correct,True,InterestExpense
+claude-sonnet-5-5,HCA,net_income,"6,784",6784.0,6784.0,"Net income attributable to HCA Healthcare, Inc.",True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,HCA,depreciation_amortization,"3,523",3523.0,3523.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,HCA,operating_cash_flow,"12,636",12636.0,12636.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,HCA,capex,"(4,944)",4944.0,4944.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,HCA,cash,"1,040",1040.0,1040.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,HCA,total_assets,"60,720",60720.0,60720.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,HCA,total_equity,"(6,027)",-6027.0,-6027.0,"Stockholders' deficit attributable to HCA Healthcare, Inc.",True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,HCA,long_term_debt,"41,603",41603.0,41603.0,"Long-term debt, less debt issuance costs and discounts of $436 and $369",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,HLT,revenue,"$ 12,039",12039.0,12039.0,Revenues,True,True,correct,True,Revenues
+claude-sonnet-5-5,HLT,operating_income,"2,693",2693.0,2693.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,HLT,interest_expense,(620),620.0,620.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,HLT,net_income,"$ 1,457",1457.0,1457.0,Net income attributable to Hilton stockholders,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,HLT,depreciation_amortization,177,177.0,177.0,Depreciation and amortization expenses,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,HLT,operating_cash_flow,"2,129",2129.0,2129.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,HLT,capex,(101),101.0,101.0,Capital expenditures for property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,HLT,cash,$ 918,918.0,918.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,HLT,total_assets,"16,774",16774.0,16774.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,HLT,total_equity,"(5,388)",-5388.0,-5388.0,Total Hilton stockholders' deficit,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,HLT,long_term_debt,"12,338",12338.0,12338.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,IP,revenue,"23,634",23634.0,23634.0,Total net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,IP,operating_income,,,,,False,False,not graded,False,
+claude-sonnet-5-5,IP,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,IP,net_income,"(3,516)",-3516.0,-3516.0,NET EARNINGS (LOSS),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,IP,depreciation_amortization,"2,882",2882.0,2882.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-sonnet-5-5,IP,operating_cash_flow,"1,698",1698.0,1698.0,CASH PROVIDED BY (USED FOR) OPERATING ACTIVITIES,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,IP,capex,"(1,857)",1857.0,1857.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,IP,cash,"1,145",1145.0,1145.0,Cash and temporary investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,IP,total_assets,"37,964",37964.0,37964.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-sonnet-5-5,IP,total_equity,"14,827",14827.0,14827.0,Total Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,IP,long_term_debt,"8,839",8839.0,8839.0,Long-Term Debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,KHC,revenue,"24,942",24942.0,24942.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,KHC,operating_income,"(4,669)",-4669.0,-4669.0,Operating income/(loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,KHC,interest_expense,947,947.0,947.0,Interest expense,True,True,correct,True,InterestExpense
+claude-sonnet-5-5,KHC,net_income,"(5,846)",-5846.0,-5846.0,Net income/(loss) attributable to common shareholders,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,KHC,depreciation_amortization,968,968.0,968.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,KHC,operating_cash_flow,"4,462",4462.0,4462.0,Net cash provided by/(used for) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,KHC,capex,(801),801.0,801.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,KHC,cash,"2,615",2615.0,2615.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,KHC,total_assets,"81,786",81786.0,81786.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-sonnet-5-5,KHC,total_equity,"41,664",41664.0,41664.0,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,KHC,long_term_debt,"19,311",19311.0,19311.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,KR,revenue,"147,642",147642.0,147642.0,Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,KR,operating_income,"1,890",1890.0,1890.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,KR,interest_expense,,,,,False,False,not graded,False,
+claude-sonnet-5-5,KR,net_income,"1,016",1016.0,1016.0,Net earnings attributable to The Kroger Co.,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,KR,depreciation_amortization,"3,332",3332.0,3332.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,KR,operating_cash_flow,"7,311",7311.0,7311.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,KR,capex,"(3,855)",3855.0,3855.0,"Payments for property and equipment, including payments for lease buyouts",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,KR,cash,"3,334",3334.0,3334.0,Cash and temporary cash investments,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,KR,total_assets,"49,953",49953.0,49953.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,KR,total_equity,"5,927",5927.0,5927.0,Total Shareowners' Equity - The Kroger Co.,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,KR,long_term_debt,"15,764",15764.0,15764.0,Long-term debt including obligations under finance leases,True,True,correct,True,reviewed
+claude-sonnet-5-5,KSS,revenue,"15,527",15527.0,15527.0,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,KSS,operating_income,624,624.0,624.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,KSS,interest_expense,288,288.0,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,KSS,net_income,$ 272,272.0,272.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,KSS,depreciation_amortization,700,700.0,700.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,KSS,operating_cash_flow,"1,380",1380.0,1380.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,KSS,capex,(372),372.0,372.0,Acquisition of property and equipment,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,KSS,cash,$ 674,674.0,674.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,KSS,total_assets,"13,362",13362.0,13362.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,KSS,total_equity,"4,048",4048.0,4048.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,KSS,long_term_debt,"1,436",1436.0,1436.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,LUMN,revenue,"12,402,000,000",12402.0,12402.0,OPERATING REVENUE,True,True,correct,True,Revenues
+claude-sonnet-5-5,LUMN,operating_income,"(812,000,000)",-812.0,-812.0,OPERATING (LOSS) INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,LUMN,interest_expense,"(1,284,000,000)",1284.0,1284.0,Interest expense,True,True,correct,True,InterestExpense
+claude-sonnet-5-5,LUMN,net_income,"(1,739,000,000)",-1739.0,-1739.0,NET LOSS,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,LUMN,depreciation_amortization,"2,749,000,000",2749.0,2749.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,LUMN,operating_cash_flow,"4,738,000,000",4738.0,4738.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,LUMN,capex,"(4,367,000,000)",4367.0,4367.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,LUMN,cash,"1,003",1003.0,1003.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,LUMN,total_assets,"34,342",34342.0,34342.0,TOTAL ASSETS,True,True,correct,True,Assets
+claude-sonnet-5-5,LUMN,total_equity,"(1,117)",-1117.0,-1117.0,Total stockholders' (deficit) equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,LUMN,long_term_debt,"17,353",17353.0,17353.0,LONG-TERM DEBT,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,LUV,revenue,"$ 28,063",28063.0,28063.0,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,LUV,operating_income,428,428.0,428.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,LUV,interest_expense,167,167.0,167.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,LUV,net_income,$ 441,441.0,441.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,LUV,depreciation_amortization,"1,560",1560.0,1560.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,LUV,operating_cash_flow,"1,842",1842.0,1842.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,LUV,capex,"(2,673)",2673.0,2673.0,"Capital expenditures, net",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,LUV,cash,"$ 3,231",3231.0,3231.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,LUV,total_assets,"29,061",29061.0,29061.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,LUV,total_equity,"7,981",7981.0,7981.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,LUV,long_term_debt,"4,577",4577.0,4577.0,Long-term debt less current maturities,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,M,revenue,"22,621",22621.0,22621.0,Total revenue,True,True,correct,True,Revenues
+claude-sonnet-5-5,M,operating_income,"1,030",1030.0,1030.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,M,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,M,net_income,$ 642,642.0,642.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,M,depreciation_amortization,894,894.0,894.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,M,operating_cash_flow,"1,430",1430.0,1430.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,M,capex,(373),373.0,373.0,Purchase of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,M,cash,"$ 1,246",1246.0,1246.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,M,total_assets,"16,238",16238.0,16238.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,M,total_equity,"4,860",4860.0,4860.0,Total Shareholders' Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,M,long_term_debt,"2,432",2432.0,2432.0,Long-Term Debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,MAR,revenue,"26,186",26186.0,26186.0,Revenue,True,True,correct,True,Revenues
+claude-sonnet-5-5,MAR,operating_income,"4,141",4141.0,4141.0,OPERATING INCOME,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,MAR,interest_expense,(809),809.0,809.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,MAR,net_income,"$ 2,601",2601.0,2601.0,NET INCOME,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,MAR,depreciation_amortization,599,599.0,,"Depreciation, amortization, and other (including depreciation and amortization classified in reimbursed expenses)",False,False,not graded,True,
+claude-sonnet-5-5,MAR,operating_cash_flow,"3,212",3212.0,3212.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,MAR,capex,(604),604.0,604.0,Capital and technology expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,MAR,cash,$ 358,358.0,358.0,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,MAR,total_assets,"27,540",27540.0,27540.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,MAR,total_equity,"(3,771)",-3771.0,-3771.0,Stockholders’ deficit,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,MAR,long_term_debt,"14,995",14995.0,14995.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,MAT,revenue,"5,347,623",5347.6230000000005,5347.623,Net Sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,MAT,operating_income,"546,424",546.424,546.424,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,MAT,interest_expense,"118,681",118.681,118.681,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,MAT,net_income,"$ 397,584",397.584,397.584,Net Income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,MAT,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,MAT,operating_cash_flow,"593,255",593.255,593.255,Net cash flows provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,MAT,capex,,,,,False,False,not graded,False,
+claude-sonnet-5-5,MAT,cash,"$ 1,242,927",1242.9270000000001,1242.927,Cash and equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,MAT,total_assets,"6,640,382",6640.3820000000005,6640.382,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,MAT,total_equity,"2,233,048",2233.0480000000002,2233.048,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,MAT,long_term_debt,"2,331,675",2331.675,2331.675,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,MGM,revenue,"17,537,683",17537.683,17537.683,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,MGM,operating_income,"1,001,780",1001.78,1001.78,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,MGM,interest_expense,"(419,042)",419.04200000000003,419.042,"Interest expense, net of amounts capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,MGM,net_income,"205,862",205.862,205.862,Net income attributable to MGM Resorts International,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,MGM,depreciation_amortization,"1,017,794",1017.794,1017.794,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,MGM,operating_cash_flow,"2,529,378",2529.378,2529.378,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,MGM,capex,"(1,068,927)",1068.9270000000001,1068.927,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,MGM,cash,"2,062,994",2062.994,2062.994,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,MGM,total_assets,"41,373,786",41373.786,41373.786,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,MGM,total_equity,"2,429,917",2429.917,2429.917,Total MGM Resorts International stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,MGM,long_term_debt,"6,230,141",6230.1410000000005,6230.141,"Long-term debt, net",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,MOS,revenue,"12,052.4",12052.4,12052.4,Net sales to external customers,True,True,correct,True,Revenues
+claude-sonnet-5-5,MOS,operating_income,821.5,821.5,821.5,Operating earnings,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,MOS,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,MOS,net_income,540.7,540.7,540.7,Net earnings attributable to Mosaic,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,MOS,depreciation_amortization,"1,049.9",1049.9,1049.9,"Depreciation, depletion and amortization",True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,MOS,operating_cash_flow,824.8,824.8,824.8,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,MOS,capex,"(1,359.4)",1359.4,1359.4,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,MOS,cash,276.6,276.6,276.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,MOS,total_assets,"24,480.1",24480.1,24480.1,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,MOS,total_equity,"12,084.9",12084.9,12084.9,Total Mosaic stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,MOS,long_term_debt,"4,250.9",4250.9,4250.9,"Long-term debt, less current maturities",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,NCLH,revenue,"9,827,592",9827.592,9827.592,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,NCLH,operating_income,"1,560,868",1560.868,1560.868,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,NCLH,interest_expense,,,,,False,False,not graded,False,
+claude-sonnet-5-5,NCLH,net_income,"423,246",423.246,423.246,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,NCLH,depreciation_amortization,"1,162,108",1162.108,1162.108,Depreciation and amortization expense,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,NCLH,operating_cash_flow,"2,089,746",2089.746,2089.746,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,NCLH,capex,"(3,259,606)",3259.606,3259.606,"Additions to property and equipment, net",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,NCLH,cash,"209,893",209.893,209.893,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,NCLH,total_assets,"22,541,401",22541.401,22541.401,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,NCLH,total_equity,"2,209,888",2209.888,2209.888,Total shareholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,NCLH,long_term_debt,"13,730,277",13730.277,13730.277,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,NWL,revenue,"7,204",7204.0,7204.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,NWL,operating_income,39,39.0,39.0,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,NWL,interest_expense,321,321.0,,"Interest expense, net",False,False,not graded,True,
+claude-sonnet-5-5,NWL,net_income,(285),-285.0,-285.0,Net loss,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,NWL,depreciation_amortization,311,311.0,311.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,NWL,operating_cash_flow,264,264.0,264.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,NWL,capex,(247),247.0,247.0,Capital expenditures,True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,NWL,cash,203,203.0,203.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,NWL,total_assets,"10,715",10715.0,10715.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,NWL,total_equity,"2,391",2391.0,2391.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,NWL,long_term_debt,"4,543",4543.0,4543.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,OI,revenue,"6,426",6426.0,6426.0,Net sales,True,True,correct,True,Revenues
+claude-sonnet-5-5,OI,operating_income,,,,,False,False,not graded,False,
+claude-sonnet-5-5,OI,interest_expense,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,OI,net_income,(129),-129.0,-129.0,Net loss attributable to the Company,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,OI,depreciation_amortization,,,blank,,True,True,correct,False,reviewed
+claude-sonnet-5-5,OI,operating_cash_flow,600,600.0,600.0,Cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,OI,capex,(432),432.0,432.0,"Cash payments for property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,OI,cash,759,759.0,759.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,OI,total_assets,"9,243",9243.0,9243.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,OI,total_equity,"1,294",1294.0,1294.0,Total share owners' equity of the Company,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,OI,long_term_debt,"4,837",4837.0,4837.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,PENN,revenue,"6,961.0",6961.0,6961.0,Total revenues,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,PENN,operating_income,(673.6),-673.6,-673.6,Operating income (loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,PENN,interest_expense,(405.8),405.8,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,PENN,net_income,(843.1),-843.1,-843.1,"Net loss attributable to PENN Entertainment, Inc.",True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,PENN,depreciation_amortization,446.9,446.9,446.9,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,PENN,operating_cash_flow,508.2,508.2,508.2,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,PENN,capex,(647.7),647.7,,Capital expenditures,False,False,not graded,True,
+claude-sonnet-5-5,PENN,cash,686.6,686.6,686.6,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,PENN,total_assets,"14,268.5",14268.5,14268.5,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,PENN,total_equity,"1,834.0",1834.0,1834.0,"Total PENN Entertainment, Inc. stockholders’ equity",True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,PENN,long_term_debt,"2,848.9",2848.9,2848.9,"Long-term debt, net of current maturities, debt discount, and debt issuance costs",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,RCL,revenue,"17,935",17935.0,17935.0,Total revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,RCL,operating_income,"4,910",4910.0,4910.0,Operating Income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,RCL,interest_expense,(992),992.0,992.0,"Interest expense, net of interest capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,RCL,net_income,"4,268",4268.0,4268.0,Net Income attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,RCL,depreciation_amortization,"1,718",1718.0,1718.0,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,RCL,operating_cash_flow,"6,465",6465.0,6465.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,RCL,capex,"(5,229)",5229.0,5229.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,RCL,cash,825,825.0,825.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,RCL,total_assets,"41,619",41619.0,41619.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,RCL,total_equity,"10,037",10037.0,10037.0,Total shareholders’ equity attributable to Royal Caribbean Cruises Ltd.,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,RCL,long_term_debt,"18,165",18165.0,18165.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,SIRI,revenue,"8,558",8558.0,8558.0,Total revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,SIRI,operating_income,"1,471",1471.0,1471.0,Income (loss) from operations,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,SIRI,interest_expense,(459),459.0,459.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,SIRI,net_income,805,805.0,805.0,Net income (loss) attributable to Sirius XM Holdings Inc.,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,SIRI,depreciation_amortization,547,547.0,547.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-sonnet-5-5,SIRI,operating_cash_flow,"1,898",1898.0,1898.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,SIRI,capex,(653),653.0,653.0,Additions to property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,SIRI,cash,94,94.0,94.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,SIRI,total_assets,"27,237",27237.0,27237.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,SIRI,total_equity,"11,563",11563.0,11563.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,SIRI,long_term_debt,"8,648",8648.0,8648.0,"Long-term debt, including $579 and $594 measured at fair value at December 31, 2025 and December 31, 2024, respectively (Note 12)",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,SJM,revenue,"9,050.9",9050.9,9050.9,Net sales,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,SJM,operating_income,360.2,360.2,360.2,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,SJM,interest_expense,,,,,False,False,not graded,False,
+claude-sonnet-5-5,SJM,net_income,(138.7),-138.7,-138.7,Net Income (Loss),True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,SJM,depreciation_amortization,,,,,False,False,not graded,False,
+claude-sonnet-5-5,SJM,operating_cash_flow,"1,473.6",1473.6,1473.6,Net Cash Provided by (Used for) Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,SJM,capex,(317.4),317.4,317.4,"Additions to property, plant, and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,SJM,cash,58.6,58.6,,Cash and cash equivalents,False,False,not graded,True,
+claude-sonnet-5-5,SJM,total_assets,"16,219.4",16219.4,16219.4,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,SJM,total_equity,"5,543.8",5543.8,5543.8,Total Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,SJM,long_term_debt,"6,392.8",6392.8,6392.8,"Long-term debt, less current portion",True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,THC,revenue,"21,310",21310.0,21310.0,Net operating revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,THC,operating_income,"3,508",3508.0,3508.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,THC,interest_expense,(821),821.0,821.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,THC,net_income,"1,407",1407.0,,Net income available to Tenet Healthcare Corporation common shareholders,False,False,not graded,True,
+claude-sonnet-5-5,THC,depreciation_amortization,863,863.0,863.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,THC,operating_cash_flow,"3,540",3540.0,3540.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,THC,capex,"(1,010)",1010.0,1010.0,Purchases of property and equipment,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,THC,cash,"2,883",2883.0,2883.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,THC,total_assets,"29,677",29677.0,29677.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,THC,total_equity,"4,220",4220.0,4220.0,Total shareholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,THC,long_term_debt,"13,092",13092.0,13092.0,"Long-term debt, net of current portion",True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,TSN,revenue,"56,419",56419.0,56419.0,Sales,True,True,correct,True,Revenues
+claude-sonnet-5-5,TSN,operating_income,"1,100",1100.0,1100.0,Operating Income (Loss),True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,TSN,interest_expense,406,406.0,406.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,TSN,net_income,453,453.0,453.0,Net Income Attributable to Tyson,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,TSN,depreciation_amortization,,,,,False,False,not graded,False,
+claude-sonnet-5-5,TSN,operating_cash_flow,"2,433",2433.0,2433.0,Cash Provided by Operating Activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,TSN,capex,(770),770.0,770.0,"Additions to property, plant and equipment",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,TSN,cash,824,824.0,824.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,TSN,total_assets,"35,106",35106.0,35106.0,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,TSN,total_equity,"17,614",17614.0,17614.0,Total Tyson Shareholders’ Equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,TSN,long_term_debt,"6,902",6902.0,6902.0,Total long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,UAL,revenue,"59,070",59070.0,59070.0,Total operating revenue,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,UAL,operating_income,"4,713",4713.0,4713.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,UAL,interest_expense,"(1,373)",1373.0,1373.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,UAL,net_income,"3,353",3353.0,3353.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,UAL,depreciation_amortization,"2,939",2939.0,2939.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,UAL,operating_cash_flow,"8,431",8431.0,8431.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,UAL,capex,"(5,874)",5874.0,5874.0,"Capital expenditures, net of flight equipment purchase deposit returns",True,True,correct,True,PaymentsToAcquireProductiveAssets
+claude-sonnet-5-5,UAL,cash,"5,942",5942.0,5942.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,UAL,total_assets,"76,448",76448.0,76448.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,UAL,total_equity,"15,282",15282.0,15282.0,Total stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,UAL,long_term_debt,"20,562",20562.0,exclude,"Long-term debt, finance leases, and other financial liabilities",False,False,not graded,True,reviewed
+claude-sonnet-5-5,UHS,revenue,"17,364,829",17364.829,17364.829,Net revenues,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,UHS,operating_income,"1,994,015",1994.015,1994.015,Income from operations,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,UHS,interest_expense,"156,068",156.068,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,UHS,net_income,"1,488,796",1488.796,1488.796,Net income attributable to UHS,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,UHS,depreciation_amortization,"618,743",618.743,618.743,Depreciation & amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,UHS,operating_cash_flow,"1,864,397",1864.397,1864.397,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,UHS,capex,"(1,015,152)",1015.152,1015.152,Property and equipment additions,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,UHS,cash,"137,797",137.797,137.797,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,UHS,total_assets,"15,527,593",15527.593,15527.593,Total Assets,True,True,correct,True,Assets
+claude-sonnet-5-5,UHS,total_equity,"7,275,792",7275.792,7275.792,"Universal Health Services, Inc. common stockholders’ equity",True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,UHS,long_term_debt,"4,004,393",4004.393,4004.393,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,URI,revenue,"16,099",16099.0,16099.0,Total revenues,True,True,correct,True,Revenues
+claude-sonnet-5-5,URI,operating_income,"3,973",3973.0,3973.0,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,URI,interest_expense,,,,,False,False,not graded,False,
+claude-sonnet-5-5,URI,net_income,"2,494",2494.0,2494.0,Net income,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,URI,depreciation_amortization,"3,108",3108.0,3108.0,Depreciation and amortization,True,True,correct,True,reviewed
+claude-sonnet-5-5,URI,operating_cash_flow,"5,190",5190.0,5190.0,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,URI,capex,"(4,149)",4149.0,,Payments for purchases of rental equipment,False,False,not graded,True,
+claude-sonnet-5-5,URI,cash,459,459.0,459.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,URI,total_assets,"29,866",29866.0,29866.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,URI,total_equity,"8,968",8968.0,8968.0,Total stockholders’ equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,URI,long_term_debt,"12,652",12652.0,12652.0,Long-term debt,True,True,correct,True,LongTermDebtAndCapitalLeaseObligations
+claude-sonnet-5-5,WHR,revenue,"15,524",15524.0,15524.0,Net sales,True,True,correct,True,RevenueFromContractWithCustomerExcludingAssessedTax
+claude-sonnet-5-5,WHR,operating_income,838,838.0,838.0,Operating profit,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,WHR,interest_expense,341,341.0,341.0,Interest expense,True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,WHR,net_income,318,318.0,318.0,Net earnings (loss) available to Whirlpool,True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,WHR,depreciation_amortization,338,338.0,338.0,Depreciation and amortization,True,True,correct,True,DepreciationDepletionAndAmortization
+claude-sonnet-5-5,WHR,operating_cash_flow,470,470.0,470.0,Cash provided by (used in) operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,WHR,capex,(389),389.0,389.0,Capital expenditures,True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,WHR,cash,669,669.0,669.0,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,WHR,total_assets,"16,001",16001.0,16001.0,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,WHR,total_equity,"2,726",2726.0,2726.0,Total Whirlpool stockholders' equity,True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,WHR,long_term_debt,"5,583",5583.0,5583.0,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent
+claude-sonnet-5-5,WYNN,revenue,"7,137,924",7137.924,7137.924,Total operating revenues,True,True,correct,True,RevenueFromContractWithCustomerIncludingAssessedTax
+claude-sonnet-5-5,WYNN,operating_income,"1,118,384",1118.384,1118.384,Operating income,True,True,correct,True,OperatingIncomeLoss
+claude-sonnet-5-5,WYNN,interest_expense,"(625,556)",625.556,625.556,"Interest expense, net of amounts capitalized",True,True,correct,True,InterestExpenseNonoperating
+claude-sonnet-5-5,WYNN,net_income,"$ 327,334",327.334,327.334,"Net income attributable to Wynn Resorts, Limited",True,True,correct,True,NetIncomeLoss
+claude-sonnet-5-5,WYNN,depreciation_amortization,"620,633",620.633,620.633,Depreciation and amortization,True,True,correct,True,DepreciationAndAmortization
+claude-sonnet-5-5,WYNN,operating_cash_flow,"1,352,653",1352.653,1352.653,Net cash provided by operating activities,True,True,correct,True,NetCashProvidedByUsedInOperatingActivities
+claude-sonnet-5-5,WYNN,capex,"(660,433)",660.433,660.433,"Capital expenditures, net of construction payables and retention",True,True,correct,True,PaymentsToAcquirePropertyPlantAndEquipment
+claude-sonnet-5-5,WYNN,cash,"1,463,442",1463.442,1463.442,Cash and cash equivalents,True,True,correct,True,CashAndCashEquivalentsAtCarryingValue
+claude-sonnet-5-5,WYNN,total_assets,"13,108,117",13108.117,13108.117,Total assets,True,True,correct,True,Assets
+claude-sonnet-5-5,WYNN,total_equity,"(275,492)",-275.492,-275.492,"Total Wynn Resorts, Limited stockholders' deficit",True,True,correct,True,StockholdersEquity
+claude-sonnet-5-5,WYNN,long_term_debt,"10,537,402",10537.402,10537.402,Long-term debt,True,True,correct,True,LongTermDebtNoncurrent

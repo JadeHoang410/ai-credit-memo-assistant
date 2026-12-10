@@ -1,0 +1,4 @@
+model,graded,correct,accuracy,wrong_numbers,left_blank,untraceable_numbers,companies_all_correct,cost_per_company,latency_s
+claude-haiku-5-5,458,446,0.9737991266375546,12.0,0.0,0,34,0.0012466488888888889,3.0900000000000003
+claude-opus-5-5,406,406,1.0,0.0,0.0,0,40,0.052511300000000004,8.148
+claude-sonnet-5-5,458,454,0.9912663755458515,4.0,0.0,0,41,0.02561008888888889,5.6128888888888895

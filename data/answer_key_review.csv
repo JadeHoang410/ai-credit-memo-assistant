@@ -1,0 +1,25 @@
+ticker,field,expected,reason
+AAL,depreciation_amortization,2219,XBRL value (2200) is not printed in the statements; dictionary asks for the cash flow line (2219)
+IP,depreciation_amortization,2882,XBRL value (2747) is the income statement line; dictionary asks for the cash flow line (2882)
+DVA,depreciation_amortization,715.348,XBRL value (708.3) is not printed in the statements; cash flow line is 715.3
+HAS,revenue,4701.3,XBRL 'Revenues' value (5365.9) is not printed in the statements; income statement shows net revenues 4701.3
+CZR,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented so the correct answer is blank
+IP,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+M,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+MOS,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+OI,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+UHS,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+DVA,interest_expense,exclude,Income statement shows 'debt expense' (579.9); XBRL gross interest (539.9) comes from the notes. Ambiguous so not graded
+MAT,depreciation_amortization,blank,Depreciation and amortization are separate lines; the rules forbid adding lines so the correct answer is blank
+HAS,depreciation_amortization,blank,Depreciation and amortization are separate lines; the rules forbid adding lines
+OI,depreciation_amortization,blank,Depreciation and amortization are separate lines; the rules forbid adding lines
+UAL,long_term_debt,exclude,Balance sheet line mixes debt and finance leases with other financial liabilities (20562); XBRL debt-only value (17170) is from the notes. Ambiguous so not graded
+CPB,operating_income,exclude,Income statement shows earnings before interest and taxes (852) and no operating income line; company tags it as operating income. Ambiguous so not graded
+ACI,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+PENN,interest_expense,blank,Statements show only 'interest expense net'; gross interest is not presented
+DAL,capex,blank,Capex is split into flight equipment and ground equipment lines with no total; the rules forbid adding lines
+SIRI,depreciation_amortization,547,XBRL value (422) is not printed in the statements; cash flow line is 547
+URI,depreciation_amortization,3108,XBRL value (438) is non-rental D&A only; cash flow total D&A line is 3108
+ALK,long_term_debt,4834,Balance sheet line includes finance leases; the dictionary excludes only operating leases. XBRL debt-only value (4769) is from the notes
+KR,long_term_debt,15764,Balance sheet line includes finance leases; the dictionary excludes only operating leases. XBRL debt-only value (14509) is from the notes
+DAL,long_term_debt,12507,Balance sheet line includes finance leases; the dictionary excludes only operating leases. XBRL debt-only value (11936) is from the notes

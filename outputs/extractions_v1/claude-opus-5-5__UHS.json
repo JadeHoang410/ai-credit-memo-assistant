@@ -1,0 +1,78 @@
+{
+  "model": "claude-opus-5-5",
+  "ticker": "UHS",
+  "data": {
+    "units": "thousands",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "17,364,829",
+      "sign": "positive",
+      "source_line": "Net revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,994,015",
+      "sign": "positive",
+      "source_line": "Income from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "1,488,796",
+      "sign": "positive",
+      "source_line": "Net income attributable to UHS",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "618,743",
+      "sign": "positive",
+      "source_line": "Depreciation & amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,864,397",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,015,152)",
+      "sign": "negative",
+      "source_line": "Property and equipment additions",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "137,797",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "15,527,593",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "7,275,792",
+      "sign": "positive",
+      "source_line": "Universal Health Services, Inc. common stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,004,393",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6904,
+  "output_tokens": 1016,
+  "latency_s": 7.86,
+  "cost_usd": 0.047936
+}

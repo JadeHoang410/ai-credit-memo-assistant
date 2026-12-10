@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "LUV",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "$ 28,063",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total operating revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "428",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "OPERATING INCOME",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "167",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "$ 441",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "NET INCOME",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,560",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,842",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(2,673)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures, net",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "$ 3,231",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "29,061",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "7,981",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,577",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt less current maturities",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7067,
+  "output_tokens": 892,
+  "latency_s": 4.53,
+  "cost_usd": 0.023054
+}

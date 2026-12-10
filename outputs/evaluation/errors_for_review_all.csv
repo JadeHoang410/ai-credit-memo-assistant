@@ -1,0 +1,17 @@
+model,ticker,field,printed,ai_musd,truth_musd,source_line,graded,correct,outcome,traceable,xbrl_tag
+claude-haiku-5-5,ACI,interest_expense,504.2,504.2,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,ACI,interest_expense,504.2,504.2,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,CZR,interest_expense,"2,304",2304.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,CZR,interest_expense,"(2,304)",2304.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,DAL,capex,"(3,521)",3521.0,blank,"Flight equipment, including advance payments",True,False,wrong number,True,reviewed
+claude-haiku-5-5,HAS,depreciation_amortization,69.5,69.5,blank,"Depreciation of property, plant and equipment",True,False,wrong number,True,reviewed
+claude-haiku-5-5,IP,interest_expense,372,372.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,M,interest_expense,97,97.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,MAT,depreciation_amortization,"136,473",136.473,blank,Depreciation,True,False,wrong number,True,reviewed
+claude-haiku-5-5,MOS,interest_expense,187.7,187.7,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,OI,depreciation_amortization,391,391.0,blank,Depreciation,True,False,wrong number,True,reviewed
+claude-haiku-5-5,OI,interest_expense,341,341.0,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,PENN,interest_expense,405.8,405.8,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,PENN,interest_expense,(405.8),405.8,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-haiku-5-5,UHS,interest_expense,"156,068",156.068,blank,"Interest expense, net",True,False,wrong number,True,reviewed
+claude-sonnet-5-5,UHS,interest_expense,"156,068",156.068,blank,"Interest expense, net",True,False,wrong number,True,reviewed

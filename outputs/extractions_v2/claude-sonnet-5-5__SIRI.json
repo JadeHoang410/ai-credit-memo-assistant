@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "SIRI",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "8,558",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,471",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Income (loss) from operations",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(459)",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "805",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income (loss) attributable to Sirius XM Holdings Inc.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "547",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,898",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(653)",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Additions to property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "94",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "27,237",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "11,563",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "8,648",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt, including $579 and $594 measured at fair value at December 31, 2025 and December 31, 2024, respectively (Note 12)",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7793,
+  "output_tokens": 927,
+  "latency_s": 4.94,
+  "cost_usd": 0.024856
+}

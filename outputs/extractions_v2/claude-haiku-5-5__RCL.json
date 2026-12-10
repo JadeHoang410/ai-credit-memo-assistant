@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "RCL",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "17,935",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "4,910",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating Income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(992)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Interest expense, net of interest capitalized",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "4,268",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net Income attributable to Royal Caribbean Cruises Ltd.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,718",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "6,465",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(5,229)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Purchases of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "825",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "41,619",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "10,037",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total shareholders\u2019 equity attributable to Royal Caribbean Cruises Ltd.",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "18,165",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7645,
+  "output_tokens": 955,
+  "latency_s": 3.03,
+  "cost_usd": 0.001242
+}

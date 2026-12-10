@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "CLF",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "18,610",
+      "sign": "positive",
+      "source_line": "Revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "(1,579)",
+      "sign": "negative",
+      "source_line": "Operating income (loss)",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(594)",
+      "sign": "negative",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "$ (1,478)",
+      "sign": "negative",
+      "source_line": "Net income (loss) attributable to Cliffs shareholders",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,235",
+      "sign": "positive",
+      "source_line": "Depreciation, depletion and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "(462)",
+      "sign": "negative",
+      "source_line": "Net cash provided (used) by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(561)",
+      "sign": "positive",
+      "source_line": "Purchase of property, plant and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "$ 57",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "20,012",
+      "sign": "positive",
+      "source_line": "TOTAL ASSETS",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "6,116",
+      "sign": "positive",
+      "source_line": "Total Cliffs shareholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "7,253",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6310,
+  "output_tokens": 879,
+  "latency_s": 5.06,
+  "cost_usd": 0.02141
+}

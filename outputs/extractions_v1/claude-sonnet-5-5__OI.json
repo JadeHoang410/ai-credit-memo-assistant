@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "OI",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "6,426",
+      "sign": "positive",
+      "source_line": "Net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "(129)",
+      "sign": "negative",
+      "source_line": "Net loss attributable to the Company",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "600",
+      "sign": "positive",
+      "source_line": "Cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(432)",
+      "sign": "negative",
+      "source_line": "Cash payments for property, plant and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "759",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "9,243",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "1,294",
+      "sign": "positive",
+      "source_line": "Total share owners' equity of the Company",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,837",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6125,
+  "output_tokens": 1117,
+  "latency_s": 6.68,
+  "cost_usd": 0.02342
+}

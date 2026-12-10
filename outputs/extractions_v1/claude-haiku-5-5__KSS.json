@@ -1,0 +1,78 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "KSS",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2026-01-31",
+    "revenue": {
+      "value_as_printed": "15,527",
+      "sign": "positive",
+      "source_line": "Total revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "624",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "288",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "272",
+      "sign": "positive",
+      "source_line": "Net income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "700",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,380",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(372)",
+      "sign": "negative",
+      "source_line": "Acquisition of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "674",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "13,362",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "4,048",
+      "sign": "positive",
+      "source_line": "Total shareholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "1,436",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 5649,
+  "output_tokens": 840,
+  "latency_s": 2.62,
+  "cost_usd": 0.0009849
+}

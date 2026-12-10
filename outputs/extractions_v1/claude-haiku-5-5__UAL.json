@@ -1,0 +1,78 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "UAL",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "59,070",
+      "sign": "positive",
+      "source_line": "Total operating revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "4,713",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "1,373",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "3,353",
+      "sign": "positive",
+      "source_line": "Net income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "2,939",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "8,431",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "5,874",
+      "sign": "negative",
+      "source_line": "Capital expenditures, net of flight equipment purchase deposit returns",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "5,942",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "76,448",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "15,282",
+      "sign": "positive",
+      "source_line": "Total stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "20,562",
+      "sign": "positive",
+      "source_line": "Long-term debt, finance leases, and other financial liabilities",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 12392,
+  "output_tokens": 875,
+  "latency_s": 2.77,
+  "cost_usd": 0.0016767000000000002
+}

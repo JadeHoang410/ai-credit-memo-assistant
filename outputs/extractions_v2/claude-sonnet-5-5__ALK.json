@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "ALK",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "$ 14,239",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Revenue",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "303",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating Income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(272)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "$ 100",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net Income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "795",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,249",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": null,
+      "units": "millions",
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "cash": {
+      "value_as_printed": "$ 627",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "20,361",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "4,118",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Shareholders' Equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,834",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt and finance leases, net of current portion",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7626,
+  "output_tokens": 1143,
+  "latency_s": 6.8,
+  "cost_usd": 0.026682
+}

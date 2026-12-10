@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "WHR",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "15,524",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "838",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating profit",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "341",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "318",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net earnings (loss) available to Whirlpool",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "338",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "470",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash provided by (used in) operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(389)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "669",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "16,001",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "2,726",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Whirlpool stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "5,583",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7034,
+  "output_tokens": 881,
+  "latency_s": 4.49,
+  "cost_usd": 0.022878
+}

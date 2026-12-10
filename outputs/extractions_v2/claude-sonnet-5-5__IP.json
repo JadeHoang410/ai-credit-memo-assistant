@@ -1,0 +1,88 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "IP",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "23,634",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total net sales",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": null,
+      "units": "millions",
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "units": "millions",
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "(3,516)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "NET EARNINGS (LOSS)",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "2,882",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,698",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "CASH PROVIDED BY (USED FOR) OPERATING ACTIVITIES",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,857)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "1,145",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and temporary investments",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "37,964",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "TOTAL ASSETS",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "14,827",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total Equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "8,839",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-Term Debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7258,
+  "output_tokens": 1262,
+  "latency_s": 7.22,
+  "cost_usd": 0.027136
+}

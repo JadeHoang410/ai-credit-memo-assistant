@@ -1,0 +1,5 @@
+anthropic>=0.40
+beautifulsoup4
+lxml
+pandas
+matplotlib

@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "CZR",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "11,486",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,858",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "2,304",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(502)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Net income (loss) attributable to Caesars",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,417",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,302",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(805)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Purchase of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "887",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "31,639",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "3,504",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Caesars stockholders' equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "11,670",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7824,
+  "output_tokens": 915,
+  "latency_s": 2.8,
+  "cost_usd": 0.0012399000000000002
+}

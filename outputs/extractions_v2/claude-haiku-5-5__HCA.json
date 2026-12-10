@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "HCA",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "75,600",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": null,
+      "units": "millions",
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "interest_expense": {
+      "value_as_printed": "2,248",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Interest expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "6,784",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income attributable to HCA Healthcare, Inc.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "3,523",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "12,636",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(4,944)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Purchase of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "1,040",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "60,720",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(6,027)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Stockholders' deficit attributable to HCA Healthcare, Inc.",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "41,603",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt, less debt issuance costs and discounts of $436 and $369",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6750,
+  "output_tokens": 947,
+  "latency_s": 2.93,
+  "cost_usd": 0.0011485
+}

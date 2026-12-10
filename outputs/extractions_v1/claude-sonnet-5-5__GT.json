@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "GT",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "18,280",
+      "sign": "positive",
+      "source_line": "Net Sales (Note 3)",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "interest_expense": {
+      "value_as_printed": "445",
+      "sign": "positive",
+      "source_line": "Interest expense (Note 5)",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "(1,721)",
+      "sign": "negative",
+      "source_line": "Goodyear Net Income (Loss)",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,045",
+      "sign": "positive",
+      "source_line": "Depreciation and Amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "796",
+      "sign": "positive",
+      "source_line": "Total Cash Flows from Operating Activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(826)",
+      "sign": "negative",
+      "source_line": "Capital Expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "801",
+      "sign": "positive",
+      "source_line": "Cash and Cash Equivalents (Note 1)",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "18,208",
+      "sign": "positive",
+      "source_line": "Total Assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "3,233",
+      "sign": "positive",
+      "source_line": "Goodyear Shareholders\u2019 Equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "5,328",
+      "sign": "positive",
+      "source_line": "Long Term Debt and Finance Leases (Notes 15 and 16)",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 6689,
+  "output_tokens": 1135,
+  "latency_s": 6.46,
+  "cost_usd": 0.024728
+}

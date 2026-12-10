@@ -1,0 +1,88 @@
+{
+  "model": "claude-opus-5-5",
+  "ticker": "AAL",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "54,633",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total operating revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "1,467",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "(1,716)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Interest expense, net",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "111",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net income",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "2,219",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "3,099",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(3,779)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Capital expenditures and aircraft purchase deposits",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "954",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Cash",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "61,774",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(3,727)",
+      "units": "millions",
+      "sign": "negative",
+      "source_line": "Total stockholders\u2019 deficit",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "25,254",
+      "units": "millions",
+      "sign": "positive",
+      "source_line": "Long-term debt and finance leases, net of current maturities",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 14963,
+  "output_tokens": 1182,
+  "latency_s": 9.06,
+  "cost_usd": 0.083492
+}

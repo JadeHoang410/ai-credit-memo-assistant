@@ -1,0 +1,78 @@
+{
+  "model": "claude-sonnet-5-5",
+  "ticker": "MOS",
+  "data": {
+    "units": "millions",
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "12,052.4",
+      "sign": "positive",
+      "source_line": "Net sales to external customers",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "821.5",
+      "sign": "positive",
+      "source_line": "Operating earnings",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": null,
+      "sign": "positive",
+      "source_line": null,
+      "statement": null
+    },
+    "net_income": {
+      "value_as_printed": "540.7",
+      "sign": "positive",
+      "source_line": "Net earnings attributable to Mosaic",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "1,049.9",
+      "sign": "positive",
+      "source_line": "Depreciation, depletion and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "824.8",
+      "sign": "positive",
+      "source_line": "Net cash provided by operating activities",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(1,359.4)",
+      "sign": "negative",
+      "source_line": "Capital expenditures",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "276.6",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "24,480.1",
+      "sign": "positive",
+      "source_line": "Total assets",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "12,084.9",
+      "sign": "positive",
+      "source_line": "Total Mosaic stockholders\u2019 equity",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "4,250.9",
+      "sign": "positive",
+      "source_line": "Long-term debt, less current maturities",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 7850,
+  "output_tokens": 1058,
+  "latency_s": 5.78,
+  "cost_usd": 0.02628
+}

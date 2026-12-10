@@ -1,0 +1,88 @@
+{
+  "model": "claude-haiku-5-5",
+  "ticker": "DVA",
+  "data": {
+    "fiscal_year_end": "2025-12-31",
+    "revenue": {
+      "value_as_printed": "13,643,069",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Total revenues",
+      "statement": "income statement"
+    },
+    "operating_income": {
+      "value_as_printed": "2,043,615",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Operating income",
+      "statement": "income statement"
+    },
+    "interest_expense": {
+      "value_as_printed": "579,926",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Debt expense",
+      "statement": "income statement"
+    },
+    "net_income": {
+      "value_as_printed": "746,803",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net income attributable to DaVita Inc.",
+      "statement": "income statement"
+    },
+    "depreciation_amortization": {
+      "value_as_printed": "715,348",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Depreciation and amortization",
+      "statement": "cash flow statement"
+    },
+    "operating_cash_flow": {
+      "value_as_printed": "1,886,500",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Net Cash Provided by (Used in) Operating Activities, Total",
+      "statement": "cash flow statement"
+    },
+    "capex": {
+      "value_as_printed": "(575,864)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Additions of property and equipment",
+      "statement": "cash flow statement"
+    },
+    "cash": {
+      "value_as_printed": "676,438",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Cash and cash equivalents",
+      "statement": "balance sheet"
+    },
+    "total_assets": {
+      "value_as_printed": "17,480,103",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Assets, Total",
+      "statement": "balance sheet"
+    },
+    "total_equity": {
+      "value_as_printed": "(651,082)",
+      "units": "thousands",
+      "sign": "negative",
+      "source_line": "Total DaVita Inc. shareholders' equity (deficit)",
+      "statement": "balance sheet"
+    },
+    "long_term_debt": {
+      "value_as_printed": "10,163,988",
+      "units": "thousands",
+      "sign": "positive",
+      "source_line": "Long-term debt",
+      "statement": "balance sheet"
+    }
+  },
+  "input_tokens": 8281,
+  "output_tokens": 964,
+  "latency_s": 2.97,
+  "cost_usd": 0.0013100999999999998
+}
